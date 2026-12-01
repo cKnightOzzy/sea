@@ -41,3 +41,22 @@
 .record{padding:10px 0 11px}.speech{grid-template-columns:35px minmax(0,1fr);gap:6px}
 .speech,.body{font-size:14px}.person{font-size:13px}.date{font-size:11px}.role,.speech time{font-size:10px}
 }
+
+/* Compact archive typography; message text begins near one third of the viewport. */
+@media(min-width:801px){
+#nav{font-size:clamp(13px,1.1cqw,18px);gap:1.8cqw}
+.heading{font-size:clamp(28px,2.5cqw,40px)}
+.head{margin-bottom:2.7cqw}
+.cats{font-size:clamp(12px,1.03cqw,16px);gap:1.65cqw;margin-bottom:1.4cqw}
+.cat{padding-bottom:.5cqw}
+.search input{font-size:clamp(11px,.9cqw,14px)}
+.meta,.cols{font-size:clamp(10px,.8cqw,13px)}
+.record,.cols{grid-template-columns:9.5cqw 12.4cqw minmax(0,1fr);gap:.75cqw}
+.record{font-size:clamp(12px,1.02cqw,16px);padding:.85cqw 0 .95cqw}
+.date{font-size:clamp(11px,.88cqw,14px)}
+.role,.speech time{font-size:clamp(10px,.8cqw,13px)}
+.speech,.body{font-size:clamp(13px,1.04cqw,16px);line-height:1.7}
+.speech{grid-template-columns:2.6cqw minmax(0,1fr);gap:.75cqw;max-width:38cqw}
+.dropdown button,.selection{font-size:clamp(11px,.95cqw,15px)}
+.dropdown small{font-size:clamp(10px,.78cqw,12px)}
+}
