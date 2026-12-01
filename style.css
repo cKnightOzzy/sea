@@ -15,3 +15,7 @@
 .cats,.dropdown button{font-size:10px}
 .dropdown small{font-size:8px}
 .empty{font-size:10.5px}
+
+/* Match the body text reference at 100% browser zoom. */
+.speech,.body{font-size:15.75px;line-height:1.6}
+.speech time{line-height:1.85}
