@@ -85,4 +85,4 @@
 }
 
 /* Global 175% visual scale, equivalent to browser page zoom. */
-#stage{zoom:1.75;width:100%;height:calc(100dvh / 1.75);min-height:0}
+#stage{zoom:1.75;width:100%;height:100dvh;min-height:0}
