@@ -60,3 +60,11 @@
 .dropdown button,.selection{font-size:clamp(11px,.95cqw,15px)}
 .dropdown small{font-size:clamp(10px,.78cqw,12px)}
 }
+
+/* Refined editorial hierarchy, based on restored modification 10. */
+@media(min-width:801px){
+  #nav{font-size:clamp(16px,1.35cqw,22px)}
+  .heading{font-size:clamp(34px,3.15cqw,50px)}
+  .cols{font-size:clamp(11px,.95cqw,15px)}
+  .speech,.body{font-size:clamp(16px,1.4cqw,23px);line-height:1.6}
+}
