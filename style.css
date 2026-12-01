@@ -84,5 +84,33 @@
 .dropdown button,.selection{font-size:5.5px}.dropdown small{font-size:5px}.empty{font-size:6px}
 }
 
-/* Global 175% visual scale, equivalent to browser page zoom. */
-#stage{zoom:1.75;width:100%;height:100dvh;min-height:0}
+
+/* Native-size typography: no CSS zoom, avoiding Safari scroll clipping. */
+#stage{zoom:1;position:relative;width:100%;height:100dvh;min-height:0;overflow:hidden}
+#page{top:14%;bottom:0;height:auto;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+#year{font-size:22.75px}
+#menu{font-size:29.75px}
+#jump,#jump input{font-size:17.5px}
+#preview{font-size:clamp(28px,3.5vw,38.5px)}
+@media(min-width:801px){
+#nav{font-size:clamp(11.375px,.9625cqw,15.75px)}
+.heading{font-size:clamp(24.5px,2.1875cqw,35px)}
+.cats{font-size:clamp(10.5px,.90125cqw,14px)}
+.search input{font-size:clamp(9.625px,.7875cqw,12.25px)}
+.meta,.cols{font-size:clamp(8.75px,.7cqw,11.375px)}
+.record{font-size:clamp(10.5px,.8925cqw,14px);padding:.74375cqw 0 .83125cqw}
+.date{font-size:clamp(9.625px,.77cqw,12.25px)}
+.role,.speech time{font-size:clamp(8.75px,.7cqw,11.375px)}
+.speech,.body{font-size:clamp(11.375px,.91cqw,14px)}
+.dropdown button,.selection{font-size:clamp(9.625px,.83125cqw,13.125px)}
+.dropdown small{font-size:clamp(8.75px,.6825cqw,10.5px)}
+.empty{font-size:12.25px}
+}
+@media(max-width:800px){
+#page{top:16%;bottom:0}
+#nav{font-size:12.25px}.heading{font-size:26.25px}.cats{font-size:10.5px}
+.search input{font-size:9.625px}.meta,.cols{font-size:8.75px}
+.record{font-size:10.5px;padding:8.75px 0 9.625px}.person{font-size:11.375px}
+.speech,.body{font-size:12.25px}.date{font-size:9.625px}.role,.speech time{font-size:8.75px}
+.dropdown button,.selection{font-size:9.625px}.dropdown small{font-size:8.75px}.empty{font-size:10.5px}
+}
