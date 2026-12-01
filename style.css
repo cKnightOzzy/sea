@@ -83,3 +83,6 @@
 .speech,.body{font-size:7px}.date{font-size:5.5px}.role,.speech time{font-size:5px}
 .dropdown button,.selection{font-size:5.5px}.dropdown small{font-size:5px}.empty{font-size:6px}
 }
+
+/* Global 175% visual scale, equivalent to browser page zoom. */
+#stage{zoom:1.75;width:100%;height:calc(100dvh / 1.75);min-height:0}
