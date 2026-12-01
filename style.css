@@ -60,3 +60,26 @@
 .dropdown button,.selection{font-size:clamp(11px,.95cqw,15px)}
 .dropdown small{font-size:clamp(10px,.78cqw,12px)}
 }
+
+/* Half-size typography per user request; preserve column alignment and timeline geometry. */
+@media(min-width:801px){
+#nav{font-size:clamp(6.5px,.55cqw,9px)}
+.heading{font-size:clamp(14px,1.25cqw,20px)}
+.cats{font-size:clamp(6px,.515cqw,8px)}
+.search input{font-size:clamp(5.5px,.45cqw,7px)}
+.meta,.cols{font-size:clamp(5px,.4cqw,6.5px)}
+.record{font-size:clamp(6px,.51cqw,8px);padding:.425cqw 0 .475cqw}
+.date{font-size:clamp(5.5px,.44cqw,7px)}
+.role,.speech time{font-size:clamp(5px,.4cqw,6.5px)}
+.speech,.body{font-size:clamp(6.5px,.52cqw,8px)}
+.dropdown button,.selection{font-size:clamp(5.5px,.475cqw,7.5px)}
+.dropdown small{font-size:clamp(5px,.39cqw,6px)}
+.empty{font-size:7px}
+}
+@media(max-width:800px){
+#nav{font-size:7px}.heading{font-size:15px}.cats{font-size:6px}
+.search input{font-size:5.5px}.meta,.cols{font-size:5px}
+.record{font-size:6px;padding:5px 0 5.5px}.person{font-size:6.5px}
+.speech,.body{font-size:7px}.date{font-size:5.5px}.role,.speech time{font-size:5px}
+.dropdown button,.selection{font-size:5.5px}.dropdown small{font-size:5px}.empty{font-size:6px}
+}
