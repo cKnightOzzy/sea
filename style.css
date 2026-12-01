@@ -53,3 +53,41 @@
 .speech,.body{font-size:13.5px;max-width:none}.person{font-size:12px}.date,.role,.speech time{font-size:10px}
 .selection,.dropdown button{font-size:12px}.dropdown small{font-size:10px}
 }
+
+/* Screenshot reference: blue canvas 1540 x 866, measured relative to canvas edges.
+   Desktop ratios remain identical at different browser widths. */
+@media(min-width:801px){
+  :root{
+    --archive-nav:1.10cqw;
+    --archive-heading:2.40cqw;
+    --archive-body:1.04cqw;
+    --archive-name:1.10cqw;
+    --archive-date:.91cqw;
+    --archive-role:.85cqw;
+    --archive-time:.88cqw;
+    --archive-category:1.05cqw;
+    --archive-search:.94cqw;
+    --archive-meta:.88cqw;
+    --archive-start:33cqw;
+    --archive-width:43cqw;
+    --archive-left:7cqw;
+    --archive-datecol:10.05cqw;
+    --archive-line:1.5;
+    --archive-padding:1.12cqw;
+    --archive-top:17%;
+    --archive-navgap:1.88cqw;
+    --archive-headgap:2.64cqw;
+    --archive-catgap:1.60cqw;
+  }
+  #nav{top:5.5%;left:3.3%;gap:var(--archive-navgap)}
+  #page{padding-left:7cqw;padding-right:7cqw}
+  .record,.cols{grid-template-columns:10.05cqw 9.55cqw minmax(0,1fr);gap:1cqw}
+  .record{min-height:5.42cqw;padding:var(--archive-padding) 0;line-height:1.5}
+  .person{text-align:left;display:block;max-width:100%;line-height:1.5}
+  .role{margin-top:.48cqw;line-height:1.5}
+  .date{line-height:1.6}
+  .speech{grid-template-columns:3.55cqw minmax(0,1fr);gap:.85cqw;line-height:1.5}
+  .speech time{line-height:1.5}
+  .body{line-height:1.5}
+  .search{width:18cqw}
+}
