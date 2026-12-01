@@ -52,3 +52,15 @@
 .meta{font-size:16.5px}.selection{font-size:18px}.search input{font-size:16.5px}.search{width:220px}
 .dropdown{width:190px}.dropdown button{font-size:18px}.dropdown small{font-size:15px}.empty{font-size:19.5px}
 @media(max-width:800px){#nav{font-size:18px;gap:12px}.cats{font-size:16.5px;gap:11px}.record,.cols{grid-template-columns: minmax(70px,15%) minmax(85px,23%) minmax(0,1fr);gap:9px}.cols{font-size:12px;overflow-wrap:anywhere}.speech{grid-template-columns:48px minmax(0,1fr);gap:6px}.speech,.body{font-size:21px;overflow-wrap:anywhere}.date,.speech time{font-size:15px}.person{font-size:18px}.role{font-size:15px}.search{width:195px}.dropdown{width:190px}.dropdown button{overflow-wrap:anywhere}}
+
+/* Intermediate scale: 125% of the readable desktop version. */
+#nav{font-size:17.5px;gap:clamp(14px,1.9vw,27px)}
+.cats{font-size:15px;gap:18px}.arrow{font-size:12.5px}
+.cols{font-size:13.75px}.record{font-size:16.25px}
+.record,.cols{grid-template-columns:137.5px 193.75px minmax(0,1fr);gap:16px}
+.person{font-size:16.25px}.role{font-size:13.75px}.date{font-size:15px}
+.speech,.body{font-size:19.6875px;line-height:1.6}
+.speech{grid-template-columns:52.5px minmax(0,1fr);gap:11px}.speech time{font-size:13.75px}
+.meta{font-size:13.75px}.selection{font-size:15px}.search input{font-size:13.75px}.search{width:185px}
+.dropdown button{font-size:15px}.dropdown small{font-size:12.5px}.empty{font-size:16.25px}
+@media(max-width:800px){#nav{font-size:15px;gap:12px}.cats{font-size:13.75px;gap:11px}.record,.cols{grid-template-columns:minmax(65px,15%) minmax(80px,23%) minmax(0,1fr);gap:8px}.cols{font-size:11px}.speech{grid-template-columns:40px minmax(0,1fr);gap:6px}.speech,.body{font-size:17.5px}.date,.speech time{font-size:12.5px}.person{font-size:15px}.role{font-size:12.5px}.search{width:170px}}
