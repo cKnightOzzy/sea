@@ -9,6 +9,133 @@
     "role": ""
   },
   {
+    "d": "2024.05.02",
+    "t": "21:01",
+    "type": "Notes",
+    "title": "学校",
+    "body": "生物のノート\nレポート PDF\n残しておく",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.05.03",
+    "t": "15:26",
+    "type": "Messages",
+    "p": "danielpark",
+    "chat": [
+      [
+        "15:26",
+        0,
+        "Can you send me the photos from yesterday",
+        "en"
+      ],
+      [
+        "15:27",
+        1,
+        "[图片×3]",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2024.05.04",
+    "t": "14:00",
+    "type": "Calendar",
+    "title": "母さんと買い物",
+    "body": "母さんと買い物",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.05.05",
+    "t": "11:16",
+    "type": "Messages",
+    "p": "mom",
+    "chat": [
+      [
+        "11:16",
+        0,
+        "[照片]",
+        "ja"
+      ],
+      [
+        "11:16",
+        0,
+        "こんなの出てきたわよ！",
+        "ja"
+      ],
+      [
+        "11:32",
+        1,
+        "何歳だこれ",
+        "ja"
+      ],
+      [
+        "11:33",
+        0,
+        "5歳くらいかしら",
+        "ja"
+      ],
+      [
+        "11:34",
+        0,
+        "この帽子気に入ってずっとかぶってたのよ",
+        "ja"
+      ],
+      [
+        "11:36",
+        1,
+        "覚えてねえな",
+        "ja"
+      ],
+      [
+        "11:38",
+        0,
+        "ななちゃんにも見せてあげようかしら",
+        "ja"
+      ],
+      [
+        "11:39",
+        1,
+        "やめろ",
+        "ja"
+      ],
+      [
+        "11:40",
+        0,
+        "かわいいのに〜",
+        "ja"
+      ],
+      [
+        "11:42",
+        1,
+        "他の写真もあるのか",
+        "ja"
+      ],
+      [
+        "11:43",
+        0,
+        "いっぱいあるわよ",
+        "ja"
+      ],
+      [
+        "11:45",
+        1,
+        "後で見せてくれ",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2024.05.06",
+    "t": "00:00",
+    "type": "Calendar",
+    "title": "Final biology report",
+    "body": "Final biology report",
+    "lang": "ja",
+    "role": ""
+  },
+  {
     "d": "2024.05.06",
     "t": "22:14",
     "type": "Searches",
@@ -27,78 +154,6 @@
     "role": ""
   },
   {
-    "d": "2024.05.09",
-    "t": "18:21",
-    "type": "Searches",
-    "title": "Google",
-    "body": "college placement test AP credit",
-    "lang": "en",
-    "role": ""
-  },
-  {
-    "d": "2024.05.09",
-    "t": "22:01",
-    "type": "Searches",
-    "title": "Google",
-    "body": "cephalopod behavioral ecology research",
-    "lang": "en",
-    "role": ""
-  },
-  {
-    "d": "2024.05.09",
-    "t": "22:17",
-    "type": "Searches",
-    "title": "Google",
-    "body": "octopus cognition research laboratory",
-    "lang": "en",
-    "role": ""
-  },
-  {
-    "d": "2024.05.09",
-    "t": "22:31",
-    "type": "Searches",
-    "title": "Google",
-    "body": "cephalopod field research methods",
-    "lang": "en",
-    "role": ""
-  },
-  {
-    "d": "2024.05.12",
-    "t": "09:16",
-    "type": "Searches",
-    "title": "Google",
-    "body": "母の日 花",
-    "lang": "ja",
-    "role": ""
-  },
-  {
-    "d": "2024.05.15",
-    "t": "21:21",
-    "type": "Searches",
-    "title": "Google",
-    "body": "aquarium volunteer opportunities Boston",
-    "lang": "en",
-    "role": ""
-  },
-  {
-    "d": "2024.05.04",
-    "t": "14:00",
-    "type": "Calendar",
-    "title": "母さんと買い物",
-    "body": "母さんと買い物",
-    "lang": "ja",
-    "role": ""
-  },
-  {
-    "d": "2024.05.06",
-    "t": "00:00",
-    "type": "Calendar",
-    "title": "Final biology report",
-    "body": "Final biology report",
-    "lang": "ja",
-    "role": ""
-  },
-  {
     "d": "2024.05.07",
     "t": "16:00",
     "type": "Calendar",
@@ -108,40 +163,72 @@
     "role": ""
   },
   {
-    "d": "2024.05.12",
-    "t": "10:00",
-    "type": "Calendar",
-    "title": "母の日",
-    "body": "母の日",
-    "lang": "ja",
-    "role": ""
-  },
-  {
-    "d": "2024.05.12",
-    "t": "20:00",
-    "type": "Calendar",
-    "title": "渡米前に必要なもの確認",
-    "body": "渡米前に必要なもの確認",
-    "lang": "ja",
-    "role": ""
-  },
-  {
-    "d": "2024.05.15",
-    "t": "00:00",
-    "type": "Calendar",
-    "title": "Last day of classes",
-    "body": "Last day of classes",
-    "lang": "ja",
-    "role": ""
-  },
-  {
-    "d": "2024.05.02",
-    "t": "21:01",
-    "type": "Notes",
-    "title": "学校",
-    "body": "生物のノート\nレポート PDF\n残しておく",
-    "lang": "ja",
-    "role": ""
+    "d": "2024.05.07",
+    "t": "16:16",
+    "type": "Messages",
+    "p": "lin",
+    "chat": [
+      [
+        "16:16",
+        0,
+        "Do you still have the Campbell textbook",
+        "en"
+      ],
+      [
+        "16:24",
+        1,
+        "Yeah",
+        "en"
+      ],
+      [
+        "16:25",
+        0,
+        "Do we have to return it this week",
+        "en"
+      ],
+      [
+        "16:26",
+        1,
+        "By Friday",
+        "en"
+      ],
+      [
+        "16:27",
+        0,
+        "I literally haven't opened mine since March",
+        "en"
+      ],
+      [
+        "16:29",
+        1,
+        "Then just return it",
+        "en"
+      ],
+      [
+        "16:30",
+        0,
+        "Are you keeping your notes from this class",
+        "en"
+      ],
+      [
+        "16:32",
+        1,
+        "Some of them",
+        "en"
+      ],
+      [
+        "16:33",
+        0,
+        "You're so prepared for college",
+        "en"
+      ],
+      [
+        "16:35",
+        1,
+        "It's just a folder of PDFs.",
+        "en"
+      ]
+    ]
   },
   {
     "d": "2024.05.07",
@@ -153,30 +240,12 @@
     "role": ""
   },
   {
-    "d": "2024.05.11",
-    "t": "21:16",
-    "type": "Notes",
-    "title": "夏",
-    "body": "日本\n航空券\n渡米準備",
-    "lang": "ja",
-    "role": ""
-  },
-  {
-    "d": "2024.05.12",
-    "t": "20:46",
-    "type": "Notes",
-    "title": "渡米前",
-    "body": "I-20\nビザ\n航空券\n予防接種\n寮\n保険\n携帯 SIM\n銀行口座\nクレジットカード\n荷物\n\nななの出発日まだ未定",
-    "lang": "ja",
-    "role": ""
-  },
-  {
-    "d": "2024.05.15",
-    "t": "22:01",
-    "type": "Notes",
-    "title": "読む",
-    "body": "Other Minds\nThe Sea Around Us",
-    "lang": "ja",
+    "d": "2024.05.09",
+    "t": "18:21",
+    "type": "Searches",
+    "title": "Google",
+    "body": "college placement test AP credit",
+    "lang": "en",
     "role": ""
   },
   {
@@ -258,5 +327,278 @@
         "ja"
       ]
     ]
+  },
+  {
+    "d": "2024.05.09",
+    "t": "22:01",
+    "type": "Searches",
+    "title": "Google",
+    "body": "cephalopod behavioral ecology research",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.05.09",
+    "t": "22:17",
+    "type": "Searches",
+    "title": "Google",
+    "body": "octopus cognition research laboratory",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.05.09",
+    "t": "22:31",
+    "type": "Searches",
+    "title": "Google",
+    "body": "cephalopod field research methods",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.05.10",
+    "t": "17:36",
+    "type": "Messages",
+    "p": "mom",
+    "chat": [
+      [
+        "17:36",
+        0,
+        "今日何時に帰る？",
+        "ja"
+      ],
+      [
+        "17:37",
+        1,
+        "7時くらい",
+        "ja"
+      ],
+      [
+        "17:38",
+        0,
+        "はーい",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2024.05.11",
+    "t": "21:16",
+    "type": "Notes",
+    "title": "夏",
+    "body": "日本\n航空券\n渡米準備",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.05.11",
+    "t": "21:16",
+    "type": "Messages",
+    "p": "kakyoin",
+    "chat": [
+      [
+        "21:16",
+        0,
+        "もうすぐ学校終わるんだっけ",
+        "ja"
+      ],
+      [
+        "21:24",
+        1,
+        "水曜で授業は終わり",
+        "ja"
+      ],
+      [
+        "21:25",
+        0,
+        "いいなあ",
+        "ja"
+      ],
+      [
+        "21:26",
+        1,
+        "まだ卒業式がある",
+        "ja"
+      ],
+      [
+        "21:27",
+        0,
+        "アメリカ行く前に会えるといいね",
+        "ja"
+      ],
+      [
+        "21:29",
+        1,
+        "帰る日決まったら連絡する",
+        "ja"
+      ],
+      [
+        "21:31",
+        0,
+        "ななさんも一緒に来るの？",
+        "ja"
+      ],
+      [
+        "21:33",
+        1,
+        "まだ聞いてねえ",
+        "ja"
+      ],
+      [
+        "21:35",
+        0,
+        "会ってみたいな",
+        "ja"
+      ],
+      [
+        "21:37",
+        1,
+        "本人に聞いてみる",
+        "ja"
+      ],
+      [
+        "21:38",
+        0,
+        "うん",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2024.05.12",
+    "t": "09:16",
+    "type": "Searches",
+    "title": "Google",
+    "body": "母の日 花",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.05.12",
+    "t": "10:00",
+    "type": "Calendar",
+    "title": "母の日",
+    "body": "母の日",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.05.12",
+    "t": "20:00",
+    "type": "Calendar",
+    "title": "渡米前に必要なもの確認",
+    "body": "渡米前に必要なもの確認",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.05.12",
+    "t": "20:46",
+    "type": "Notes",
+    "title": "渡米前",
+    "body": "I-20\nビザ\n航空券\n予防接種\n寮\n保険\n携帯 SIM\n銀行口座\nクレジットカード\n荷物\n\nななの出発日まだ未定",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.05.15",
+    "t": "00:00",
+    "type": "Calendar",
+    "title": "Last day of classes",
+    "body": "Last day of classes",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.05.15",
+    "t": "16:21",
+    "type": "Messages",
+    "p": "zhou",
+    "chat": [
+      [
+        "16:21",
+        0,
+        "We're getting food tomorrow wanna come",
+        "en"
+      ],
+      [
+        "16:32",
+        1,
+        "Where",
+        "en"
+      ],
+      [
+        "16:33",
+        0,
+        "That burger place near school",
+        "en"
+      ],
+      [
+        "16:34",
+        1,
+        "What time",
+        "en"
+      ],
+      [
+        "16:35",
+        0,
+        "12ish",
+        "en"
+      ],
+      [
+        "16:36",
+        1,
+        "I'll come",
+        "en"
+      ],
+      [
+        "16:37",
+        0,
+        "Can't believe we're actually done",
+        "en"
+      ],
+      [
+        "16:38",
+        0,
+        "I'm gonna miss this shit",
+        "en"
+      ],
+      [
+        "16:41",
+        1,
+        "We're still here for another month",
+        "en"
+      ],
+      [
+        "16:42",
+        0,
+        "Let me be sentimental for once",
+        "en"
+      ],
+      [
+        "16:44",
+        1,
+        "lol",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2024.05.15",
+    "t": "21:21",
+    "type": "Searches",
+    "title": "Google",
+    "body": "aquarium volunteer opportunities Boston",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.05.15",
+    "t": "22:01",
+    "type": "Notes",
+    "title": "読む",
+    "body": "Other Minds\nThe Sea Around Us",
+    "lang": "ja",
+    "role": ""
   }
 ]
