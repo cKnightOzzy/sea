@@ -58,16 +58,16 @@
    Desktop ratios remain identical at different browser widths. */
 @media(min-width:801px){
   :root{
-    --archive-nav:1.10cqw;
-    --archive-heading:2.40cqw;
-    --archive-body:1.04cqw;
-    --archive-name:1.10cqw;
-    --archive-date:.91cqw;
-    --archive-role:.85cqw;
-    --archive-time:.88cqw;
-    --archive-category:1.05cqw;
-    --archive-search:.94cqw;
-    --archive-meta:.88cqw;
+    --archive-nav:0.55cqw;
+    --archive-heading:1.2cqw;
+    --archive-body:0.52cqw;
+    --archive-name:0.55cqw;
+    --archive-date:0.455cqw;
+    --archive-role:0.425cqw;
+    --archive-time:0.44cqw;
+    --archive-category:0.525cqw;
+    --archive-search:0.47cqw;
+    --archive-meta:0.44cqw;
     --archive-start:33cqw;
     --archive-width:43cqw;
     --archive-left:7cqw;
