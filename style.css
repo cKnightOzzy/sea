@@ -40,3 +40,15 @@
 .dropdown small{font-size:10px}
 .empty{font-size:13px}
 @media(max-width:600px){#nav{font-size:12px;gap:12px}.cats{gap:11px;font-size:11px}.record,.cols{grid-template-columns:75px 100px minmax(0,1fr);gap:8px}.speech{grid-template-columns:34px minmax(0,1fr);gap:6px}.speech,.body{font-size:14px}.date,.speech time{font-size:10px}.person{font-size:12px}.role{font-size:10px}}
+
+/* User-requested 150% typography scale, excluding timeline dates and page headings. */
+#nav{font-size:21px;gap:clamp(14px,2vw,30px)}
+.cats{font-size:18px;gap:18px}.arrow{font-size:15px}
+.cols{font-size:16.5px}.record{font-size:19.5px}
+.record,.cols{grid-template-columns:165px 232.5px minmax(0,1fr);gap:18px}
+.person{font-size:19.5px}.role{font-size:16.5px}.date{font-size:18px}
+.speech,.body{font-size:23.625px;line-height:1.6}
+.speech{grid-template-columns:63px minmax(0,1fr);gap:12px}.speech time{font-size:16.5px}
+.meta{font-size:16.5px}.selection{font-size:18px}.search input{font-size:16.5px}.search{width:220px}
+.dropdown{width:190px}.dropdown button{font-size:18px}.dropdown small{font-size:15px}.empty{font-size:19.5px}
+@media(max-width:800px){#nav{font-size:18px;gap:12px}.cats{font-size:16.5px;gap:11px}.record,.cols{grid-template-columns: minmax(70px,15%) minmax(85px,23%) minmax(0,1fr);gap:9px}.cols{font-size:12px;overflow-wrap:anywhere}.speech{grid-template-columns:48px minmax(0,1fr);gap:6px}.speech,.body{font-size:21px;overflow-wrap:anywhere}.date,.speech time{font-size:15px}.person{font-size:18px}.role{font-size:15px}.search{width:195px}.dropdown{width:190px}.dropdown button{overflow-wrap:anywhere}}
