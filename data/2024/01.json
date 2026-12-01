@@ -1,6 +1,33 @@
 [
   {
     "d": "2024.01.25",
+    "t": "07:32",
+    "type": "Searches",
+    "title": "Google",
+    "body": "今日 天気",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.01.25",
+    "t": "12:18",
+    "type": "Searches",
+    "title": "Google",
+    "body": "近くのレストラン 予約",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.01.25",
+    "t": "12:24",
+    "type": "Searches",
+    "title": "Google",
+    "body": "映画 上映時間",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.01.25",
     "t": "15:41",
     "type": "Messages",
     "p": "nana",
@@ -122,6 +149,33 @@
     ]
   },
   {
+    "d": "2024.01.25",
+    "t": "16:00",
+    "type": "Calendar",
+    "title": "なな",
+    "body": "なな",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.01.25",
+    "t": "23:16",
+    "type": "Searches",
+    "title": "Google",
+    "body": "中国 デート 割り勘",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.01.26",
+    "t": "09:12",
+    "type": "Mail",
+    "title": "Office of Undergraduate Admissions",
+    "body": "Next Steps for Admitted Students\n\nDear Jotaro,\n\nCongratulations again on your admission to the Class of 2028!\n\nPlease review your admitted student portal for information regarding enrollment, housing, and upcoming deadlines. Additional information for international students will be available in the coming weeks.\n\nWe look forward to welcoming you this fall.\n\nOffice of Undergraduate Admissions",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2024.01.26",
     "t": "17:21",
     "type": "Messages",
@@ -176,6 +230,24 @@
         "ja"
       ]
     ]
+  },
+  {
+    "d": "2024.01.26",
+    "t": "18:41",
+    "type": "Searches",
+    "title": "Google",
+    "body": "大学 enrollment deposit deadline",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.01.26",
+    "t": "18:46",
+    "type": "Searches",
+    "title": "Google",
+    "body": "international student I-20 processing time",
+    "lang": "en",
+    "role": ""
   },
   {
     "d": "2024.01.27",
@@ -302,6 +374,60 @@
     ]
   },
   {
+    "d": "2024.01.28",
+    "t": "14:33",
+    "type": "Searches",
+    "title": "Google",
+    "body": "鼻が長い 深海魚 サメ",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.01.28",
+    "t": "14:36",
+    "type": "Searches",
+    "title": "Google",
+    "body": "ミツクリザメ",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.01.28",
+    "t": "14:39",
+    "type": "Searches",
+    "title": "Google",
+    "body": "goblin shark jaw mechanism",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.01.28",
+    "t": "14:45",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Mitsukurina owstoni habitat",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.01.28",
+    "t": "15:02",
+    "type": "Searches",
+    "title": "Google",
+    "body": "深海魚 水圧 なぜ潰れない",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.01.29",
+    "t": "00:00",
+    "type": "Calendar",
+    "title": "Biology worksheet",
+    "body": "終日",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2024.01.29",
     "t": "21:13",
     "type": "Messages",
@@ -382,101 +508,11 @@
     ]
   },
   {
-    "d": "2024.01.25",
-    "t": "07:32",
-    "type": "Searches",
-    "title": "Google",
-    "body": "今日 天気",
-    "lang": "en",
-    "role": ""
-  },
-  {
-    "d": "2024.01.25",
-    "t": "12:18",
-    "type": "Searches",
-    "title": "Google",
-    "body": "近くのレストラン 予約",
-    "lang": "ja",
-    "role": ""
-  },
-  {
-    "d": "2024.01.25",
-    "t": "12:24",
-    "type": "Searches",
-    "title": "Google",
-    "body": "映画 上映時間",
-    "lang": "en",
-    "role": ""
-  },
-  {
-    "d": "2024.01.25",
-    "t": "23:16",
-    "type": "Searches",
-    "title": "Google",
-    "body": "中国 デート 割り勘",
-    "lang": "ja",
-    "role": ""
-  },
-  {
-    "d": "2024.01.26",
-    "t": "18:41",
-    "type": "Searches",
-    "title": "Google",
-    "body": "大学 enrollment deposit deadline",
-    "lang": "en",
-    "role": ""
-  },
-  {
-    "d": "2024.01.26",
-    "t": "18:46",
-    "type": "Searches",
-    "title": "Google",
-    "body": "international student I-20 processing time",
-    "lang": "en",
-    "role": ""
-  },
-  {
-    "d": "2024.01.28",
-    "t": "14:33",
-    "type": "Searches",
-    "title": "Google",
-    "body": "鼻が長い 深海魚 サメ",
-    "lang": "ja",
-    "role": ""
-  },
-  {
-    "d": "2024.01.28",
-    "t": "14:36",
-    "type": "Searches",
-    "title": "Google",
-    "body": "ミツクリザメ",
-    "lang": "ja",
-    "role": ""
-  },
-  {
-    "d": "2024.01.28",
-    "t": "14:39",
-    "type": "Searches",
-    "title": "Google",
-    "body": "goblin shark jaw mechanism",
-    "lang": "en",
-    "role": ""
-  },
-  {
-    "d": "2024.01.28",
-    "t": "14:45",
-    "type": "Searches",
-    "title": "Google",
-    "body": "Mitsukurina owstoni habitat",
-    "lang": "en",
-    "role": ""
-  },
-  {
-    "d": "2024.01.28",
-    "t": "15:02",
-    "type": "Searches",
-    "title": "Google",
-    "body": "深海魚 水圧 なぜ潰れない",
+    "d": "2024.01.29",
+    "t": "21:36",
+    "type": "Notes",
+    "title": "大学",
+    "body": "Enrollment\nI-20\nHousing\nHealth forms\nFinal transcript\n\n締切確認",
     "lang": "ja",
     "role": ""
   },
@@ -508,6 +544,107 @@
     "role": ""
   },
   {
+    "d": "2024.01.29",
+    "t": "22:16",
+    "type": "Notes",
+    "title": "履修",
+    "body": "Intro Biology\nGeneral Chemistry\nCalculus\nEcology\nEvolution\n\n海洋生物関連は何年から取れるか確認",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.01.30",
+    "t": "19:32",
+    "type": "Messages",
+    "p": "lin",
+    "chat": [
+      [
+        "19:32",
+        0,
+        "Hey did you finish the bio worksheet",
+        "en"
+      ],
+      [
+        "19:38",
+        1,
+        "Yeah",
+        "en"
+      ],
+      [
+        "19:39",
+        0,
+        "What did you get for 7",
+        "en"
+      ],
+      [
+        "19:41",
+        1,
+        "Which part",
+        "en"
+      ],
+      [
+        "19:41",
+        0,
+        "b",
+        "en"
+      ],
+      [
+        "19:43",
+        1,
+        "[图片]",
+        "en"
+      ],
+      [
+        "19:44",
+        0,
+        "Oh wait I completely forgot about glycolysis",
+        "en"
+      ],
+      [
+        "19:45",
+        1,
+        "Read the question again. It's asking for the net yield.",
+        "en"
+      ],
+      [
+        "19:46",
+        0,
+        "OH",
+        "en"
+      ],
+      [
+        "19:46",
+        0,
+        "Thank youuu",
+        "en"
+      ],
+      [
+        "19:49",
+        0,
+        "Are you still going to take the final seriously lol",
+        "en"
+      ],
+      [
+        "19:51",
+        1,
+        "Why wouldn't I",
+        "en"
+      ],
+      [
+        "19:52",
+        0,
+        "We're literally already in college",
+        "en"
+      ],
+      [
+        "19:54",
+        1,
+        "Not yet.",
+        "en"
+      ]
+    ]
+  },
+  {
     "d": "2024.01.30",
     "t": "19:48",
     "type": "Searches",
@@ -526,22 +663,24 @@
     "role": ""
   },
   {
-    "d": "2024.01.25",
-    "t": "16:00",
-    "type": "Calendar",
-    "title": "なな",
-    "body": "なな",
-    "lang": "ja",
-    "role": ""
-  },
-  {
-    "d": "2024.01.29",
-    "t": "00:00",
-    "type": "Calendar",
-    "title": "Biology worksheet",
-    "body": "終日",
-    "lang": "en",
-    "role": ""
+    "d": "2024.01.31",
+    "t": "08:12",
+    "type": "Messages",
+    "p": "zhou",
+    "chat": [
+      [
+        "08:12",
+        0,
+        "You at school yet?",
+        "en"
+      ],
+      [
+        "08:13",
+        1,
+        "Almost.",
+        "en"
+      ]
+    ]
   },
   {
     "d": "2024.01.31",
@@ -550,33 +689,6 @@
     "title": "大学の書類確認",
     "body": "大学の書類確認",
     "lang": "ja",
-    "role": ""
-  },
-  {
-    "d": "2024.01.29",
-    "t": "21:36",
-    "type": "Notes",
-    "title": "大学",
-    "body": "Enrollment\nI-20\nHousing\nHealth forms\nFinal transcript\n\n締切確認",
-    "lang": "ja",
-    "role": ""
-  },
-  {
-    "d": "2024.01.29",
-    "t": "22:16",
-    "type": "Notes",
-    "title": "履修",
-    "body": "Intro Biology\nGeneral Chemistry\nCalculus\nEcology\nEvolution\n\n海洋生物関連は何年から取れるか確認",
-    "lang": "ja",
-    "role": ""
-  },
-  {
-    "d": "2024.01.26",
-    "t": "09:12",
-    "type": "Mail",
-    "title": "Office of Undergraduate Admissions",
-    "body": "Next Steps for Admitted Students\n\nDear Jotaro,\n\nCongratulations again on your admission to the Class of 2028!\n\nPlease review your admitted student portal for information regarding enrollment, housing, and upcoming deadlines. Additional information for international students will be available in the coming weeks.\n\nWe look forward to welcoming you this fall.\n\nOffice of Undergraduate Admissions",
-    "lang": "en",
     "role": ""
   }
 ]
