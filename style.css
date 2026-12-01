@@ -3,13 +3,13 @@
 
 /* Approved desktop studio settings — reference viewport 1440 x 900. */
 :root{
-  --archive-nav:14.5px;
-  --archive-heading:33px;
-  --archive-body:13.5px;
-  --archive-name:14.5px;
-  --archive-aux:12px;
-  --archive-category:14px;
-  --archive-search:12.5px;
+  --archive-nav:26.1px;
+  --archive-heading:59.4px;
+  --archive-body:24.3px;
+  --archive-name:26.1px;
+  --archive-aux:21.6px;
+  --archive-category:25.2px;
+  --archive-search:22.5px;
   --archive-start:33%;
   --archive-line:1.7;
   --archive-padding:13px;
@@ -52,3 +52,6 @@
 .speech,.body{font-size:13.5px}.person{font-size:12px}.date,.role,.speech time{font-size:10px}
 .selection,.dropdown button{font-size:12px}.dropdown small{font-size:10px}
 }
+
+/* Larger desktop typography; retain approved record alignment. */
+@media(min-width:801px){.record>div{min-width:0;overflow-wrap:anywhere}.date{white-space:normal}.speech time{white-space:nowrap}.speech{grid-template-columns:50px minmax(0,1fr)}.dropdown button{overflow-wrap:anywhere}}
