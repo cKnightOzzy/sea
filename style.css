@@ -3,13 +3,13 @@
 
 /* Approved desktop studio settings — reference viewport 1440 x 900. */
 :root{
-  --archive-nav:26.1px;
-  --archive-heading:59.4px;
-  --archive-body:24.3px;
-  --archive-name:26.1px;
-  --archive-aux:21.6px;
-  --archive-category:25.2px;
-  --archive-search:22.5px;
+  --archive-nav:18.85px;
+  --archive-heading:42.9px;
+  --archive-body:17.55px;
+  --archive-name:18.85px;
+  --archive-aux:15.6px;
+  --archive-category:18.2px;
+  --archive-search:16.25px;
   --archive-start:33%;
   --archive-line:1.7;
   --archive-padding:13px;
