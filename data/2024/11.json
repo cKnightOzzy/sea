@@ -1,0 +1,1842 @@
+[
+  {
+    "d": "2024.11.01",
+    "t": "12:16",
+    "type": "Messages",
+    "p": "nathanmiller",
+    "chat": [
+      [
+        "12:16",
+        0,
+        "[照片]",
+        "zh"
+      ],
+      [
+        "12:17",
+        0,
+        "Found this from last night",
+        "en"
+      ],
+      [
+        "12:36",
+        1,
+        "Who took that",
+        "en"
+      ],
+      [
+        "12:37",
+        0,
+        "Maya I think",
+        "en"
+      ],
+      [
+        "12:39",
+        0,
+        "Your girlfriend was very entertained",
+        "en"
+      ],
+      [
+        "12:41",
+        1,
+        "She usually is",
+        "en"
+      ],
+      [
+        "12:42",
+        0,
+        "LMAO",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2024.11.01",
+    "t": "15:00",
+    "type": "Calendar",
+    "title": "Lab annotation",
+    "body": "Lab annotation",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.02",
+    "t": "13:36",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Bluetooth headphones audio delay",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.02",
+    "t": "16:36",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "16:36",
+        0,
+        "帮我看看你的雨伞是不是在我这里",
+        "zh"
+      ],
+      [
+        "",
+        1,
+        "黒いやつ？",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2024.11.03",
+    "t": "13:16",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "13:16",
+        0,
+        "我发现我现在会不自觉学你讲话",
+        "zh"
+      ],
+      [
+        "13:23",
+        1,
+        "何て",
+        "ja"
+      ],
+      [
+        "13:24",
+        0,
+        "有人一直说话的时候我脑子里第一反应是やかましい",
+        "zh"
+      ],
+      [
+        "13:26",
+        1,
+        "言ってないだろうな",
+        "ja"
+      ],
+      [
+        "13:27",
+        0,
+        "没有我又不是你",
+        "zh"
+      ],
+      [
+        "13:29",
+        1,
+        "笑",
+        "zh"
+      ],
+      [
+        "13:30",
+        0,
+        "你看我本来是一个多么和善的人",
+        "zh"
+      ],
+      [
+        "13:32",
+        1,
+        "元からだろ",
+        "ja"
+      ],
+      [
+        "13:33",
+        0,
+        "谢谢你说我本来就很和善",
+        "zh"
+      ],
+      [
+        "13:35",
+        1,
+        "そうじゃねえよ",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2024.11.03",
+    "t": "20:16",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Boston daylight saving time ends",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.04",
+    "t": "10:36",
+    "type": "Mail",
+    "title": "Professor Morgan",
+    "body": "Acoustic Survey Discussion\n\nHi Jotaro,\n\nSarah mentioned your question about the relationship between acoustic detections and animal abundance during last week's meeting.\n\nThis is an important methodological issue in passive acoustic monitoring. I've attached a review article that introduces several approaches to accounting for detection probability and calling behavior.\n\nSome of the statistical material may be unfamiliar, so don't worry about following every derivation.\n\nBest,\\\nA. Morgan",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.04",
+    "t": "16:36",
+    "type": "Messages",
+    "p": "sarahkim",
+    "chat": [
+      [
+        "16:36",
+        0,
+        "Hey, do you still have your notes from Thursday's meeting?",
+        "en"
+      ],
+      [
+        "16:43",
+        1,
+        "Yeah",
+        "en"
+      ],
+      [
+        "16:44",
+        0,
+        "Do you remember the question about detection frequency?",
+        "en"
+      ],
+      [
+        "16:46",
+        1,
+        "The number of detections doesn't necessarily correspond to the number of individuals",
+        "en"
+      ],
+      [
+        "16:47",
+        1,
+        "Some individuals may vocalize more often than others",
+        "en"
+      ],
+      [
+        "16:49",
+        0,
+        "Right",
+        "en"
+      ],
+      [
+        "16:50",
+        0,
+        "Morgan was asking which student brought that up",
+        "en"
+      ],
+      [
+        "16:52",
+        1,
+        "Oh",
+        "en"
+      ],
+      [
+        "16:53",
+        0,
+        "I'll tell him it was you",
+        "en"
+      ],
+      [
+        "16:54",
+        1,
+        "Thanks",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2024.11.04",
+    "t": "19:00",
+    "type": "Calendar",
+    "title": "Student gathering",
+    "body": "Student gathering",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.04",
+    "t": "21:36",
+    "type": "Searches",
+    "title": "Google",
+    "body": "passive acoustic monitoring detection probability",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.04",
+    "t": "22:16",
+    "type": "Notes",
+    "title": "Detection probability",
+    "body": "鳴き声の数から個体数を推定する問題。\n\n個体による発声頻度の違い。\n\n録音範囲。\n\n背景雑音。\n\n論文の統計部分がまだ分からない。\n\n春に統計を取る。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.11.05",
+    "t": "12:16",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "12:16",
+        0,
+        "你昨天回去之后还好吗",
+        "zh"
+      ],
+      [
+        "12:36",
+        1,
+        "普通",
+        "zh"
+      ],
+      [
+        "12:37",
+        0,
+        "你后来怎么一副很不高兴的样子",
+        "zh"
+      ],
+      [
+        "12:41",
+        1,
+        "楽しそうだったな",
+        "ja"
+      ],
+      [
+        "12:42",
+        0,
+        "什么",
+        "zh"
+      ],
+      [
+        "12:46",
+        1,
+        "昨日ずっと話してた奴",
+        "ja"
+      ],
+      [
+        "12:47",
+        0,
+        "谁啊",
+        "zh"
+      ],
+      [
+        "12:49",
+        1,
+        "名前までは知らねえよ",
+        "ja"
+      ],
+      [
+        "12:50",
+        0,
+        "哦那个来问我专业的男生？",
+        "zh"
+      ],
+      [
+        "12:51",
+        0,
+        "怎么了",
+        "zh"
+      ],
+      [
+        "12:56",
+        1,
+        "You two seemed to get along pretty well",
+        "en"
+      ],
+      [
+        "12:58",
+        0,
+        "你什么意思",
+        "zh"
+      ],
+      [
+        "13:02",
+        1,
+        "別に",
+        "ja"
+      ],
+      [
+        "13:04",
+        0,
+        "Then don’t talk to me like that",
+        "en"
+      ],
+      [
+        "13:08",
+        1,
+        "……",
+        "ja"
+      ],
+      [
+        "13:10",
+        0,
+        "我不想跟你说了",
+        "zh"
+      ]
+    ]
+  },
+  {
+    "d": "2024.11.05",
+    "t": "17:32",
+    "type": "Mail",
+    "title": "Professor Morgan",
+    "body": "Re: Acoustic Survey Discussion\n\nDear Professor Morgan,\n\nThank you for the article.\n\nI have started reading it and will look into the statistical concepts I am unfamiliar with.\n\nBest,\\\nJotaro",
+    "lang": "en",
+    "role": "Sent"
+  },
+  {
+    "d": "2024.11.05",
+    "t": "23:16",
+    "type": "Searches",
+    "title": "Google",
+    "body": "日本語 英語 嫌味 意味",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.11.06",
+    "t": "00:12",
+    "type": "Searches",
+    "title": "Google",
+    "body": "winter break academic calendar",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.06",
+    "t": "07:16",
+    "type": "Messages",
+    "p": "kakyoin",
+    "chat": [
+      [
+        "07:16",
+        0,
+        "最近どう？",
+        "ja"
+      ],
+      [
+        "12:36",
+        1,
+        "普通",
+        "ja"
+      ],
+      [
+        "12:38",
+        0,
+        "そっちはもう寒い？",
+        "ja"
+      ],
+      [
+        "12:40",
+        1,
+        "かなり",
+        "ja"
+      ],
+      [
+        "12:41",
+        0,
+        "ななさんも元気？",
+        "ja"
+      ],
+      [
+        "12:46",
+        1,
+        "知らねえ",
+        "ja"
+      ],
+      [
+        "12:48",
+        0,
+        "あら",
+        "ja"
+      ],
+      [
+        "12:49",
+        0,
+        "何かあった？",
+        "ja"
+      ],
+      [
+        "12:52",
+        1,
+        "ちょっとな",
+        "ja"
+      ],
+      [
+        "12:53",
+        0,
+        "話す？",
+        "ja"
+      ],
+      [
+        "12:56",
+        1,
+        "いや、いい",
+        "ja"
+      ],
+      [
+        "12:57",
+        0,
+        "そっか",
+        "ja"
+      ],
+      [
+        "12:58",
+        0,
+        "まあいつでも聞くよ",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2024.11.07",
+    "t": "10:00",
+    "type": "Calendar",
+    "title": "Chemistry quiz",
+    "body": "Chemistry quiz",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.07",
+    "t": "13:36",
+    "type": "Searches",
+    "title": "Google",
+    "body": "campus library closing time",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.07",
+    "t": "19:16",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "19:16",
+        1,
+        "明日授業何時まで",
+        "ja"
+      ],
+      [
+        "20:06",
+        0,
+        "四点",
+        "zh"
+      ],
+      [
+        "20:11",
+        1,
+        "会って話したい",
+        "ja"
+      ],
+      [
+        "20:23",
+        0,
+        "好",
+        "zh"
+      ],
+      [
+        "20:26",
+        1,
+        "迎えに行く",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2024.11.08",
+    "t": "15:56",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "15:56",
+        1,
+        "外にいる",
+        "zh"
+      ],
+      [
+        "16:02",
+        0,
+        "马上",
+        "zh"
+      ],
+      [
+        "22:36",
+        0,
+        "到学校了跟我说一下",
+        "zh"
+      ],
+      [
+        "22:49",
+        1,
+        "着いた",
+        "ja"
+      ],
+      [
+        "22:51",
+        0,
+        "好",
+        "zh"
+      ],
+      [
+        "22:53",
+        1,
+        "今日はありがとう",
+        "ja"
+      ],
+      [
+        "22:55",
+        0,
+        "以后不可以这样了",
+        "zh"
+      ],
+      [
+        "22:57",
+        1,
+        "ああ",
+        "ja"
+      ],
+      [
+        "22:58",
+        0,
+        "おやすみ",
+        "ja"
+      ],
+      [
+        "22:59",
+        1,
+        "おやすみ",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2024.11.08",
+    "t": "16:00",
+    "type": "Calendar",
+    "title": "なな迎え",
+    "body": "なな迎え",
+    "lang": "ja",
+    "role": "个人"
+  },
+  {
+    "d": "2024.11.08",
+    "t": "23:16",
+    "type": "Notes",
+    "title": "週末",
+    "body": "Lab report\n\n洗濯\n\nななと昼\n\n次から予定は先に聞く。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.11.09",
+    "t": "12:36",
+    "type": "Messages",
+    "p": "nathanmiller",
+    "chat": [
+      [
+        "12:36",
+        0,
+        "You want coffee?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Black, thanks",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2024.11.09",
+    "t": "18:16",
+    "type": "Searches",
+    "title": "Google",
+    "body": "seafood pasta restaurant Boston",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.10",
+    "t": "18:16",
+    "type": "Messages",
+    "p": "mayapatel",
+    "chat": [
+      [
+        "18:16",
+        0,
+        "Do you know if the lab report needs a separate conclusion",
+        "en"
+      ],
+      [
+        "18:26",
+        1,
+        "The rubric says discussion and conclusion can be combined",
+        "en"
+      ],
+      [
+        "18:27",
+        0,
+        "Oh thank god",
+        "en"
+      ],
+      [
+        "18:28",
+        0,
+        "I'm so tired of this semester already",
+        "en"
+      ],
+      [
+        "18:31",
+        1,
+        "Three more weeks",
+        "en"
+      ],
+      [
+        "18:32",
+        0,
+        "Don't remind me",
+        "en"
+      ],
+      [
+        "18:33",
+        1,
+        "You brought it up",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2024.11.10",
+    "t": "21:36",
+    "type": "Searches",
+    "title": "Google",
+    "body": "confidence interval biology experiment",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.10",
+    "t": "23:59",
+    "type": "Calendar",
+    "title": "Biology lab report",
+    "body": "Biology lab report",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.11",
+    "t": "09:16",
+    "type": "Mail",
+    "title": "Registrar",
+    "body": "Spring Course Registration\n\nDear students,\n\nRegistration for the spring semester will open according to your assigned registration time.\n\nPlease review your academic requirements and resolve any outstanding advising holds before attempting to register.\n\nCourse availability may change throughout the registration period.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.11",
+    "t": "17:16",
+    "type": "Searches",
+    "title": "Google",
+    "body": "undergraduate statistics course prerequisites",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.12",
+    "t": "12:36",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "12:36",
+        0,
+        "我今天下课之后突然觉得",
+        "zh"
+      ],
+      [
+        "12:37",
+        0,
+        "我真的好喜欢学文学",
+        "zh"
+      ],
+      [
+        "12:46",
+        1,
+        "何かあったのか",
+        "ja"
+      ],
+      [
+        "12:47",
+        0,
+        "没有特别的事情",
+        "zh"
+      ],
+      [
+        "12:48",
+        0,
+        "就是今天大家讲到一些东西",
+        "zh"
+      ],
+      [
+        "12:48",
+        0,
+        "I realized I’d missed so much when I read it on my own",
+        "en"
+      ],
+      [
+        "12:49",
+        0,
+        "好神奇",
+        "zh"
+      ],
+      [
+        "12:51",
+        1,
+        "いいな",
+        "ja"
+      ],
+      [
+        "12:52",
+        0,
+        "I’m glad I didn’t listen to people telling me to pick a more practical major",
+        "en"
+      ],
+      [
+        "12:54",
+        1,
+        "You wouldn’t have listened anyway",
+        "en"
+      ],
+      [
+        "12:55",
+        0,
+        "哈哈哈哈哈哈哈哈哈",
+        "zh"
+      ],
+      [
+        "12:56",
+        0,
+        "的确",
+        "zh"
+      ]
+    ]
+  },
+  {
+    "d": "2024.11.12",
+    "t": "15:30",
+    "type": "Calendar",
+    "title": "Lab",
+    "body": "Lab",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.13",
+    "t": "19:46",
+    "type": "Searches",
+    "title": "Google",
+    "body": "cetacean communication social learning review",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.14",
+    "t": "14:00",
+    "type": "Calendar",
+    "title": "Academic advising",
+    "body": "Academic advising",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.14",
+    "t": "14:36",
+    "type": "Mail",
+    "title": "Academic Advisor",
+    "body": "Spring Course Plan\n\nHi Jotaro,\n\nYour proposed spring schedule looks reasonable.\n\nAn introductory statistics course would be a useful addition, particularly given your interest in quantitative biological research.\n\nPlease be mindful of the workload associated with taking multiple laboratory courses in the same semester.\n\nBest,\n\nAcademic Advising",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.14",
+    "t": "22:16",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "22:16",
+        0,
+        "太郎ちゃん",
+        "ja"
+      ],
+      [
+        "22:22",
+        1,
+        "ん？",
+        "ja"
+      ],
+      [
+        "22:23",
+        0,
+        "我有点不开心",
+        "zh"
+      ],
+      [
+        "22:25",
+        1,
+        "どうした",
+        "ja"
+      ],
+      [
+        "22:27",
+        0,
+        "不知道",
+        "zh"
+      ],
+      [
+        "22:28",
+        0,
+        "就是感觉这两天有点累",
+        "zh"
+      ],
+      [
+        "22:29",
+        0,
+        "也没有特别发生什么事情",
+        "zh"
+      ],
+      [
+        "22:32",
+        1,
+        "そっち行こうか",
+        "ja"
+      ],
+      [
+        "22:34",
+        0,
+        "你不是还要写东西吗",
+        "zh"
+      ],
+      [
+        "22:36",
+        1,
+        "持っていく",
+        "ja"
+      ],
+      [
+        "22:38",
+        0,
+        "不用啦",
+        "zh"
+      ],
+      [
+        "22:39",
+        0,
+        "我觉得我一会儿睡一觉就好了",
+        "zh"
+      ],
+      [
+        "22:41",
+        1,
+        "電話だけでもするか",
+        "ja"
+      ],
+      [
+        "22:43",
+        0,
+        "好",
+        "zh"
+      ]
+    ]
+  },
+  {
+    "d": "2024.11.14",
+    "t": "22:37",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Boston cafe delivery late night",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.15",
+    "t": "09:16",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "09:16",
+        1,
+        "今日どうだ",
+        "ja"
+      ],
+      [
+        "10:36",
+        0,
+        "もう大丈夫",
+        "ja"
+      ],
+      [
+        "10:37",
+        0,
+        "睡了十个小时",
+        "zh"
+      ],
+      [
+        "10:41",
+        1,
+        "よかった",
+        "ja"
+      ],
+      [
+        "10:42",
+        0,
+        "ありがとう太郎ちゃん",
+        "ja"
+      ],
+      [
+        "10:43",
+        1,
+        "飯ちゃんと食えよ",
+        "ja"
+      ],
+      [
+        "10:44",
+        0,
+        "はーい",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2024.11.15",
+    "t": "12:16",
+    "type": "Searches",
+    "title": "Google",
+    "body": "低気圧 頭痛",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.11.16",
+    "t": "10:36",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "10:36",
+        0,
+        "今日何時に会いますか",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "2時でいい？",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2024.11.16",
+    "t": "12:30",
+    "type": "Calendar",
+    "title": "なな",
+    "body": "なな",
+    "lang": "ja",
+    "role": "个人"
+  },
+  {
+    "d": "2024.11.17",
+    "t": "14:36",
+    "type": "Messages",
+    "p": "zhou",
+    "chat": [
+      [
+        "14:36",
+        0,
+        "[下雪照片]",
+        "zh"
+      ],
+      [
+        "14:37",
+        0,
+        "I am actually going to die here",
+        "en"
+      ],
+      [
+        "14:46",
+        1,
+        "Get better gloves",
+        "en"
+      ],
+      [
+        "14:47",
+        0,
+        "You've been telling me to buy clothes since April",
+        "en"
+      ],
+      [
+        "14:49",
+        1,
+        "Apparently you haven't listened",
+        "en"
+      ],
+      [
+        "14:50",
+        0,
+        "Fair",
+        "en"
+      ],
+      [
+        "14:52",
+        0,
+        "You going home for winter break",
+        "en"
+      ],
+      [
+        "14:54",
+        1,
+        "Probably",
+        "en"
+      ],
+      [
+        "14:55",
+        0,
+        "Let's meet up if we overlap",
+        "en"
+      ],
+      [
+        "14:57",
+        1,
+        "Sure",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2024.11.17",
+    "t": "14:46",
+    "type": "Searches",
+    "title": "Google",
+    "body": "winter gloves touchscreen",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.18",
+    "t": "09:00",
+    "type": "Calendar",
+    "title": "Spring registration",
+    "body": "Spring registration",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.18",
+    "t": "21:36",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Boston Tokyo flights December",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.18",
+    "t": "21:49",
+    "type": "Searches",
+    "title": "Google",
+    "body": "winter break dorm closure",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.18",
+    "t": "22:06",
+    "type": "Notes",
+    "title": "冬休み",
+    "body": "試験最終日確認。\n\n帰国便。\n\n花京院。\n\n母さんに日程送る。\n\nななの予定も確認。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.11.19",
+    "t": "08:16",
+    "type": "Messages",
+    "p": "kakyoin",
+    "chat": [
+      [
+        "08:16",
+        0,
+        "冬休み帰ってくる？",
+        "ja"
+      ],
+      [
+        "12:36",
+        1,
+        "帰る予定",
+        "ja"
+      ],
+      [
+        "12:38",
+        0,
+        "年末？",
+        "ja"
+      ],
+      [
+        "12:40",
+        1,
+        "試験終わってから",
+        "ja"
+      ],
+      [
+        "12:41",
+        0,
+        "じゃあどこかで会えそうだね",
+        "ja"
+      ],
+      [
+        "12:43",
+        1,
+        "ああ",
+        "ja"
+      ],
+      [
+        "12:44",
+        0,
+        "今度はちゃんと営業してる店調べておくよ",
+        "ja"
+      ],
+      [
+        "12:46",
+        1,
+        "頼む",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2024.11.19",
+    "t": "15:16",
+    "type": "Mail",
+    "title": "Sarah Kim",
+    "body": "Additional Annotation Files\n\nHi Jotaro,\n\nI've added a small set of new recordings to your folder.\n\nUnlike the previous exercises, these recordings have not yet been annotated. Your labels will be reviewed independently before being incorporated into the project dataset.\n\nPlease continue flagging uncertain events and keep your original notes.\n\nThere is no deadline before Thanksgiving. Focus on your coursework first.\n\nSarah",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.19",
+    "t": "15:30",
+    "type": "Calendar",
+    "title": "New acoustic files",
+    "body": "New acoustic files",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.20",
+    "t": "20:36",
+    "type": "Searches",
+    "title": "Google",
+    "body": "marine biology undergraduate summer internships",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.20",
+    "t": "20:53",
+    "type": "Searches",
+    "title": "Google",
+    "body": "NOAA undergraduate opportunities",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.21",
+    "t": "15:16",
+    "type": "Messages",
+    "p": "mayapatel",
+    "chat": [
+      [
+        "15:16",
+        0,
+        "Lab got moved to room 204",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Got it",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2024.11.22",
+    "t": "11:36",
+    "type": "Mail",
+    "title": "Residential Life",
+    "body": "Thanksgiving Break Information\n\nDear residents,\n\nResidence halls will remain accessible during Thanksgiving break.\n\nPlease note that dining hall hours and campus services will operate on a reduced schedule.\n\nStudents remaining on campus should review the updated dining and transportation information before the break.\n\nResidential Life",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.22",
+    "t": "17:16",
+    "type": "Messages",
+    "p": "nathanmiller",
+    "chat": [
+      [
+        "17:16",
+        0,
+        "What are you doing for Thanksgiving",
+        "en"
+      ],
+      [
+        "17:26",
+        1,
+        "Staying here",
+        "en"
+      ],
+      [
+        "17:27",
+        0,
+        "My parents asked if anyone on the floor needed somewhere to go",
+        "en"
+      ],
+      [
+        "17:28",
+        0,
+        "You're welcome to come over",
+        "en"
+      ],
+      [
+        "17:31",
+        1,
+        "Thanks",
+        "en"
+      ],
+      [
+        "17:32",
+        1,
+        "I think my girlfriend and I have plans though",
+        "en"
+      ],
+      [
+        "17:33",
+        0,
+        "Cool just wanted to ask",
+        "en"
+      ],
+      [
+        "17:35",
+        1,
+        "Appreciate it",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2024.11.22",
+    "t": "17:41",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Boston Thanksgiving grocery store hours",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.22",
+    "t": "18:00",
+    "type": "Calendar",
+    "title": "Dinner — Nathan / Maya",
+    "body": "Dinner — Nathan / Maya",
+    "lang": "en",
+    "role": "个人"
+  },
+  {
+    "d": "2024.11.24",
+    "t": "20:16",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "20:16",
+        0,
+        "我们感恩节干嘛",
+        "zh"
+      ],
+      [
+        "20:21",
+        1,
+        "どっか行きたいとこあるか",
+        "ja"
+      ],
+      [
+        "20:22",
+        0,
+        "好像大家都去纽约",
+        "zh"
+      ],
+      [
+        "20:23",
+        0,
+        "但是我现在觉得坐几个小时的车好麻烦",
+        "zh"
+      ],
+      [
+        "20:25",
+        1,
+        "じゃあ近場でいいだろ",
+        "ja"
+      ],
+      [
+        "20:26",
+        0,
+        "要不然找个地方一起做饭",
+        "zh"
+      ],
+      [
+        "20:29",
+        1,
+        "何作る",
+        "ja"
+      ],
+      [
+        "20:30",
+        0,
+        "我还没想好",
+        "zh"
+      ],
+      [
+        "20:31",
+        0,
+        "其实我就是很想吃自己煮的东西",
+        "zh"
+      ],
+      [
+        "20:33",
+        1,
+        "キッチン使えるか確認しとく",
+        "ja"
+      ],
+      [
+        "20:34",
+        0,
+        "やった〜",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2024.11.24",
+    "t": "20:46",
+    "type": "Searches",
+    "title": "Google",
+    "body": "student residence shared kitchen rules",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.25",
+    "t": "14:00",
+    "type": "Calendar",
+    "title": "航空券予約",
+    "body": "航空券予約",
+    "lang": "ja",
+    "role": "个人"
+  },
+  {
+    "d": "2024.11.25",
+    "t": "14:16",
+    "type": "Mail",
+    "title": "Flight Booking Confirmation",
+    "body": "Your December Travel Confirmation\n\nPassenger: Jotaro Kujo\n\nDeparture: Boston\n\nDestination: Tokyo\n\nTravel date: December 18, 2024\n\nPlease review baggage allowances and international travel documentation requirements before departure.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.25",
+    "t": "21:16",
+    "type": "Searches",
+    "title": "Google",
+    "body": "生クリーム heavy cream 違い",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.11.26",
+    "t": "19:36",
+    "type": "Notes",
+    "title": "買い物",
+    "body": "牛肉\n\nパスタ\n\nトマト\n\nにんにく\n\nバター\n\n卵\n\nHeavy cream\n\nいちご\n\n小麦粉はななが持ってくる。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.11.26",
+    "t": "19:46",
+    "type": "Searches",
+    "title": "Google",
+    "body": "パスタ 茹で時間 al dente",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.11.26",
+    "t": "20:36",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "20:36",
+        0,
+        "我刚看到一个男的穿了跟你一样的裤子",
+        "zh"
+      ],
+      [
+        "",
+        1,
+        "そうか",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2024.11.27",
+    "t": "16:00",
+    "type": "Calendar",
+    "title": "食材買う",
+    "body": "食材買う",
+    "lang": "ja",
+    "role": "个人"
+  },
+  {
+    "d": "2024.11.27",
+    "t": "16:16",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "16:16",
+        1,
+        "[超市货架照片]",
+        "zh"
+      ],
+      [
+        "16:17",
+        1,
+        "これ？",
+        "ja"
+      ],
+      [
+        "16:19",
+        0,
+        "不是这个",
+        "zh"
+      ],
+      [
+        "16:20",
+        0,
+        "我要淡奶油",
+        "zh"
+      ],
+      [
+        "16:22",
+        1,
+        "Heavy creamって書いてあるぞ",
+        "ja"
+      ],
+      [
+        "16:23",
+        0,
+        "哦那就是这个",
+        "zh"
+      ],
+      [
+        "16:25",
+        1,
+        "おい",
+        "ja"
+      ],
+      [
+        "16:26",
+        0,
+        "我刚刚看错了嘛",
+        "zh"
+      ],
+      [
+        "16:28",
+        1,
+        "何個",
+        "ja"
+      ],
+      [
+        "16:29",
+        0,
+        "一つでいいよ",
+        "ja"
+      ],
+      [
+        "16:30",
+        0,
+        "我想顺便做个小蛋糕",
+        "zh"
+      ],
+      [
+        "16:32",
+        1,
+        "作れるのか",
+        "ja"
+      ],
+      [
+        "16:33",
+        0,
+        "你什么意思^^",
+        "zh"
+      ],
+      [
+        "16:35",
+        1,
+        "楽しみにしてる",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2024.11.27",
+    "t": "16:23",
+    "type": "Searches",
+    "title": "Google",
+    "body": "heavy cream whipping cream difference",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.28",
+    "t": "11:36",
+    "type": "Searches",
+    "title": "Google",
+    "body": "oven Fahrenheit Celsius",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.28",
+    "t": "13:00",
+    "type": "Calendar",
+    "title": "ななと料理",
+    "body": "ななと料理",
+    "lang": "ja",
+    "role": "个人"
+  },
+  {
+    "d": "2024.11.28",
+    "t": "13:26",
+    "type": "Searches",
+    "title": "Google",
+    "body": "ステーキ 焼き加減",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.11.28",
+    "t": "21:36",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "21:36",
+        0,
+        "我觉得我们今天真的很厉害",
+        "zh"
+      ],
+      [
+        "21:37",
+        0,
+        "[照片]",
+        "zh"
+      ],
+      [
+        "21:43",
+        1,
+        "キッチン片付ける方が大変だった",
+        "ja"
+      ],
+      [
+        "21:44",
+        0,
+        "但是你切菜切得很好啊",
+        "zh"
+      ],
+      [
+        "21:46",
+        1,
+        "普通だろ",
+        "ja"
+      ],
+      [
+        "21:47",
+        0,
+        "蛋糕呢",
+        "zh"
+      ],
+      [
+        "21:49",
+        1,
+        "うまかったよ",
+        "ja"
+      ],
+      [
+        "21:50",
+        0,
+        "ほんと？",
+        "ja"
+      ],
+      [
+        "21:51",
+        1,
+        "ほとんど食っただろ",
+        "ja"
+      ],
+      [
+        "21:52",
+        0,
+        "那就好嘿嘿",
+        "zh"
+      ],
+      [
+        "21:54",
+        0,
+        "明天我们吃剩菜",
+        "zh"
+      ],
+      [
+        "21:56",
+        1,
+        "ああ笑",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2024.11.29",
+    "t": "00:00",
+    "type": "Calendar",
+    "title": "Thanksgiving break",
+    "body": "Thanksgiving break",
+    "lang": "en",
+    "role": "个人"
+  },
+  {
+    "d": "2024.11.29",
+    "t": "12:32",
+    "type": "Searches",
+    "title": "Google",
+    "body": "cooked pasta refrigerator how long",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.30",
+    "t": "08:16",
+    "type": "Messages",
+    "p": "mom",
+    "chat": [
+      [
+        "08:16",
+        0,
+        "感謝祭はどうだった？",
+        "ja"
+      ],
+      [
+        "12:46",
+        1,
+        "ななと飯作った",
+        "ja"
+      ],
+      [
+        "12:47",
+        0,
+        "まあ！何作ったの？",
+        "ja"
+      ],
+      [
+        "12:49",
+        1,
+        "肉とパスタ",
+        "ja"
+      ],
+      [
+        "12:50",
+        1,
+        "[照片]",
+        "zh"
+      ],
+      [
+        "12:51",
+        0,
+        "美味しそう💕",
+        "ja"
+      ],
+      [
+        "12:52",
+        0,
+        "ケーキも作ったの？",
+        "ja"
+      ],
+      [
+        "12:54",
+        1,
+        "ななが",
+        "ja"
+      ],
+      [
+        "12:55",
+        0,
+        "上手ねえ！",
+        "ja"
+      ],
+      [
+        "12:56",
+        0,
+        "今度お母さんにも作ってもらおうかしら",
+        "ja"
+      ],
+      [
+        "12:58",
+        1,
+        "本人に言ってくれ",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2024.11.30",
+    "t": "14:00",
+    "type": "Calendar",
+    "title": "Library",
+    "body": "Library",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.30",
+    "t": "20:46",
+    "type": "Searches",
+    "title": "Google",
+    "body": "chemistry final exam practice questions",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.30",
+    "t": "21:16",
+    "type": "Notes",
+    "title": "Finals",
+    "body": "Chemistry — review problems\n\nBiology — lectures 12–24\n\nWriting — final revision\n\nLab files — winter break前に返す\n\n帰国前に部屋片付ける。",
+    "lang": "en",
+    "role": ""
+  }
+]
