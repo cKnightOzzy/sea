@@ -6,7 +6,7 @@ const [config,people,manifest]=await Promise.all(['timeline-config.json','data/p
 const records=(await Promise.all(manifest.map(json))).flat();
 const tabs=['Index','Messages','Mail','Searches','Notes','Calendar'],categories=['All','Personal','Family','Friends','Colleagues','Academic','Students','Other'];
 let view='Index',category='All',person='All',expanded=null,query='',day=0;
-const timeline=initTimeline(config,showDay);
+const timeline=initTimeline(config,showDay,records);
 function esc(v){return String(v??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
 function navigation(){nav.innerHTML=tabs.map(t=>'<button data-view="'+t+'" class="'+(t===(view==='Day'?'Index':view)?'on':'')+'">'+t+'</button>').join('')}
 function row(r,dayView=false){
