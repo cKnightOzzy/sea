@@ -1,4 +1,4 @@
-import {initTimeline} from './timeline.js?v=gentle-tide-1';
+import {initTimeline} from './timeline.js?v=irregular-swell-1';
 const $=s=>document.querySelector(s),page=$('#page'),nav=$('#nav');
 async function json(path){const r=await fetch(path);if(!r.ok)throw Error(path+': '+r.status);return r.json()}
 async function main(){
