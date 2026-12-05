@@ -16,8 +16,9 @@ nodes=[];let firstVisible=null,first=Math.max(0,Math.floor((offset-14-50)/step))
 for(let i=first;i<=Math.min(end,first+Math.ceil(1100/step));i++){
 let x=xFor(i)-offset;if(x< -50||x>1000)continue;if(x>=0&&firstVisible===null)firstVisible=i;
 let direction=ys[i%ys.length]<279?-1:1,y=A+direction*heightFor(i),d=dt(i).getUTCDate(),m=dt(i).getUTCMonth();
-nodes.push({i,x,y});
 if(d===1||i===0)s+='<g style="pointer-events:none"><line x1="'+x+'" x2="'+x+'" y1="'+(A-6)+'" y2="'+(A+7)+'" stroke="#eeeae0" opacity=".65" stroke-width=".7"/><text x="'+(x+5)+'" y="'+(A-direction*16)+'" font-size="10" fill="#eeeae0" opacity=".85" font-style="italic">'+months[m]+(m===0&&d===1?' '+dt(i).getUTCFullYear():'')+'</text></g>';
+if(!counts.get(fmt(i)))continue;
+nodes.push({i,x,y});
 s+='<g class="node" data-i="'+i+'"><line x1="'+x+'" x2="'+x+'" y1="'+A+'" y2="'+y+'" stroke="#6372a3" opacity=".8" stroke-width="'+c.lineWidth+'"/><circle cx="'+x+'" cy="'+y+'" r="1.2" fill="#eeeae0" opacity=".8"/><text x="'+(x+5)+'" y="'+(y+3)+'" font-size="'+c.labelSize+'" fill="#eeeae0" opacity=".82">'+String(d).padStart(2,'0')+'</text><rect x="'+(x-5)+'" y="'+(y-8)+'" width="27" height="16" fill="transparent"/></g>';
 }
 axis.innerHTML=s;if(firstVisible!==null)year.textContent=dt(firstVisible).getUTCFullYear();
@@ -34,7 +35,7 @@ line.setAttribute('stroke',on?'#eeeae0':'#6372a3');line.setAttribute('opacity',o
 function select(i){
 if(i===hover)return;hover=i;clearInterval(timer);
 if(i<0){preview.style.display='none';rect=null;highlight();return}
-let n=nodes.find(v=>v.i===i);if(!n)return;
+let n=nodes.find(v=>v.i===i);if(!n){hover=-1;preview.style.display='none';rect=null;highlight();return}
 let w=stage.clientWidth,h=stage.clientHeight,sx=w/1000,sy=h/570,px=n.x*sx,py=n.y*sy,t=fmt(i);
 preview.style.display='block';preview.textContent=t+'|';let pw=preview.offsetWidth,ph=preview.offsetHeight;
 let candidates=[{x:px+14,y:py+12},{x:px-pw-14,y:py+12},{x:px+14,y:py-ph-12},{x:px-pw-14,y:py-ph-12}];
