@@ -1629,12 +1629,6 @@
         1,
         "I'm coming.",
         "en"
-      ],
-      [
-        "07:14",
-        0,
-        "终于不用穿羽绒服了",
-        "zh"
       ]
     ]
   },
@@ -1705,18 +1699,6 @@
         0,
         "分かった。",
         "ja"
-      ],
-      [
-        "09:34",
-        0,
-        "And don't get sand in my book.",
-        "en"
-      ],
-      [
-        "09:36",
-        1,
-        "Then don't take it to the beach.",
-        "en"
       ]
     ]
   },
@@ -1784,38 +1766,6 @@
   },
   {
     "d": "2025.03.17",
-    "t": "14:15",
-    "type": "Messages",
-    "p": "nana",
-    "chat": [
-      [
-        "14:15",
-        0,
-        "That coffee is so sweet and strong at the same time.",
-        "en"
-      ],
-      [
-        "14:17",
-        1,
-        "You ordered a second one.",
-        "en"
-      ],
-      [
-        "14:19",
-        0,
-        "おいしいから。",
-        "ja"
-      ],
-      [
-        "14:21",
-        1,
-        "夕方寝れなくなるぞ。",
-        "ja"
-      ]
-    ]
-  },
-  {
-    "d": "2025.03.17",
     "t": "20:04",
     "type": "Notes",
     "title": "街",
@@ -1850,32 +1800,14 @@
       [
         "18:15",
         0,
-        "You have forty-seven photos of water.",
-        "en"
+        "[写真]",
+        "ja"
       ],
       [
-        "18:17",
-        1,
-        "Not the same water.",
-        "en"
-      ],
-      [
-        "18:19",
+        "18:15",
         0,
-        "I am aware.",
-        "en"
-      ],
-      [
-        "18:21",
-        1,
-        "Look at the bottom in the third one.",
-        "en"
-      ],
-      [
-        "18:23",
-        0,
-        "Okay, that actually is interesting.",
-        "en"
+        "[写真]",
+        "ja"
       ]
     ]
   },
@@ -1897,44 +1829,32 @@
       [
         "10:11",
         0,
-        "今日は何もしない日！",
-        "ja"
+        "can you bring my sunscreen when you come down",
+        "en"
       ],
       [
         "10:13",
         1,
-        "そうだな。",
+        "どこにある？",
         "ja"
       ],
       [
-        "10:15",
+        "10:14",
         0,
-        "I'm going to read by the pool.",
+        "my bag",
         "en"
       ],
       [
-        "10:17",
+        "10:14",
+        0,
+        "front pocket",
+        "en"
+      ],
+      [
+        "10:16",
         1,
-        "I'll be downstairs.",
-        "en"
-      ],
-      [
-        "10:19",
-        0,
-        "Doing what?",
-        "en"
-      ],
-      [
-        "10:21",
-        1,
-        "Reading.",
-        "en"
-      ],
-      [
-        "10:23",
-        0,
-        "很好，各读各的",
-        "zh"
+        "分かった",
+        "ja"
       ]
     ]
   },
@@ -1955,44 +1875,6 @@
     "body": "Science museum",
     "lang": "en",
     "role": ""
-  },
-  {
-    "d": "2025.03.20",
-    "t": "16:35",
-    "type": "Messages",
-    "p": "nana",
-    "chat": [
-      [
-        "16:35",
-        0,
-        "I liked the jellyfish room.",
-        "en"
-      ],
-      [
-        "16:37",
-        1,
-        "You stayed there longer than I did.",
-        "en"
-      ],
-      [
-        "16:39",
-        0,
-        "They look like they forgot what time is.",
-        "en"
-      ],
-      [
-        "16:41",
-        1,
-        "That's a strange description.",
-        "en"
-      ],
-      [
-        "16:43",
-        0,
-        "It's accurate to me.",
-        "en"
-      ]
-    ]
   },
   {
     "d": "2025.03.20",
@@ -2021,32 +1903,32 @@
       [
         "19:45",
         0,
-        "波士顿怎么还这么冷",
+        "到宿舍了",
+        "zh"
+      ],
+      [
+        "19:46",
+        0,
+        "好冷啊",
         "zh"
       ],
       [
         "19:47",
         1,
-        "3月だからな。",
+        "暖房つけろよ",
         "ja"
       ],
       [
         "19:49",
         0,
-        "I miss the ocean already.",
-        "en"
-      ],
-      [
-        "19:51",
-        1,
-        "We can go again.",
-        "en"
-      ],
-      [
-        "19:53",
-        0,
-        "うん。",
+        "つけた",
         "ja"
+      ],
+      [
+        "19:50",
+        0,
+        "I miss the ocean already",
+        "en"
       ]
     ]
   },
