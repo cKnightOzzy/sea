@@ -1,6 +1,7 @@
 import {initTimeline} from './timeline.js?v=taller-swell-1';
 const $=s=>document.querySelector(s),page=$('#page'),nav=$('#nav');
-async function json(path){const r=await fetch(path);if(!r.ok)throw Error(path+': '+r.status);return r.json()}
+const archiveRevision=Date.now().toString(36);
+async function json(path){const url=new URL(path,location.href);url.searchParams.set('rev',archiveRevision);const r=await fetch(url,{cache:'no-store'});if(!r.ok)throw Error(path+': '+r.status);return r.json()}
 async function main(){
 const [config,people,manifest]=await Promise.all(['timeline-config.json','data/people.json','data/manifest.json'].map(json));
 const records=(await Promise.all(manifest.map(json))).flat();
