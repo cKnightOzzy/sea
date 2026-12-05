@@ -1,4 +1,4 @@
-# 爱是一片懦弱的海
+# 海のように
 
 Static site. GitHub Pages: main / root. No build dependencies.
 
