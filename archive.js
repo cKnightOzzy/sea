@@ -5,7 +5,7 @@ async function main(){
 const [config,people,manifest]=await Promise.all(['timeline-config.json','data/people.json','data/manifest.json'].map(json));
 const records=(await Promise.all(manifest.map(json))).flat();
 const tabs=['Index','Messages','Mail','Searches','Notes','Calendar'],categories=['All','Personal','Family','Friends','Colleagues','Academic','Students','Other'];
-let view='Index',category='All',person='All',expanded=null,query='',day=0;
+let view='Index',category='All',person='All',expanded=null,query='',day=0,order='asc';
 const timeline=initTimeline(config,showDay,records);
 function esc(v){return String(v??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
 function navigation(){nav.innerHTML=tabs.map(t=>'<button data-view="'+t+'" class="'+(t===(view==='Day'?'Index':view)?'on':'')+'">'+t+'</button>').join('')}
@@ -16,6 +16,9 @@ let source=p?'<button data-contact="'+r.p+'" class="person" lang="'+p[2]+'">'+es
 let content=r.chat?r.chat.map(m=>'<div class="speech '+(m[1]?'self':'other')+'" title="'+(m[1]?'空条承太郎':esc(title))+'"><time>'+esc(m[0])+'</time><span lang="'+esc(m[3])+'">'+esc(m[2])+'</span></div>').join(''):'<div class="body" lang="'+esc(r.lang||'en')+'">'+esc(r.body)+'</div>';
 return '<div class="record"><div class="date">'+(dayView?esc(r.t):'<button data-day="'+esc(r.d)+'">'+esc(r.d)+'</button><br>'+(r.chat?'':esc(r.t)))+'</div><div>'+(dayView?'<div style="font-size:7px;opacity:.5;margin-bottom:4px">'+esc(r.type)+'</div>':'')+source+(role?'<div class="role" lang="zh">'+esc(role)+'</div>':'')+'</div><div>'+content+'</div></div>';
 }
+function compareRecords(a,b){return (order==='desc'?-1:1)*(a.d.localeCompare(b.d)||String(a.t??'').localeCompare(String(b.t??'')))}
+function sortControl(){return '<div role="group" aria-label="Chronological order" style="display:flex;align-items:center;gap:12px;font-size:clamp(10px,.8cqw,13px);white-space:nowrap"><span style="color:var(--muted)">Order</span>'+[['asc','Oldest first ↑'],['desc','Newest first ↓']].map(([key,label])=>'<button data-order="'+key+'" aria-pressed="'+(order===key)+'" style="padding:3px 0;'+(order===key?'border-bottom:1px solid var(--ink);':'color:var(--muted);border-bottom:1px solid transparent;')+'">'+label+'</button>').join('')+'</div>'}
+function sortBar(count=true){return '<div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:12px">'+(count?'<div class="meta" id="count" style="margin:0"></div>':'<span></span>')+'<div id="sort-control">'+sortControl()+'</div></div>'}
 function columns(v){let label={Messages:'CORRESPONDENT',Mail:'SENDER',Searches:'SOURCE',Notes:'TITLE',Calendar:'EVENT',Day:'SOURCE'}[v]||'SOURCE';return '<div class="cols"><span>'+(v==='Day'?'TIME':'DATE')+'</span><span>'+label+'</span><span>RECORD</span></div>'}
 function directory(){
 let host=$('#cats');if(!host)return;
@@ -29,24 +32,25 @@ menu.innerHTML='<button data-all="'+expanded+'" style="border-bottom:1px solid #
 function list(){
 if(view==='Messages')directory();let sel=$('#selection');
 if(sel){sel.hidden=person==='All';if(person!=='All'){let p=people[person];sel.innerHTML='<span style="color:var(--muted)">'+category+' / </span><span lang="'+p[2]+'">'+esc(p[0])+'</span> <span lang="zh" style="font-size:7.5px;color:var(--muted);margin-left:7px">'+esc(p[3])+'</span><button data-clear="1" style="margin-left:10px;opacity:.65" aria-label="Clear contact filter">×</button>'}}
-let a=records.filter(r=>r.type===view&&(view!=='Messages'||((category==='All'||people[r.p]?.[1]===category)&&(person==='All'||r.p===person)))&&JSON.stringify([r,people[r.p]]).toLowerCase().includes(query.toLowerCase())).sort((a,b)=>a.d.localeCompare(b.d)||a.t.localeCompare(b.t));
-$('#count').textContent=String(a.length).padStart(2,'0')+' records';$('#list').innerHTML=a.length?a.map(r=>row(r)).join(''):'<div class="empty">No matching records.</div>';
+let a=records.filter(r=>r.type===view&&(view!=='Messages'||((category==='All'||people[r.p]?.[1]===category)&&(person==='All'||r.p===person)))&&JSON.stringify([r,people[r.p]]).toLowerCase().includes(query.toLowerCase())).sort(compareRecords);
+$('#sort-control').innerHTML=sortControl();$('#count').textContent=String(a.length).padStart(2,'0')+' records';$('#list').innerHTML=a.length?a.map(r=>row(r)).join(''):'<div class="empty">No matching records.</div>';
 }
 function showDay(i,fromTimeline=false){
 day=Math.max(0,Math.min(timeline.end,i));view='Day';expanded=null;
 if(!fromTimeline)timeline.jump(day);timeline.hide();page.hidden=false;navigation();
-let d=timeline.fmt(day),a=records.filter(r=>r.d===d).sort((a,b)=>a.t.localeCompare(b.t));
-page.innerHTML='<button data-view="Index" style="font-size:8px;opacity:.7">← Index</button><div class="dayhead"><div class="heading">'+d+'</div><div><button data-prev="1" aria-label="Previous day">‹</button><button data-next="1" aria-label="Next day">›</button></div></div><div style="font-size:8px;font-style:italic;opacity:.6;margin-bottom:22px">'+timeline.dt(day).toLocaleDateString('en-US',{weekday:'long',timeZone:'UTC'})+'</div>'+columns('Day')+(a.length?a.map(r=>row(r,true)).join(''):'<div class="empty">No records in this study.</div>');page.scrollTop=0;
+let d=timeline.fmt(day),a=records.filter(r=>r.d===d).sort(compareRecords);
+page.innerHTML='<button data-view="Index" style="font-size:8px;opacity:.7">← Index</button><div class="dayhead"><div class="heading">'+d+'</div><div><button data-prev="1" aria-label="Previous day">‹</button><button data-next="1" aria-label="Next day">›</button></div></div><div style="font-size:8px;font-style:italic;opacity:.6;margin-bottom:22px">'+timeline.dt(day).toLocaleDateString('en-US',{weekday:'long',timeZone:'UTC'})+'</div>'+sortBar(false)+columns('Day')+(a.length?a.map(r=>row(r,true)).join(''):'<div class="empty">No records in this study.</div>');page.scrollTop=0;
 }
 function show(v){
 timeline.select(-1);view=v;category='All';person='All';expanded=null;query='';navigation();
 if(v==='Index'){page.hidden=true;timeline.show();return}timeline.hide();page.hidden=false;
 let titles={Messages:'Correspondence',Mail:'Mail',Searches:'Search history',Notes:'Notes',Calendar:'Calendar'};
-page.innerHTML='<div class="head"><div class="heading">'+titles[v]+'</div><label class="search"><svg width="9" height="9" viewBox="0 0 16 16" fill="none" stroke="#a6b0cf"><circle cx="6" cy="6" r="4"/><path d="M9 9l5 5"/></svg><input id="q" type="search" placeholder="Find in archive..." aria-label="Find in archive"></label></div>'+(v==='Messages'?'<div class="cats" id="cats"></div><div class="selection" id="selection"></div>':'')+'<div class="meta" id="count"></div>'+columns(v)+'<div id="list"></div>';
+page.innerHTML='<div class="head"><div class="heading">'+titles[v]+'</div><label class="search"><svg width="9" height="9" viewBox="0 0 16 16" fill="none" stroke="#a6b0cf"><circle cx="6" cy="6" r="4"/><path d="M9 9l5 5"/></svg><input id="q" type="search" placeholder="Find in archive..." aria-label="Find in archive"></label></div>'+(v==='Messages'?'<div class="cats" id="cats"></div><div class="selection" id="selection"></div>':'') +sortBar()+columns(v)+'<div id="list"></div>';
 $('#q').oninput=e=>{query=e.target.value;expanded=null;list()};list();page.scrollTop=0;
 }
 $('#stage').addEventListener('click',e=>{
 let b=e.target.closest('button');
+if(b?.dataset.order){order=b.dataset.order;if(view==='Day')showDay(day,true);else{list();page.scrollTop=0}return}
 if(b?.dataset.expand){expanded=expanded===b.dataset.expand?null:b.dataset.expand;directory();return}
 if(b?.dataset.view){show(b.dataset.view);return}
 if(b?.dataset.day){showDay(timeline.index(b.dataset.day));return}
