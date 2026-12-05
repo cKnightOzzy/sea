@@ -1,19 +1,23 @@
-export function initTimeline(c,open){
+export function initTimeline(c,open,records=[]){
 const axis=document.querySelector('#axis'),stage=document.querySelector('#stage'),preview=document.querySelector('#preview'),year=document.querySelector('#year');
-const base=Date.parse(c.start),end=Math.round((Date.parse(c.end)-base)/86400000),xs=c.x,ys=c.y,A=c.axis;
+const base=Date.parse(c.start),end=Math.round((Date.parse(c.end)-base)/86400000),ys=c.y,A=c.axis;
+const step=28,counts=new Map();
+for(const r of records){const key=String(r.d).replace(/-/g,'.');counts.set(key,(counts.get(key)||0)+1)}
+const maxCount=Math.max(1,...counts.values()),maxHeight=Math.min(A-86,570-A-70);
+const heightFor=i=>10+(maxHeight-10)*Math.sqrt((counts.get(fmt(i))||0)/maxCount);
 const months=['Jan.','Feb.','Mar.','Apr.','May','Jun.','Jul.','Aug.','Sep.','Oct.','Nov.','Dec.'];
 let offset=0,hover=-1,rect=null,nodes=[],timer,down=false,moved=false,start=0,last=0,pressed=null;
 const dt=i=>new Date(base+i*86400000),fmt=i=>dt(i).toISOString().slice(0,10).replace(/-/g,'.'),index=d=>Math.round((Date.parse(d.replace(/\./g,'-'))-base)/86400000);
-const xFor=i=>Math.floor(i/xs.length)*c.period+xs[i%xs.length]+(c.overrides?.[fmt(i).replace(/\./g,'-')]?.dx||0);
+const xFor=i=>14+i*step;
 function clamp(){offset=Math.max(0,Math.min(Math.max(0,xFor(end)-940),offset))}
 function render(){
 let s='<line x1="0" x2="1000" y1="'+A+'" y2="'+A+'" stroke="#6372a3" stroke-opacity=".7" stroke-width="'+c.lineWidth+'"/>';
-nodes=[];let firstVisible=null,first=Math.max(0,(Math.floor(offset/c.period)-1)*xs.length);
-for(let i=first;i<=Math.min(end,first+xs.length*4);i++){
+nodes=[];let firstVisible=null,first=Math.max(0,Math.floor((offset-14-50)/step));
+for(let i=first;i<=Math.min(end,first+Math.ceil(1100/step));i++){
 let x=xFor(i)-offset;if(x< -50||x>1000)continue;if(x>=0&&firstVisible===null)firstVisible=i;
-let o=c.overrides?.[fmt(i).replace(/\./g,'-')],y=o?.y??(A+(ys[i%ys.length]-279)*c.heightScale),d=dt(i).getUTCDate(),m=dt(i).getUTCMonth();
+let direction=ys[i%ys.length]<279?-1:1,y=A+direction*heightFor(i),d=dt(i).getUTCDate(),m=dt(i).getUTCMonth();
 nodes.push({i,x,y});
-if(d===1||i===0)s+='<g style="pointer-events:none"><line x1="'+x+'" x2="'+x+'" y1="'+(A-6)+'" y2="'+(A+7)+'" stroke="#eeeae0" opacity=".65" stroke-width=".7"/><text x="'+(x+5)+'" y="'+(A+16)+'" font-size="10" fill="#eeeae0" opacity=".85" font-style="italic">'+months[m]+(m===0&&d===1?' '+dt(i).getUTCFullYear():'')+'</text></g>';
+if(d===1||i===0)s+='<g style="pointer-events:none"><line x1="'+x+'" x2="'+x+'" y1="'+(A-6)+'" y2="'+(A+7)+'" stroke="#eeeae0" opacity=".65" stroke-width=".7"/><text x="'+(x+5)+'" y="'+(A-direction*16)+'" font-size="10" fill="#eeeae0" opacity=".85" font-style="italic">'+months[m]+(m===0&&d===1?' '+dt(i).getUTCFullYear():'')+'</text></g>';
 s+='<g class="node" data-i="'+i+'"><line x1="'+x+'" x2="'+x+'" y1="'+A+'" y2="'+y+'" stroke="#6372a3" opacity=".8" stroke-width="'+c.lineWidth+'"/><circle cx="'+x+'" cy="'+y+'" r="1.2" fill="#eeeae0" opacity=".8"/><text x="'+(x+5)+'" y="'+(y+3)+'" font-size="'+c.labelSize+'" fill="#eeeae0" opacity=".82">'+String(d).padStart(2,'0')+'</text><rect x="'+(x-5)+'" y="'+(y-8)+'" width="27" height="16" fill="transparent"/></g>';
 }
 axis.innerHTML=s;if(firstVisible!==null)year.textContent=dt(firstVisible).getUTCFullYear();
