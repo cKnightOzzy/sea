@@ -4,7 +4,18 @@ const base=Date.parse(c.start),end=Math.round((Date.parse(c.end)-base)/86400000)
 const step=9.921875,counts=new Map();
 for(const r of records){const key=String(r.d).replace(/-/g,'.');counts.set(key,(counts.get(key)||0)+1)}
 const maxCount=Math.max(1,...counts.values()),maxHeight=Math.min(A-86,570-A-70);
-const heightFor=i=>10+(maxHeight-10)*Math.sqrt((counts.get(fmt(i))||0)/maxCount);
+// The record count sets the height band; a gentle tide varies heights within each band.
+const levels=[0,...new Set(counts.values())].sort((a,b)=>a-b);
+const baseHeight=n=>10+(maxHeight-22)*Math.sqrt(n/maxCount);
+const amplitudes=new Map(levels.map((n,j)=>{
+  const h=baseHeight(n),below=j? h-baseHeight(levels[j-1]):Infinity,above=j+1<levels.length?baseHeight(levels[j+1])-h:Infinity;
+  return [n,Math.min(12,0.44*below,0.44*above)];
+}));
+const heightFor=i=>{
+  const n=counts.get(fmt(i))||0;
+  const tide=0.72*Math.sin(i*2*Math.PI/8.5)+0.28*Math.sin(i*2*Math.PI/17+0.8);
+  return baseHeight(n)+(amplitudes.get(n)||0)*tide;
+};
 const months=['Jan.','Feb.','Mar.','Apr.','May','Jun.','Jul.','Aug.','Sep.','Oct.','Nov.','Dec.'];
 let offset=0,hover=-1,rect=null,nodes=[],timer,down=false,moved=false,start=0,last=0,pressed=null;
 const dt=i=>new Date(base+i*86400000),fmt=i=>dt(i).toISOString().slice(0,10).replace(/-/g,'.'),index=d=>Math.round((Date.parse(d.replace(/\./g,'-'))-base)/86400000);
