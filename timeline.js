@@ -1,7 +1,7 @@
 export function initTimeline(c,open,records=[]){
 const axis=document.querySelector('#axis'),stage=document.querySelector('#stage'),preview=document.querySelector('#preview'),year=document.querySelector('#year');
 const base=Date.parse(c.start),end=Math.round((Date.parse(c.end)-base)/86400000),ys=c.y,A=c.axis;
-const step=7,counts=new Map();
+const step=9.921875,counts=new Map();
 for(const r of records){const key=String(r.d).replace(/-/g,'.');counts.set(key,(counts.get(key)||0)+1)}
 const maxCount=Math.max(1,...counts.values()),maxHeight=Math.min(A-86,570-A-70);
 const heightFor=i=>10+(maxHeight-10)*Math.sqrt((counts.get(fmt(i))||0)/maxCount);
