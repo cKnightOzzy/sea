@@ -7636,5 +7636,606 @@
     "body": "Receipt — summer storage\n\nYour items have been received and logged. Please retain this confirmation for fall delivery arrangements.",
     "lang": "en",
     "role": ""
+  },
+  {
+    "d": "2025.04.03",
+    "t": "12:53",
+    "type": "Searches",
+    "title": "Google",
+    "body": "salt stains on leather shoes remove",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.04.05",
+    "t": "10:11",
+    "type": "Calendar",
+    "title": "Laundry",
+    "body": "Wash bedding; dryer 40 min.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.04.06",
+    "t": "21:28",
+    "type": "Notes",
+    "title": "朝食",
+    "body": "明日早い。ヨーグルトと果物を買っておく。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.04.07",
+    "t": "17:24",
+    "type": "Searches",
+    "title": "Google",
+    "body": "new england spring migratory shorebirds identification",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.04.09",
+    "t": "20:43",
+    "type": "Mail",
+    "title": "Jotaro Kujo → Sarah Kim",
+    "body": "Measurements review\n\nI've attached a copy of the spreadsheet with the questionable entries highlighted. The source file is unchanged.\n\nJotaro",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.04.12",
+    "t": "16:47",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Boston weather tomorrow rain afternoon",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.04.13",
+    "t": "10:36",
+    "type": "Notes",
+    "title": "靴",
+    "body": "右の靴底、かかとから水が入る。修理か買い替え。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.04.13",
+    "t": "20:15",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "20:15",
+        1,
+        "本、俺のところにあるぞ",
+        "ja"
+      ],
+      [
+        "20:21",
+        0,
+        "啊！！！我今天还在找",
+        "zh"
+      ],
+      [
+        "20:21",
+        0,
+        "灰色封面的那个对吧",
+        "zh"
+      ],
+      [
+        "20:22",
+        1,
+        "そう",
+        "ja"
+      ],
+      [
+        "20:23",
+        0,
+        "好下次拿",
+        "zh"
+      ]
+    ]
+  },
+  {
+    "d": "2025.04.14",
+    "t": "10:40",
+    "type": "Mail",
+    "title": "University Library",
+    "body": "Your study room reservation\n\nYour reservation for tomorrow, 7–9 p.m., is confirmed. Check in at the room within fifteen minutes of the start time.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.04.15",
+    "t": "19:00",
+    "type": "Calendar",
+    "title": "Library study room",
+    "body": "Chemistry and biology notes.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.04.16",
+    "t": "21:08",
+    "type": "Searches",
+    "title": "Google",
+    "body": "how to convert image pixel dimensions to micrometers ImageJ",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.04.17",
+    "t": "22:06",
+    "type": "Notes",
+    "title": "化学",
+    "body": "反応次数は実験データから判断。係数をそのまま使わない。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.04.19",
+    "t": "13:48",
+    "type": "Calendar",
+    "title": "Hardware store",
+    "body": "Shoe waterproofing; spare batteries.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.04.20",
+    "t": "10:21",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Boston library Easter Sunday hours",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.04.21",
+    "t": "08:07",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Boston Patriots Day transit schedule",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.04.21",
+    "t": "15:28",
+    "type": "Notes",
+    "title": "昼",
+    "body": "ななに返した本。今度は別のを貸してくれるらしい。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.04.23",
+    "t": "12:31",
+    "type": "Calendar",
+    "title": "Lab imaging",
+    "body": "Finish marked specimens and label trays.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.04.24",
+    "t": "15:54",
+    "type": "Notes",
+    "title": "机",
+    "body": "分厚い本を重ねて画面の高さを合わせていた。スタンドを買うほどでもない。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.04.26",
+    "t": "13:23",
+    "type": "Searches",
+    "title": "Google",
+    "body": "quiet places study Boston Saturday afternoon",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.04.27",
+    "t": "10:47",
+    "type": "Searches",
+    "title": "Google",
+    "body": "what to wear undergraduate research interview zoom",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.04.27",
+    "t": "18:29",
+    "type": "Messages",
+    "p": "nathanmiller",
+    "chat": [
+      [
+        "18:29",
+        0,
+        "got an extra extension cord if you want it",
+        "en"
+      ],
+      [
+        "18:38",
+        1,
+        "How long?",
+        "en"
+      ],
+      [
+        "18:39",
+        0,
+        "6 feet I think",
+        "en"
+      ],
+      [
+        "18:40",
+        1,
+        "I'll take it",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.04.28",
+    "t": "09:14",
+    "type": "Mail",
+    "title": "Coastal Ecology Research Group",
+    "body": "Interview reminder\n\nYour video interview is scheduled for tomorrow at 10:30 a.m. Please use the meeting link in your invitation.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.04.28",
+    "t": "19:04",
+    "type": "Notes",
+    "title": "明日の準備",
+    "body": "イヤホン、カメラの動作確認。\n履歴書をすぐ開けるところに置く。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.04.30",
+    "t": "19:28",
+    "type": "Notes",
+    "title": "机の引き出し",
+    "body": "予備の鉛筆、電池、消しゴム。試験が終わったら余計な紙を処分。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.04.30",
+    "t": "22:16",
+    "type": "Searches",
+    "title": "Google",
+    "body": "how to organize digital course notes by semester",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.05.03",
+    "t": "15:46",
+    "type": "Calendar",
+    "title": "Chemistry review",
+    "body": "Review problem sets 6–9.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.05.04",
+    "t": "11:38",
+    "type": "Searches",
+    "title": "Google",
+    "body": "campus bookstore calculator batteries",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.05.06",
+    "t": "22:02",
+    "type": "Notes",
+    "title": "休憩",
+    "body": "夜の演習はここまで。明朝、間違えた問題から再開。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.05.07",
+    "t": "09:45",
+    "type": "Mail",
+    "title": "Statistics Course Staff",
+    "body": "Final exam room reminder\n\nPlease check the room assignment posted on the course site. Bring your calculator and student ID.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.05.10",
+    "t": "15:54",
+    "type": "Searches",
+    "title": "Google",
+    "body": "library printer double sided flip on long edge",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.05.11",
+    "t": "09:49",
+    "type": "Messages",
+    "p": "mom",
+    "chat": [
+      [
+        "09:49",
+        1,
+        "母さん、いつもありがとう。",
+        "ja"
+      ],
+      [
+        "09:54",
+        0,
+        "まぁ！ 朝から嬉しいわ。",
+        "ja"
+      ],
+      [
+        "09:55",
+        0,
+        "今日は勉強しなくちゃね。明日試験でしょ？",
+        "ja"
+      ],
+      [
+        "09:57",
+        1,
+        "ああ。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.05.11",
+    "t": "21:08",
+    "type": "Notes",
+    "title": "明日",
+    "body": "標本の写真を一度見る。\n学生証、筆記用具。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.05.13",
+    "t": "08:32",
+    "type": "Searches",
+    "title": "Google",
+    "body": "best way to pack hardcover books moving boxes",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.05.15",
+    "t": "19:32",
+    "type": "Notes",
+    "title": "成績発表",
+    "body": "生物の点数確認。秋の選択科目の前提条件は満たした。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.05.18",
+    "t": "09:24",
+    "type": "Searches",
+    "title": "Google",
+    "body": "packing tape removal dorm wall painted",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.05.19",
+    "t": "12:36",
+    "type": "Calendar",
+    "title": "Storage pickup",
+    "body": "Packed boxes ready for collection.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.05.21",
+    "t": "18:47",
+    "type": "Searches",
+    "title": "Google",
+    "body": "grocery stores near temporary housing Boston",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.05.22",
+    "t": "18:29",
+    "type": "Notes",
+    "title": "部屋",
+    "body": "延長コードが一本足りない。寝る前に机のランプを消す。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.05.24",
+    "t": "10:52",
+    "type": "Calendar",
+    "title": "Grocery store",
+    "body": "Coffee, eggs, detergent.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.05.25",
+    "t": "15:05",
+    "type": "Notes",
+    "title": "夏の資料",
+    "body": "地図で集合場所を確認。印刷は必要になってから。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.05.25",
+    "t": "21:12",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "21:12",
+        0,
+        "[照片]",
+        "zh"
+      ],
+      [
+        "21:12",
+        0,
+        "你看这个封面的排版好好看",
+        "zh"
+      ],
+      [
+        "21:23",
+        1,
+        "What's the book about?",
+        "en"
+      ],
+      [
+        "21:24",
+        0,
+        "我还没读哈哈哈今天在店里看见的",
+        "zh"
+      ],
+      [
+        "21:27",
+        1,
+        "Didn't you just buy one yesterday?",
+        "en"
+      ],
+      [
+        "21:28",
+        0,
+        "不要干涉我的消费自由！",
+        "zh"
+      ]
+    ]
+  },
+  {
+    "d": "2025.05.26",
+    "t": "10:16",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Memorial Day grocery store opening hours Boston",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.05.26",
+    "t": "20:34",
+    "type": "Notes",
+    "title": "ごみ",
+    "body": "集積場所、回収日は火曜と金曜。袋を買う。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.05.27",
+    "t": "11:17",
+    "type": "Mail",
+    "title": "Coastal Ecology Research Group",
+    "body": "Field orientation\n\nPlease review the equipment checklist before orientation. Shared survey equipment will be provided; bring your own water bottle and footwear suitable for wet conditions.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.05.27",
+    "t": "15:34",
+    "type": "Searches",
+    "title": "Google",
+    "body": "tide pool field journal waterproof notebook how to record",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.05.28",
+    "t": "13:05",
+    "type": "Calendar",
+    "title": "Pick up field footwear",
+    "body": "Check fit with thick socks.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.05.28",
+    "t": "19:48",
+    "type": "Notes",
+    "title": "靴",
+    "body": "長靴は必要になってから。濡れてもいい靴は手配済み。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.05.29",
+    "t": "09:20",
+    "type": "Searches",
+    "title": "Google",
+    "body": "how to keep gloves camera dry field work",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.05.30",
+    "t": "14:21",
+    "type": "Mail",
+    "title": "Jotaro Kujo → Coastal Ecology Research Group",
+    "body": "Re: Field orientation\n\nI've completed the safety module and received the equipment list. Please let me know where the group will meet on the first day.\n\nBest,\nJotaro",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.05.31",
+    "t": "09:38",
+    "type": "Searches",
+    "title": "Google",
+    "body": "overcast weather tidepool photography polarizing filter",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.05.31",
+    "t": "14:16",
+    "type": "Notes",
+    "title": "カメラ",
+    "body": "メモリーカードの中身を整理。予備の電池を充電。\n古い写真の日付がずれていたので直した。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.05.31",
+    "t": "20:47",
+    "type": "Messages",
+    "p": "kakyoin",
+    "chat": [
+      [
+        "20:47",
+        0,
+        "今日電話できる？",
+        "ja"
+      ],
+      [
+        "20:55",
+        1,
+        "今ならいいぞ",
+        "ja"
+      ],
+      [
+        "20:56",
+        0,
+        "じゃあかけるね",
+        "ja"
+      ],
+      [
+        "20:57",
+        0,
+        "[通話 26:41]",
+        "ja"
+      ]
+    ]
   }
 ]
