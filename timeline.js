@@ -10,7 +10,9 @@ const heightFor=i=>{
   const n=counts.get(fmt(i))||0;
   const baseHeight=10+(maxHeight-10)*Math.sqrt(n/maxCount);
   const envelope=(95+23*Math.sin(i*.13))/118*(.8+.2*Math.cos(i*2.3));
-  return -baseHeight*swell(i)/.94*envelope;
+  const raw=baseHeight*swell(i)/.94*envelope;
+  // Boost the visible swell while smoothly keeping peaks within page margins.
+  return -maxHeight*Math.tanh(1.95*raw/maxHeight);
 };
 const months=['Jan.','Feb.','Mar.','Apr.','May','Jun.','Jul.','Aug.','Sep.','Oct.','Nov.','Dec.'];
 let offset=0,hover=-1,rect=null,nodes=[],timer,down=false,moved=false,start=0,last=0,pressed=null;
