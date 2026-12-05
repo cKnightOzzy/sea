@@ -3686,5 +3686,3955 @@
         "ja"
       ]
     ]
+  },
+  {
+    "d": "2025.01.16",
+    "t": "11:47",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "11:47",
+        0,
+        "我靠上学第一天就走错楼了",
+        "zh"
+      ],
+      [
+        "11:48",
+        0,
+        "I was sitting in the wrong classroom for like 5 minutes",
+        "en"
+      ],
+      [
+        "11:51",
+        1,
+        "気づいてよかったな",
+        "ja"
+      ],
+      [
+        "11:52",
+        0,
+        "是因为他开始讲经济学了",
+        "zh"
+      ],
+      [
+        "11:52",
+        1,
+        "笑",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.01.16",
+    "t": "15:06",
+    "type": "Mail",
+    "title": "Campus Housing",
+    "body": "Maintenance request received\n\nWe have received your report of excessive noise from the radiator. A technician will visit your room between 10 a.m. and 2 p.m. tomorrow.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.01.17",
+    "t": "10:58",
+    "type": "Notes",
+    "title": "暖房",
+    "body": "バルブ調整済み。音はまだ少しする。温度は問題なし。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.01.18",
+    "t": "12:31",
+    "type": "Messages",
+    "p": "nathanmiller",
+    "chat": [
+      [
+        "12:31",
+        0,
+        "Are you at the dining hall",
+        "en"
+      ],
+      [
+        "12:33",
+        1,
+        "Upstairs.",
+        "en"
+      ],
+      [
+        "12:33",
+        0,
+        "save me a seat if there's room",
+        "en"
+      ],
+      [
+        "12:34",
+        1,
+        "Sure",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.01.19",
+    "t": "14:23",
+    "type": "Notes",
+    "title": "実験用",
+    "body": "白衣、ゴーグル、油性ペン。ゴーグルの曇り止め。\nノートはルーズリーフではなく綴じてあるもの。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.01.19",
+    "t": "16:54",
+    "type": "Searches",
+    "title": "Google",
+    "body": "anti fog safety goggles chemistry lab",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.01.21",
+    "t": "08:23",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "08:23",
+        0,
+        "起きた？",
+        "ja"
+      ],
+      [
+        "08:29",
+        1,
+        "もう授業だ",
+        "ja"
+      ],
+      [
+        "08:30",
+        0,
+        "我在冰天雪地之中等车",
+        "zh"
+      ],
+      [
+        "08:31",
+        0,
+        "わたしは死にます",
+        "ja"
+      ],
+      [
+        "08:33",
+        1,
+        "死ぬな",
+        "ja"
+      ],
+      [
+        "08:33",
+        0,
+        "😭",
+        "zh"
+      ]
+    ]
+  },
+  {
+    "d": "2025.01.21",
+    "t": "13:12",
+    "type": "Mail",
+    "title": "Chemistry Course Staff",
+    "body": "Lab section reminder\n\nBring closed-toed shoes, splash goggles and your lab notebook. The pre-lab quiz closes at noon tomorrow.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.01.22",
+    "t": "11:36",
+    "type": "Messages",
+    "p": "mayapatel",
+    "chat": [
+      [
+        "11:36",
+        0,
+        "Do you remember which drawer the immersion oil was in?",
+        "en"
+      ],
+      [
+        "11:39",
+        1,
+        "Top one next to the scope. Ask the TA first, I don't think we need it today.",
+        "en"
+      ],
+      [
+        "11:40",
+        0,
+        "Got it",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.01.22",
+    "t": "19:48",
+    "type": "Notes",
+    "title": "顕微鏡",
+    "body": "接眼目盛の１目盛が何 μm に相当するか、対物レンズごとに計算。\n油浸でないレンズに油を付けない。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.01.23",
+    "t": "19:22",
+    "type": "Messages",
+    "p": "kakyoin",
+    "chat": [
+      [
+        "19:22",
+        0,
+        "これ見た？",
+        "ja"
+      ],
+      [
+        "19:22",
+        0,
+        "[リンク]",
+        "ja"
+      ],
+      [
+        "19:24",
+        1,
+        "あとで見る",
+        "ja"
+      ],
+      [
+        "19:25",
+        1,
+        "課題終わってねえ",
+        "ja"
+      ],
+      [
+        "19:25",
+        0,
+        "珍しい。頑張って。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.01.23",
+    "t": "23:12",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Boston bookstore gift wrapping blank cards",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.01.24",
+    "t": "15:52",
+    "type": "Notes",
+    "title": "明日",
+    "body": "カード、花、予約の時間。\n財布に現金入れておく。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.01.26",
+    "t": "17:08",
+    "type": "Messages",
+    "p": "mom",
+    "chat": [
+      [
+        "17:08",
+        0,
+        "そっち雪降った？",
+        "ja"
+      ],
+      [
+        "17:09",
+        0,
+        "ニュースで見たんだけど。",
+        "ja"
+      ],
+      [
+        "17:25",
+        1,
+        "降った。大したことない。",
+        "ja"
+      ],
+      [
+        "17:26",
+        0,
+        "足元気をつけてね。",
+        "ja"
+      ],
+      [
+        "17:29",
+        1,
+        "了解。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.01.27",
+    "t": "10:33",
+    "type": "Searches",
+    "title": "Google",
+    "body": "library interlibrary loan turnaround time",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.01.27",
+    "t": "22:48",
+    "type": "Notes",
+    "title": "Writing seminar",
+    "body": "第1段落の説明が長い。読み手がすでに知っていることまで書かない。\n引用は本文とページ番号を照合。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.01.29",
+    "t": "08:55",
+    "type": "Calendar",
+    "title": "Chemistry lab",
+    "body": "Reaction solutions — bring notebook and goggles.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.01.29",
+    "t": "14:14",
+    "type": "Mail",
+    "title": "Jotaro Kujo → Marine Research Lab",
+    "body": "Re: Spring lab availability\n\nWednesday afternoons work for me. I'd prefer to learn specimen imaging, but I can take data entry shifts if needed.\n\nBest,\nJotaro",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.01.29",
+    "t": "20:47",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "20:47",
+        0,
+        "你周五晚上忙吗",
+        "zh"
+      ],
+      [
+        "20:51",
+        1,
+        "No class after 3.",
+        "en"
+      ],
+      [
+        "20:52",
+        0,
+        "去吃拉面！",
+        "zh"
+      ],
+      [
+        "20:52",
+        1,
+        "いいぞ",
+        "ja"
+      ],
+      [
+        "20:53",
+        0,
+        "我想吃那个带鸡蛋的",
+        "zh"
+      ]
+    ]
+  },
+  {
+    "d": "2025.01.30",
+    "t": "18:12",
+    "type": "Messages",
+    "p": "danielpark",
+    "chat": [
+      [
+        "18:12",
+        0,
+        "how's college treating you man",
+        "en"
+      ],
+      [
+        "18:23",
+        1,
+        "Fine. You?",
+        "en"
+      ],
+      [
+        "18:24",
+        0,
+        "changed my major already lol",
+        "en"
+      ],
+      [
+        "18:25",
+        1,
+        "To what?",
+        "en"
+      ],
+      [
+        "18:26",
+        0,
+        "econ. don't tell anyone",
+        "en"
+      ],
+      [
+        "18:27",
+        1,
+        "Wasn't planning to",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.01.30",
+    "t": "20:55",
+    "type": "Searches",
+    "title": "Google",
+    "body": "shutter speed microscope camera motion blur",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.01.31",
+    "t": "17:13",
+    "type": "Calendar",
+    "title": "Meet なな",
+    "body": "Ramen after class.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.02.02",
+    "t": "12:54",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "12:54",
+        0,
+        "[照片]",
+        "zh"
+      ],
+      [
+        "12:55",
+        0,
+        "我买的二手书里面有以前的人写的情书",
+        "zh"
+      ],
+      [
+        "12:56",
+        0,
+        "好想知道这两个人最后结婚了吗",
+        "zh"
+      ],
+      [
+        "13:02",
+        1,
+        "What does it say? Can't read that handwriting.",
+        "en"
+      ],
+      [
+        "13:03",
+        0,
+        "我也看不懂一半啊哈哈哈",
+        "zh"
+      ],
+      [
+        "13:04",
+        0,
+        "等见面我给你读",
+        "zh"
+      ]
+    ]
+  },
+  {
+    "d": "2025.02.02",
+    "t": "21:28",
+    "type": "Searches",
+    "title": "Google",
+    "body": "how to remove old sticker residue from book cover",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.02.03",
+    "t": "09:46",
+    "type": "Mail",
+    "title": "Statistics Course Staff",
+    "body": "Homework 2 clarification\n\nFor the simulation exercise, submit your code and a short explanation of the output. A screenshot alone is not sufficient.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.02.03",
+    "t": "20:12",
+    "type": "Notes",
+    "title": "R",
+    "body": "set.seed() は再現性のため。\n抽出した値を毎回同じにして数式を検算。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.02.04",
+    "t": "22:54",
+    "type": "Messages",
+    "p": "nathanmiller",
+    "chat": [
+      [
+        "22:54",
+        0,
+        "whoever left a spoon in our laundry machine needs to be studied",
+        "en"
+      ],
+      [
+        "22:57",
+        1,
+        "A spoon?",
+        "en"
+      ],
+      [
+        "22:57",
+        0,
+        "[photo]",
+        "en"
+      ],
+      [
+        "22:58",
+        1,
+        "Not mine",
+        "en"
+      ],
+      [
+        "22:58",
+        0,
+        "lmaooo",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.02.06",
+    "t": "12:44",
+    "type": "Searches",
+    "title": "Google",
+    "body": "college dining hall reusable container return",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.02.06",
+    "t": "18:25",
+    "type": "Messages",
+    "p": "sarahkim",
+    "chat": [
+      [
+        "18:25",
+        1,
+        "I noticed two images have the same specimen number but different scales. Should I label them a/b for now?",
+        "en"
+      ],
+      [
+        "18:43",
+        0,
+        "Yes, keep both originals. We can check the physical labels on Wednesday.",
+        "en"
+      ],
+      [
+        "18:45",
+        1,
+        "Will do.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.02.07",
+    "t": "14:38",
+    "type": "Notes",
+    "title": "画像の整理",
+    "body": "原画像から上書きしない。\n撮影し直したものは末尾に _r1。\n倍率が違う画像は比較前に縮尺を合わせる。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.02.08",
+    "t": "10:14",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "10:14",
+        1,
+        "今日来る？",
+        "ja"
+      ],
+      [
+        "10:21",
+        0,
+        "行く！",
+        "ja"
+      ],
+      [
+        "10:21",
+        0,
+        "等我洗个头",
+        "zh"
+      ],
+      [
+        "10:23",
+        1,
+        "駅着く前に連絡してくれ",
+        "ja"
+      ],
+      [
+        "10:24",
+        0,
+        "好",
+        "zh"
+      ]
+    ]
+  },
+  {
+    "d": "2025.02.08",
+    "t": "11:18",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Boston train weekend service alerts",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.02.08",
+    "t": "13:31",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "13:31",
+        0,
+        "到啦",
+        "zh"
+      ],
+      [
+        "13:32",
+        1,
+        "外出て右",
+        "ja"
+      ],
+      [
+        "13:32",
+        0,
+        "待って",
+        "ja"
+      ],
+      [
+        "13:33",
+        0,
+        "我在下楼梯",
+        "zh"
+      ]
+    ]
+  },
+  {
+    "d": "2025.02.09",
+    "t": "16:40",
+    "type": "Messages",
+    "p": "mom",
+    "chat": [
+      [
+        "16:40",
+        0,
+        "お父さん来週また出るんだって。",
+        "ja"
+      ],
+      [
+        "16:50",
+        1,
+        "どこに。",
+        "ja"
+      ],
+      [
+        "16:52",
+        0,
+        "西の方。今度は二週間くらいかな。",
+        "ja"
+      ],
+      [
+        "16:56",
+        1,
+        "母さんの予定は？",
+        "ja"
+      ],
+      [
+        "16:58",
+        0,
+        "友達と美術館に行くつもりよ。",
+        "ja"
+      ],
+      [
+        "17:00",
+        1,
+        "いいじゃねえか。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.02.09",
+    "t": "20:58",
+    "type": "Notes",
+    "title": "Chemistry",
+    "body": "反応速度と平衡を混同しない。触媒は平衡定数を変えない。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.02.10",
+    "t": "07:38",
+    "type": "Searches",
+    "title": "Google",
+    "body": "why ice melts with road salt freezing point",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.02.11",
+    "t": "13:15",
+    "type": "Calendar",
+    "title": "Statistics problem set",
+    "body": "Due 11:59 p.m. — submit PDF and R file.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.02.12",
+    "t": "14:52",
+    "type": "Messages",
+    "p": "sarahkim",
+    "chat": [
+      [
+        "14:52",
+        0,
+        "The stage micrometer is in the small case now, not the equipment drawer.",
+        "en"
+      ],
+      [
+        "14:55",
+        1,
+        "Found it. Thanks.",
+        "en"
+      ],
+      [
+        "14:56",
+        0,
+        "Also, you're free to go once you've finished these eight.",
+        "en"
+      ],
+      [
+        "14:59",
+        1,
+        "I'll be done by four.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.02.13",
+    "t": "14:15",
+    "type": "Mail",
+    "title": "University Library",
+    "body": "Item available for pickup\n\nYour requested book is now on the hold shelf. Please bring your student ID when collecting it.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.02.13",
+    "t": "22:08",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "22:08",
+        0,
+        "我做的东西好丑",
+        "zh"
+      ],
+      [
+        "22:09",
+        0,
+        "ほんとにやばい",
+        "ja"
+      ],
+      [
+        "22:14",
+        1,
+        "見せろ",
+        "ja"
+      ],
+      [
+        "22:14",
+        0,
+        "no",
+        "en"
+      ],
+      [
+        "22:15",
+        0,
+        "You shall see tomorrow",
+        "en"
+      ],
+      [
+        "22:17",
+        1,
+        "楽しみにしてる",
+        "ja"
+      ],
+      [
+        "22:17",
+        0,
+        "啊啊啊啊啊啊啊啊",
+        "zh"
+      ]
+    ]
+  },
+  {
+    "d": "2025.02.15",
+    "t": "11:20",
+    "type": "Notes",
+    "title": "買うもの",
+    "body": "洗剤、卵、コーヒー、食パン。\n部屋に置いてあるななのマグカップはヒビあり。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.02.15",
+    "t": "12:58",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "12:58",
+        1,
+        "[写真]",
+        "ja"
+      ],
+      [
+        "12:58",
+        1,
+        "この色でいいか",
+        "ja"
+      ],
+      [
+        "13:02",
+        0,
+        "好看",
+        "zh"
+      ],
+      [
+        "13:02",
+        0,
+        "等等你在哪儿",
+        "zh"
+      ],
+      [
+        "13:03",
+        1,
+        "店。カップ買う",
+        "ja"
+      ],
+      [
+        "13:04",
+        0,
+        "要深蓝色的！",
+        "zh"
+      ],
+      [
+        "13:05",
+        1,
+        "これ紺だけど",
+        "ja"
+      ],
+      [
+        "13:06",
+        0,
+        "对对对就那个",
+        "zh"
+      ]
+    ]
+  },
+  {
+    "d": "2025.02.16",
+    "t": "18:34",
+    "type": "Searches",
+    "title": "Google",
+    "body": "how to wash wool sweater cold water",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.02.16",
+    "t": "22:31",
+    "type": "Messages",
+    "p": "kakyoin",
+    "chat": [
+      [
+        "22:31",
+        0,
+        "こないだの写真、あれ何？　紫のやつ。",
+        "ja"
+      ],
+      [
+        "22:44",
+        1,
+        "ウニ。",
+        "ja"
+      ],
+      [
+        "22:45",
+        0,
+        "実験室の？",
+        "ja"
+      ],
+      [
+        "22:46",
+        1,
+        "ああ。",
+        "ja"
+      ],
+      [
+        "22:47",
+        0,
+        "いいな。高校の生物室とは全然違うね。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.02.18",
+    "t": "10:48",
+    "type": "Mail",
+    "title": "Writing Seminar Instructor",
+    "body": "Conference sign-up\n\nPlease choose a fifteen-minute slot to discuss your first analytical essay. Bring one question about your draft rather than a polished final version.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.02.18",
+    "t": "22:37",
+    "type": "Notes",
+    "title": "Essay",
+    "body": "主張を一文で説明できるか。\n例を三つ並べるより、最初の例をちゃんと読む。\n結論は本文の繰り返しになっている。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.02.19",
+    "t": "18:38",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "18:38",
+        0,
+        "先生のオフィスアワーに行った！",
+        "ja"
+      ],
+      [
+        "18:41",
+        1,
+        "何の授業",
+        "ja"
+      ],
+      [
+        "18:42",
+        0,
+        "English. I thought my paper was very bad but she was actually quite nice about it",
+        "en"
+      ],
+      [
+        "18:43",
+        0,
+        "她问了我几个问题我一下就知道我想写什么了",
+        "zh"
+      ],
+      [
+        "18:45",
+        1,
+        "What did you end up deciding?",
+        "en"
+      ],
+      [
+        "18:46",
+        0,
+        "I'll tell you later, I need to get it down before I forget",
+        "en"
+      ],
+      [
+        "18:46",
+        1,
+        "うん",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.02.20",
+    "t": "12:38",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Boston airport carry on sunscreen size",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.02.21",
+    "t": "15:17",
+    "type": "Messages",
+    "p": "mayapatel",
+    "chat": [
+      [
+        "15:17",
+        0,
+        "Did you get what he meant about the ancestral character in that tree?",
+        "en"
+      ],
+      [
+        "15:23",
+        1,
+        "Not just whether it's common. You have to look at which branches share it.",
+        "en"
+      ],
+      [
+        "15:25",
+        0,
+        "can I see the diagram you drew?",
+        "en"
+      ],
+      [
+        "15:27",
+        1,
+        "[photo]",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.02.22",
+    "t": "10:55",
+    "type": "Calendar",
+    "title": "Library",
+    "body": "Biology review, then grocery store.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.02.22",
+    "t": "18:42",
+    "type": "Messages",
+    "p": "nathanmiller",
+    "chat": [
+      [
+        "18:42",
+        0,
+        "we're watching something in the common room at 9 if you're alive",
+        "en"
+      ],
+      [
+        "19:01",
+        1,
+        "What movie",
+        "en"
+      ],
+      [
+        "19:02",
+        0,
+        "no idea yet. come veto bad choices",
+        "en"
+      ],
+      [
+        "19:04",
+        1,
+        "I'll be there",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.02.24",
+    "t": "09:16",
+    "type": "Mail",
+    "title": "Biology Course Staff",
+    "body": "Lab practical information\n\nYou will be asked to identify structures and connect them to their functions. Study from the material used in section rather than from lists of unfamiliar specimens.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.02.24",
+    "t": "21:32",
+    "type": "Searches",
+    "title": "Google",
+    "body": "difference between homologous analogous structures examples",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.02.25",
+    "t": "12:12",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "12:12",
+        0,
+        "I have discovered something very upsetting",
+        "en"
+      ],
+      [
+        "12:17",
+        1,
+        "何",
+        "ja"
+      ],
+      [
+        "12:18",
+        0,
+        "I apparently pronounce your name wrong when I speak English",
+        "en"
+      ],
+      [
+        "12:20",
+        1,
+        "How do you pronounce it?",
+        "en"
+      ],
+      [
+        "12:20",
+        0,
+        "ジョータロウ",
+        "ja"
+      ],
+      [
+        "12:21",
+        1,
+        "That's fine. What are you talking about",
+        "en"
+      ],
+      [
+        "12:22",
+        0,
+        "哦那没事了",
+        "zh"
+      ]
+    ]
+  },
+  {
+    "d": "2025.02.25",
+    "t": "16:38",
+    "type": "Searches",
+    "title": "Google",
+    "body": "birthday cake pickup small fresh cream Boston",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.02.26",
+    "t": "18:49",
+    "type": "Messages",
+    "p": "sarahkim",
+    "chat": [
+      [
+        "18:49",
+        0,
+        "I saw your file naming note. Can I share that with the other assistants?",
+        "en"
+      ],
+      [
+        "18:53",
+        1,
+        "Sure. I can put a couple of examples in it if that helps.",
+        "en"
+      ],
+      [
+        "18:55",
+        0,
+        "That would be great.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.02.27",
+    "t": "09:07",
+    "type": "Mail",
+    "title": "Bakery order confirmation",
+    "body": "Your order is confirmed for pickup on February 28 at 4:30 p.m.\n\nOne small decorated cake. Please refrigerate after collection.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.03.01",
+    "t": "16:32",
+    "type": "Messages",
+    "p": "mom",
+    "chat": [
+      [
+        "16:32",
+        0,
+        "昨日はななちゃんのお誕生日だったね。",
+        "ja"
+      ],
+      [
+        "16:44",
+        1,
+        "ああ。",
+        "ja"
+      ],
+      [
+        "16:45",
+        0,
+        "おめでとうって伝えておいてね。",
+        "ja"
+      ],
+      [
+        "16:47",
+        1,
+        "うん。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.03.02",
+    "t": "13:02",
+    "type": "Notes",
+    "title": "試験範囲",
+    "body": "統計：標本分布、標準誤差、確率。\n生物：系統樹、比較解剖、標本の構造。\n明日の化学予習を先にやる。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.03.02",
+    "t": "19:26",
+    "type": "Messages",
+    "p": "nathanmiller",
+    "chat": [
+      [
+        "19:26",
+        0,
+        "did you take the big table in the library",
+        "en"
+      ],
+      [
+        "19:29",
+        1,
+        "Yeah. There's room.",
+        "en"
+      ],
+      [
+        "19:30",
+        0,
+        "coming in 10",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.03.04",
+    "t": "08:15",
+    "type": "Mail",
+    "title": "Statistics Course Staff",
+    "body": "Midterm logistics\n\nCalculators are permitted. You may bring one double-sided handwritten reference sheet. Please arrive a few minutes early.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.03.04",
+    "t": "21:39",
+    "type": "Messages",
+    "p": "mayapatel",
+    "chat": [
+      [
+        "21:39",
+        0,
+        "Wait what page was that diagram from",
+        "en"
+      ],
+      [
+        "21:43",
+        1,
+        "The handout from Feb 19, second page.",
+        "en"
+      ],
+      [
+        "21:43",
+        0,
+        "thank you!!",
+        "en"
+      ],
+      [
+        "21:44",
+        0,
+        "also can we switch the library room booking to 8 on thurs",
+        "en"
+      ],
+      [
+        "21:46",
+        1,
+        "After the stats exam is fine.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.03.05",
+    "t": "14:48",
+    "type": "Messages",
+    "p": "sarahkim",
+    "chat": [
+      [
+        "14:48",
+        1,
+        "I have a midterm tomorrow. Is it alright if I leave at 4 today?",
+        "en"
+      ],
+      [
+        "14:53",
+        0,
+        "Of course. Leave the remaining specimens in the labeled tray.",
+        "en"
+      ],
+      [
+        "14:57",
+        1,
+        "Thanks.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.03.05",
+    "t": "23:02",
+    "type": "Notes",
+    "title": "明日",
+    "body": "電卓、鉛筆、消しゴム。\n充電。\n早く寝る。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.03.07",
+    "t": "12:50",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "12:50",
+        0,
+        "[照片]",
+        "zh"
+      ],
+      [
+        "12:50",
+        0,
+        "我真的好恨学校的打印机",
+        "zh"
+      ],
+      [
+        "12:53",
+        1,
+        "またか",
+        "ja"
+      ],
+      [
+        "12:54",
+        0,
+        "他给我吞了两块钱然后打印了一张白纸",
+        "zh"
+      ],
+      [
+        "12:56",
+        1,
+        "Go to the desk and ask for a refund.",
+        "en"
+      ],
+      [
+        "12:57",
+        0,
+        "人不在啊！！",
+        "zh"
+      ],
+      [
+        "12:58",
+        0,
+        "算了我去隔壁楼了",
+        "zh"
+      ]
+    ]
+  },
+  {
+    "d": "2025.03.07",
+    "t": "20:37",
+    "type": "Searches",
+    "title": "Google",
+    "body": "how to stop laptop fan running after sleep",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.03.08",
+    "t": "11:03",
+    "type": "Messages",
+    "p": "kakyoin",
+    "chat": [
+      [
+        "11:03",
+        0,
+        "[写真]",
+        "ja"
+      ],
+      [
+        "11:03",
+        0,
+        "向こうの大学の図書館ってこんな感じ？",
+        "ja"
+      ],
+      [
+        "11:23",
+        1,
+        "こっちは古い棟と新しい棟が別だな。",
+        "ja"
+      ],
+      [
+        "11:24",
+        1,
+        "今度写真撮る。",
+        "ja"
+      ],
+      [
+        "11:26",
+        0,
+        "見たい。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.03.08",
+    "t": "18:16",
+    "type": "Notes",
+    "title": "図書館",
+    "body": "窓際席は開館直後なら空いてる。電源は足元。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.03.10",
+    "t": "16:04",
+    "type": "Mail",
+    "title": "Biology Course Staff",
+    "body": "Midterm feedback\n\nYour marked exams will be available during discussion. If you believe a response was misread, please bring the original exam to office hours.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.03.10",
+    "t": "18:27",
+    "type": "Messages",
+    "p": "mayapatel",
+    "chat": [
+      [
+        "18:27",
+        0,
+        "I need to stop writing the names of structures without answering what they do",
+        "en"
+      ],
+      [
+        "18:33",
+        1,
+        "Yeah, that's what they took points off for.",
+        "en"
+      ],
+      [
+        "18:34",
+        0,
+        "how'd you do",
+        "en"
+      ],
+      [
+        "18:37",
+        1,
+        "Fine. Lost one on the tree.",
+        "en"
+      ],
+      [
+        "18:37",
+        0,
+        "of course you did well 🙄",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.03.11",
+    "t": "11:04",
+    "type": "Searches",
+    "title": "Google",
+    "body": "symbiosis commensalism examples marine invertebrates",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.03.11",
+    "t": "19:56",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "19:56",
+        0,
+        "大郎",
+        "zh"
+      ],
+      [
+        "19:57",
+        0,
+        "我发现我带去的书可能比衣服还多",
+        "zh"
+      ],
+      [
+        "19:59",
+        1,
+        "何冊",
+        "ja"
+      ],
+      [
+        "19:59",
+        0,
+        "我拒绝回答这个问题",
+        "zh"
+      ],
+      [
+        "20:02",
+        1,
+        "We're not checking a bag, you know.",
+        "en"
+      ],
+      [
+        "20:03",
+        0,
+        "知道啦知道啦",
+        "zh"
+      ]
+    ]
+  },
+  {
+    "d": "2025.03.12",
+    "t": "18:21",
+    "type": "Notes",
+    "title": "研究室",
+    "body": "引き出しのトレイに未撮影3点。番号をSarahに送った。マイクロメーターはケースに戻した。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.03.13",
+    "t": "10:05",
+    "type": "Mail",
+    "title": "Travel confirmation",
+    "body": "Reminder: Your trip to Miami\n\nOnline check-in will open 24 hours before departure. Verify that your identification matches the name on the booking.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.03.13",
+    "t": "21:34",
+    "type": "Messages",
+    "p": "dad",
+    "chat": [
+      [
+        "21:34",
+        0,
+        "春休みか？",
+        "ja"
+      ],
+      [
+        "21:53",
+        1,
+        "土曜から。",
+        "ja"
+      ],
+      [
+        "21:54",
+        0,
+        "どこか行くのか",
+        "ja"
+      ],
+      [
+        "21:56",
+        1,
+        "マイアミ。",
+        "ja"
+      ],
+      [
+        "21:57",
+        0,
+        "そうか。楽しんでこいよ。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.03.14",
+    "t": "17:27",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "17:27",
+        0,
+        "明日何時に空港？",
+        "ja"
+      ],
+      [
+        "17:29",
+        1,
+        "7時には着く",
+        "ja"
+      ],
+      [
+        "17:30",
+        0,
+        "おけ！",
+        "ja"
+      ],
+      [
+        "17:31",
+        0,
+        "我把闹钟设了五个",
+        "zh"
+      ],
+      [
+        "17:33",
+        1,
+        "起きなかったら電話する",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.03.14",
+    "t": "22:06",
+    "type": "Notes",
+    "title": "出発前",
+    "body": "チェックイン済。身分証、充電器。\n冷蔵庫の牛乳は処分。窓、鍵。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.03.22",
+    "t": "11:43",
+    "type": "Searches",
+    "title": "Google",
+    "body": "remove fine sand from camera lens barrel",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.03.22",
+    "t": "17:18",
+    "type": "Messages",
+    "p": "nathanmiller",
+    "chat": [
+      [
+        "17:18",
+        0,
+        "brought you some coffee from home, it's outside your door",
+        "en"
+      ],
+      [
+        "17:31",
+        1,
+        "Thanks. Back already?",
+        "en"
+      ],
+      [
+        "17:32",
+        0,
+        "yeah. had to do laundry before sunday",
+        "en"
+      ],
+      [
+        "17:35",
+        1,
+        "Same",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.03.23",
+    "t": "12:12",
+    "type": "Notes",
+    "title": "日曜",
+    "body": "旅行の洗濯。生物の予習。\n写真は外付けにコピーしてから携帯の重複を消す。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.03.23",
+    "t": "21:41",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "21:41",
+        0,
+        "明日から学校に行きたくない",
+        "ja"
+      ],
+      [
+        "21:49",
+        1,
+        "分かる",
+        "ja"
+      ],
+      [
+        "21:50",
+        0,
+        "どうしましたか空条さん？？？？",
+        "ja"
+      ],
+      [
+        "21:50",
+        0,
+        "你居然会说这种话",
+        "zh"
+      ],
+      [
+        "21:52",
+        1,
+        "課題やってねえ",
+        "ja"
+      ],
+      [
+        "21:53",
+        0,
+        "哈哈哈哈哈哈你加油",
+        "zh"
+      ]
+    ]
+  },
+  {
+    "d": "2025.03.24",
+    "t": "12:22",
+    "type": "Messages",
+    "p": "mayapatel",
+    "chat": [
+      [
+        "12:22",
+        0,
+        "do we still have our weird lab partner this week",
+        "en"
+      ],
+      [
+        "12:25",
+        1,
+        "I think so.",
+        "en"
+      ],
+      [
+        "12:26",
+        0,
+        "he put the wet slide upside down again 😭",
+        "en"
+      ],
+      [
+        "12:29",
+        1,
+        "I'll show him before we start.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.03.25",
+    "t": "09:13",
+    "type": "Mail",
+    "title": "Registrar",
+    "body": "Fall course planning\n\nThe fall course schedule is now available. Check your advising hold status before your assigned registration window.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.03.25",
+    "t": "18:33",
+    "type": "Searches",
+    "title": "Google",
+    "body": "marine invertebrate zoology undergraduate prerequisites",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.03.25",
+    "t": "21:06",
+    "type": "Notes",
+    "title": "秋の履修候補",
+    "body": "Ecology、Organic Chemistry I。\n海洋無脊椎動物の科目はまだ取れない。担当の先生に聞く。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.03.26",
+    "t": "17:52",
+    "type": "Messages",
+    "p": "sarahkim",
+    "chat": [
+      [
+        "17:52",
+        0,
+        "When you have time next week, can you help check these measurements against the raw files?",
+        "en"
+      ],
+      [
+        "18:03",
+        1,
+        "Yes. I found two cells that are probably in mm instead of µm.",
+        "en"
+      ],
+      [
+        "18:05",
+        0,
+        "Good catch. Mark them for review and don't change the original spreadsheet.",
+        "en"
+      ],
+      [
+        "18:07",
+        1,
+        "Understood.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.03.28",
+    "t": "15:24",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "15:24",
+        0,
+        "你晚上干嘛",
+        "zh"
+      ],
+      [
+        "15:29",
+        1,
+        "Reading for class. You?",
+        "en"
+      ],
+      [
+        "15:31",
+        0,
+        "要去听诗歌朗读",
+        "zh"
+      ],
+      [
+        "15:32",
+        0,
+        "There are two poets visiting our campus and one of them has a very nice book cover",
+        "en"
+      ],
+      [
+        "15:34",
+        1,
+        "Do you know their work?",
+        "en"
+      ],
+      [
+        "15:34",
+        0,
+        "NO HAHAHA",
+        "en"
+      ],
+      [
+        "15:35",
+        0,
+        "但是我会回来跟你讲",
+        "zh"
+      ]
+    ]
+  },
+  {
+    "d": "2025.03.29",
+    "t": "10:41",
+    "type": "Searches",
+    "title": "Google",
+    "body": "used waterproof field notebooks pencil salt water",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.03.29",
+    "t": "13:05",
+    "type": "Calendar",
+    "title": "Grocery run",
+    "body": "Laundry detergent, milk, eggs.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.03.30",
+    "t": "20:38",
+    "type": "Messages",
+    "p": "kakyoin",
+    "chat": [
+      [
+        "20:38",
+        0,
+        "もう桜咲いたよ",
+        "ja"
+      ],
+      [
+        "20:38",
+        0,
+        "[写真]",
+        "ja"
+      ],
+      [
+        "21:00",
+        1,
+        "こっちはまだだ。",
+        "ja"
+      ],
+      [
+        "21:01",
+        0,
+        "そっち、やっぱり寒い？",
+        "ja"
+      ],
+      [
+        "21:02",
+        1,
+        "朝晩はな。",
+        "ja"
+      ],
+      [
+        "21:03",
+        0,
+        "帰ってきたら飯行こう。",
+        "ja"
+      ],
+      [
+        "21:04",
+        1,
+        "ああ。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.03.31",
+    "t": "08:56",
+    "type": "Mail",
+    "title": "Academic Advising",
+    "body": "Reminder: advising appointment tomorrow at 10:30 a.m.\n\nPlease prepare a tentative fall schedule and any questions about prerequisites.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.03.31",
+    "t": "22:07",
+    "type": "Notes",
+    "title": "面談",
+    "body": "専攻の宣言時期。\n統計と生態学の順序。\nOrganic Chemistry と lab の両立。\n夏の研究に単位が付くか。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.04.01",
+    "t": "10:30",
+    "type": "Calendar",
+    "title": "Academic advising",
+    "body": "Bring proposed fall schedule.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.04.01",
+    "t": "15:05",
+    "type": "Messages",
+    "p": "nathanmiller",
+    "chat": [
+      [
+        "15:05",
+        0,
+        "im putting a fake out of order sign on the vending machine",
+        "en"
+      ],
+      [
+        "15:07",
+        1,
+        "Why",
+        "en"
+      ],
+      [
+        "15:07",
+        0,
+        "it's april fools",
+        "en"
+      ],
+      [
+        "15:09",
+        1,
+        "You're going to be the one buying everyone snacks.",
+        "en"
+      ],
+      [
+        "15:10",
+        0,
+        "great point",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.04.02",
+    "t": "11:32",
+    "type": "Mail",
+    "title": "Campus Housing",
+    "body": "Room selection confirmation\n\nYour housing selection has been recorded. Please review your assignment and cancellation policy in the housing portal.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.04.02",
+    "t": "19:41",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "19:41",
+        1,
+        "個室取れた。",
+        "ja"
+      ],
+      [
+        "19:44",
+        0,
+        "やったね！！",
+        "ja"
+      ],
+      [
+        "19:45",
+        0,
+        "请问有多大",
+        "zh"
+      ],
+      [
+        "19:46",
+        1,
+        "[間取り]",
+        "ja"
+      ],
+      [
+        "19:46",
+        0,
+        "it's a rectangle",
+        "en"
+      ],
+      [
+        "19:46",
+        0,
+        "HAHHAHAHA",
+        "en"
+      ],
+      [
+        "19:48",
+        1,
+        "Most rooms are.",
+        "en"
+      ],
+      [
+        "19:49",
+        0,
+        "等你搬进去我给你挑一个好看的灯",
+        "zh"
+      ]
+    ]
+  },
+  {
+    "d": "2025.04.03",
+    "t": "20:17",
+    "type": "Notes",
+    "title": "CV下書き",
+    "body": "Undergraduate research assistant, specimen imaging.\nKeep original image files; measure with calibrated scale; organized metadata.\n一人で研究を設計したとは書かない。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.04.03",
+    "t": "21:32",
+    "type": "Searches",
+    "title": "Google",
+    "body": "undergraduate CV research assistant no publications sample",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.04.05",
+    "t": "11:16",
+    "type": "Messages",
+    "p": "mom",
+    "chat": [
+      [
+        "11:16",
+        0,
+        "ななちゃんこの前お誕生日だったから何か送ろうかと思ってて。",
+        "ja"
+      ],
+      [
+        "11:35",
+        1,
+        "荷物増えるから気使わなくていい。",
+        "ja"
+      ],
+      [
+        "11:36",
+        0,
+        "じゃあ帰ってきたら渡そうかしら。",
+        "ja"
+      ],
+      [
+        "11:37",
+        1,
+        "それでいいよ。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.04.06",
+    "t": "14:44",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "14:44",
+        0,
+        "[照片]",
+        "zh"
+      ],
+      [
+        "14:44",
+        0,
+        "你看看我今天烤的东西",
+        "zh"
+      ],
+      [
+        "14:50",
+        1,
+        "スコーン？",
+        "ja"
+      ],
+      [
+        "14:50",
+        0,
+        "yes",
+        "en"
+      ],
+      [
+        "14:51",
+        0,
+        "底有点焦但是竟然挺好吃的",
+        "zh"
+      ],
+      [
+        "14:52",
+        1,
+        "残しといて",
+        "ja"
+      ],
+      [
+        "14:52",
+        0,
+        "已经被我们吃得只剩两个了",
+        "zh"
+      ],
+      [
+        "14:53",
+        0,
+        "给你留一个",
+        "zh"
+      ]
+    ]
+  },
+  {
+    "d": "2025.04.06",
+    "t": "18:26",
+    "type": "Searches",
+    "title": "Google",
+    "body": "why scones burn on bottom oven rack position",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.04.07",
+    "t": "13:43",
+    "type": "Mail",
+    "title": "Jotaro Kujo → Biology Professor",
+    "body": "Re: Summer research reference\n\nThank you for agreeing to write on my behalf. I've attached the program description and CV. The application asks for a reference contact rather than a letter at this stage.\n\nBest,\nJotaro",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.04.07",
+    "t": "22:16",
+    "type": "Notes",
+    "title": "志望理由",
+    "body": "潮間帯の生物分布を実際に観察したい。\n画像の測定を任されて、条件を記録する重要性を知った。\n研究室で扱う標本と生きた環境を結びつける。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.04.09",
+    "t": "10:09",
+    "type": "Messages",
+    "p": "mayapatel",
+    "chat": [
+      [
+        "10:09",
+        0,
+        "are you switching to the Friday chem discussion next semester too",
+        "en"
+      ],
+      [
+        "10:24",
+        1,
+        "Probably. Need to see if it conflicts with bio.",
+        "en"
+      ],
+      [
+        "10:25",
+        0,
+        "ok let me know",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.04.09",
+    "t": "17:32",
+    "type": "Notes",
+    "title": "今日の測定",
+    "body": "照明を変えると輪郭の位置がずれる。\n同じ標本を3回測って平均と範囲を記録。誤差の出所を先に考える。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.04.10",
+    "t": "08:44",
+    "type": "Searches",
+    "title": "Google",
+    "body": "R boxplot identify outliers 1.5 IQR",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.04.10",
+    "t": "19:08",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "19:08",
+        0,
+        "我今天上日语课被抽到读一个特别长的句子",
+        "zh"
+      ],
+      [
+        "19:09",
+        0,
+        "我读完以后发现根本不知道自己在说什么",
+        "zh"
+      ],
+      [
+        "19:18",
+        1,
+        "何の文？",
+        "ja"
+      ],
+      [
+        "19:19",
+        0,
+        "[照片]",
+        "zh"
+      ],
+      [
+        "19:21",
+        1,
+        "Just someone's travel plans.",
+        "en"
+      ],
+      [
+        "19:22",
+        0,
+        "好吧谢谢你",
+        "zh"
+      ],
+      [
+        "19:22",
+        0,
+        "你的中文怎么样了",
+        "zh"
+      ],
+      [
+        "19:26",
+        1,
+        "还行",
+        "zh"
+      ],
+      [
+        "19:26",
+        0,
+        "！！！！",
+        "zh"
+      ]
+    ]
+  },
+  {
+    "d": "2025.04.12",
+    "t": "11:34",
+    "type": "Calendar",
+    "title": "Meet なな",
+    "body": "Lunch.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.04.12",
+    "t": "10:58",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "10:58",
+        1,
+        "着いた",
+        "ja"
+      ],
+      [
+        "11:00",
+        0,
+        "我马上出门",
+        "zh"
+      ],
+      [
+        "11:01",
+        0,
+        "wait outside the cafe pls",
+        "en"
+      ],
+      [
+        "11:02",
+        1,
+        "うん",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.04.13",
+    "t": "16:37",
+    "type": "Messages",
+    "p": "dad",
+    "chat": [
+      [
+        "16:37",
+        0,
+        "今、母さんと連絡取れるか？",
+        "ja"
+      ],
+      [
+        "17:06",
+        1,
+        "どうした",
+        "ja"
+      ],
+      [
+        "17:08",
+        0,
+        "電話したんだけど出なくてな。",
+        "ja"
+      ],
+      [
+        "17:11",
+        1,
+        "そっちの夜まで友達と出かけるって言ってたぞ。",
+        "ja"
+      ],
+      [
+        "17:13",
+        0,
+        "そうか。ありがとう。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.04.14",
+    "t": "15:05",
+    "type": "Searches",
+    "title": "Google",
+    "body": "international roaming wifi calling Japan",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.04.14",
+    "t": "20:06",
+    "type": "Messages",
+    "p": "nathanmiller",
+    "chat": [
+      [
+        "20:06",
+        0,
+        "do you still have the allen key from the shelf thing",
+        "en"
+      ],
+      [
+        "20:14",
+        1,
+        "Check the top drawer of my desk. Door's open.",
+        "en"
+      ],
+      [
+        "20:15",
+        0,
+        "thanks man",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.04.16",
+    "t": "13:42",
+    "type": "Mail",
+    "title": "Marine Research Lab",
+    "body": "Equipment maintenance\n\nThe imaging station will be unavailable from 2–3 p.m. for routine calibration. Assistants may work on metadata review during that time.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.04.16",
+    "t": "16:17",
+    "type": "Notes",
+    "title": "データ確認",
+    "body": "未測定：空欄。\n測れない：NA、理由を別列に書く。\n0とNAは違う。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.04.17",
+    "t": "12:03",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "12:03",
+        0,
+        "你吃饭了吗",
+        "zh"
+      ],
+      [
+        "12:11",
+        1,
+        "まだ。",
+        "ja"
+      ],
+      [
+        "12:12",
+        0,
+        "学校外面新开了个店",
+        "zh"
+      ],
+      [
+        "12:12",
+        0,
+        "[链接]",
+        "zh"
+      ],
+      [
+        "12:13",
+        0,
+        "你看这个价钱是不是把人当傻子",
+        "zh"
+      ],
+      [
+        "12:16",
+        1,
+        "$17 for a sandwich?",
+        "en"
+      ],
+      [
+        "12:16",
+        0,
+        "就是！！！！！",
+        "zh"
+      ],
+      [
+        "12:18",
+        1,
+        "自分で作れそうだな。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.04.17",
+    "t": "18:33",
+    "type": "Calendar",
+    "title": "Chemistry review",
+    "body": "Practice problems, room 203.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.04.19",
+    "t": "09:53",
+    "type": "Messages",
+    "p": "pol",
+    "chat": [
+      [
+        "09:53",
+        0,
+        "How are exams coming along?",
+        "en"
+      ],
+      [
+        "10:17",
+        1,
+        "Not for another few weeks.",
+        "en"
+      ],
+      [
+        "10:19",
+        0,
+        "Good. Remember to eat something besides instant noodles.",
+        "en"
+      ],
+      [
+        "10:21",
+        1,
+        "I don't eat that much instant ramen.",
+        "en"
+      ],
+      [
+        "10:21",
+        0,
+        "You sound like a person who eats lots of instant ramen",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.04.19",
+    "t": "21:27",
+    "type": "Searches",
+    "title": "Google",
+    "body": "how long cooked rice lasts in fridge",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.04.20",
+    "t": "14:16",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "14:16",
+        0,
+        "今日来る？",
+        "ja"
+      ],
+      [
+        "14:20",
+        1,
+        "I have to finish a lab report first. Maybe around five.",
+        "en"
+      ],
+      [
+        "14:22",
+        0,
+        "没事那就下次吧我也有东西要写",
+        "zh"
+      ],
+      [
+        "14:22",
+        0,
+        "不用赶过来了",
+        "zh"
+      ],
+      [
+        "14:25",
+        1,
+        "Okay. Want to have lunch tomorrow?",
+        "en"
+      ],
+      [
+        "14:26",
+        0,
+        "好呀",
+        "zh"
+      ]
+    ]
+  },
+  {
+    "d": "2025.04.20",
+    "t": "19:28",
+    "type": "Notes",
+    "title": "Lab report",
+    "body": "グラフの軸ラベル、単位、凡例。\n標本数は図の説明にも入れる。\n議論に書くのは観察で支持されることだけ。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.04.21",
+    "t": "11:48",
+    "type": "Calendar",
+    "title": "Lunch with なな",
+    "body": "Between classes.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.04.23",
+    "t": "09:12",
+    "type": "Mail",
+    "title": "Statistics Course Staff",
+    "body": "Final exam preparation\n\nReview the practice set posted this week. The exam will emphasize interpretation, not just computation. Office hours will be extended during reading period.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.04.23",
+    "t": "18:01",
+    "type": "Messages",
+    "p": "mayapatel",
+    "chat": [
+      [
+        "18:01",
+        0,
+        "Do you understand the part about standard error of a proportion?",
+        "en"
+      ],
+      [
+        "18:10",
+        1,
+        "Yeah. Start with a 0/1 variable.",
+        "en"
+      ],
+      [
+        "18:12",
+        0,
+        "ohhhh. I was treating it as the SD of the percentages",
+        "en"
+      ],
+      [
+        "18:15",
+        1,
+        "Want to go through it tomorrow?",
+        "en"
+      ],
+      [
+        "18:16",
+        0,
+        "yes please",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.04.24",
+    "t": "11:58",
+    "type": "Searches",
+    "title": "Google",
+    "body": "how to politely ask interview availability research assistant",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.04.26",
+    "t": "10:31",
+    "type": "Mail",
+    "title": "Jotaro Kujo → Coastal Ecology Research Group",
+    "body": "Re: Summer field assistant interview\n\nThank you for the invitation. I am available Tuesday morning and can meet via video call. Please let me know if there is anything I should prepare.\n\nBest regards,\nJotaro",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.04.26",
+    "t": "20:56",
+    "type": "Messages",
+    "p": "kakyoin",
+    "chat": [
+      [
+        "20:56",
+        0,
+        "[写真]",
+        "ja"
+      ],
+      [
+        "20:57",
+        0,
+        "駅前の店、まだあるよ。",
+        "ja"
+      ],
+      [
+        "21:12",
+        1,
+        "懐かしいな。",
+        "ja"
+      ],
+      [
+        "21:13",
+        0,
+        "そこで夏に会おう。",
+        "ja"
+      ],
+      [
+        "21:15",
+        1,
+        "帰る日が決まったら連絡する。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.04.27",
+    "t": "13:17",
+    "type": "Notes",
+    "title": "面接前",
+    "body": "自己紹介は長くしない。\n泳げることと船上作業の経験は別。\n早朝・長時間の屋外作業可。移動手段を確認。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.04.28",
+    "t": "22:14",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "22:14",
+        0,
+        "明日が面接の日？",
+        "ja"
+      ],
+      [
+        "22:17",
+        1,
+        "そう",
+        "ja"
+      ],
+      [
+        "22:17",
+        0,
+        "頑張ってね",
+        "ja"
+      ],
+      [
+        "22:19",
+        1,
+        "ありがと",
+        "ja"
+      ],
+      [
+        "22:20",
+        0,
+        "早点睡不要大半夜还在看你的fish",
+        "zh"
+      ],
+      [
+        "22:22",
+        1,
+        "もう寝るよ",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.04.29",
+    "t": "11:18",
+    "type": "Searches",
+    "title": "Google",
+    "body": "intertidal quadrat survey percent cover field methods",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.04.30",
+    "t": "17:04",
+    "type": "Messages",
+    "p": "sarahkim",
+    "chat": [
+      [
+        "17:04",
+        1,
+        "I've uploaded the last batch. There's one specimen I flagged because the label wasn't legible.",
+        "en"
+      ],
+      [
+        "17:16",
+        0,
+        "Thanks. I'll check the accession log tomorrow. No need to come in during finals.",
+        "en"
+      ],
+      [
+        "17:19",
+        1,
+        "Okay. I'll make a backup before I leave.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.05.01",
+    "t": "09:44",
+    "type": "Mail",
+    "title": "Campus Housing",
+    "body": "End-of-semester move-out\n\nPlease remove all belongings, empty your trash and return your room key by the checkout deadline. Storage may be arranged through approved vendors.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.05.01",
+    "t": "16:25",
+    "type": "Messages",
+    "p": "nathanmiller",
+    "chat": [
+      [
+        "16:25",
+        0,
+        "are you signing up for storage or taking everything with you",
+        "en"
+      ],
+      [
+        "16:34",
+        1,
+        "Storage. Books alone are two boxes.",
+        "en"
+      ],
+      [
+        "16:35",
+        0,
+        "can we split a pickup",
+        "en"
+      ],
+      [
+        "16:38",
+        1,
+        "Yeah, send me the rates.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.05.01",
+    "t": "21:49",
+    "type": "Notes",
+    "title": "期末",
+    "body": "5/2 essay\n5/5 chem\n5/8 stats\n5/12 bio\n実験室の作業は完了。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.05.03",
+    "t": "11:22",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "11:22",
+        0,
+        "[照片]",
+        "zh"
+      ],
+      [
+        "11:22",
+        0,
+        "我昨天不是说我要把那句话删掉吗",
+        "zh"
+      ],
+      [
+        "11:23",
+        0,
+        "结果我把整个段落删了哈哈哈",
+        "zh"
+      ],
+      [
+        "11:36",
+        1,
+        "Better?",
+        "en"
+      ],
+      [
+        "11:37",
+        0,
+        "SO MUCH",
+        "en"
+      ],
+      [
+        "11:37",
+        0,
+        "Now my conclusion makes sense too",
+        "en"
+      ],
+      [
+        "11:39",
+        1,
+        "よかったな",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.05.03",
+    "t": "18:31",
+    "type": "Searches",
+    "title": "Google",
+    "body": "chemistry equilibrium constant dimensionless standard state",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.05.04",
+    "t": "14:03",
+    "type": "Messages",
+    "p": "mayapatel",
+    "chat": [
+      [
+        "14:03",
+        0,
+        "which practice set are you doing",
+        "en"
+      ],
+      [
+        "14:09",
+        1,
+        "The old final. Question 11 is based on an equation we didn't cover.",
+        "en"
+      ],
+      [
+        "14:10",
+        0,
+        "ok good I thought I lost my mind",
+        "en"
+      ],
+      [
+        "14:13",
+        1,
+        "I'd still do the rest.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.05.04",
+    "t": "22:38",
+    "type": "Notes",
+    "title": "Chemistry",
+    "body": "実際にどの向きに反応が進むかはQとKの比較。\n対数・指数、符号。単位をそろえる。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.05.06",
+    "t": "09:25",
+    "type": "Calendar",
+    "title": "Biology study session",
+    "body": "Library group study. Bring practical handouts.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.05.06",
+    "t": "20:48",
+    "type": "Messages",
+    "p": "mom",
+    "chat": [
+      [
+        "20:48",
+        0,
+        "ご飯ちゃんと食べてる？",
+        "ja"
+      ],
+      [
+        "21:01",
+        1,
+        "食ってるよ。",
+        "ja"
+      ],
+      [
+        "21:02",
+        0,
+        "試験が終わったら電話ちょうだいね。",
+        "ja"
+      ],
+      [
+        "21:04",
+        1,
+        "分かった。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.05.07",
+    "t": "12:18",
+    "type": "Searches",
+    "title": "Google",
+    "body": "why confidence interval width decreases square root sample size",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.05.07",
+    "t": "23:03",
+    "type": "Notes",
+    "title": "統計",
+    "body": "信頼区間の解釈を間違えない。同じ方法で何度も標本を取ったときの区間。\n本番で電卓の小数点設定を見る。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.05.09",
+    "t": "10:34",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "10:34",
+        0,
+        "Guess what I finally did",
+        "en"
+      ],
+      [
+        "10:41",
+        1,
+        "何した",
+        "ja"
+      ],
+      [
+        "10:41",
+        0,
+        "我终于洗衣服了",
+        "zh"
+      ],
+      [
+        "10:42",
+        0,
+        "我的衣服已经进化成一座山了",
+        "zh"
+      ],
+      [
+        "10:43",
+        1,
+        "よくやった",
+        "ja"
+      ],
+      [
+        "10:43",
+        0,
+        "谢谢谢谢谢谢",
+        "zh"
+      ]
+    ]
+  },
+  {
+    "d": "2025.05.09",
+    "t": "17:06",
+    "type": "Mail",
+    "title": "University Library",
+    "body": "Items due soon\n\nPlease return or renew your borrowed materials before leaving campus. Items required for course reserves may not be renewable.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.05.10",
+    "t": "11:07",
+    "type": "Messages",
+    "p": "kakyoin",
+    "chat": [
+      [
+        "11:07",
+        0,
+        "そろそろ帰ってくるかと思ったけど、夏はそっち？",
+        "ja"
+      ],
+      [
+        "11:30",
+        1,
+        "研究室の返事次第だな。",
+        "ja"
+      ],
+      [
+        "11:31",
+        0,
+        "そっか。決まったら教えて。",
+        "ja"
+      ],
+      [
+        "11:34",
+        1,
+        "ああ。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.05.10",
+    "t": "18:34",
+    "type": "Notes",
+    "title": "生物",
+    "body": "相同と相似。分類の用語は書くだけでは点にならない。機能・根拠を説明。\n最後に図を一通り見直す。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.05.11",
+    "t": "19:20",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "19:20",
+        0,
+        "まだ勉強してる？",
+        "ja"
+      ],
+      [
+        "19:28",
+        1,
+        "あとちょっと",
+        "ja"
+      ],
+      [
+        "19:30",
+        0,
+        "I won't call you tonight then",
+        "en"
+      ],
+      [
+        "19:32",
+        1,
+        "Call me tomorrow after the exam.",
+        "en"
+      ],
+      [
+        "19:33",
+        0,
+        "うん おやすみ",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.05.13",
+    "t": "10:05",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Boston dry clean winter coat summer storage cedar",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.05.13",
+    "t": "14:23",
+    "type": "Notes",
+    "title": "借りた本",
+    "body": "生物の参考書 2冊返却。\nななの本は別。カバーの中に紙が入ってるからそのままにする。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.05.13",
+    "t": "19:34",
+    "type": "Messages",
+    "p": "nathanmiller",
+    "chat": [
+      [
+        "19:34",
+        0,
+        "the pickup is $85 each if we do it together",
+        "en"
+      ],
+      [
+        "19:46",
+        1,
+        "Book it. Send me your payment details.",
+        "en"
+      ],
+      [
+        "19:48",
+        0,
+        "done",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.05.14",
+    "t": "12:03",
+    "type": "Mail",
+    "title": "Jotaro Kujo → Coastal Ecology Research Group",
+    "body": "Re: Summer placement offer\n\nThank you for the offer. I'd be happy to accept. I am available during the full placement period. Please let me know about any paperwork or training required before the start date.\n\nBest,\nJotaro Kujo",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.05.15",
+    "t": "11:08",
+    "type": "Messages",
+    "p": "mayapatel",
+    "chat": [
+      [
+        "11:08",
+        0,
+        "did you see the bio grade is up",
+        "en"
+      ],
+      [
+        "11:14",
+        1,
+        "Just checked. You good?",
+        "en"
+      ],
+      [
+        "11:14",
+        0,
+        "YES. actually did better than I thought",
+        "en"
+      ],
+      [
+        "11:16",
+        1,
+        "Nice.",
+        "en"
+      ],
+      [
+        "11:17",
+        0,
+        "thanks for the help this semester btw",
+        "en"
+      ],
+      [
+        "11:19",
+        1,
+        "No problem. See you in the fall.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.05.15",
+    "t": "16:52",
+    "type": "Calendar",
+    "title": "Return library books",
+    "body": "Before storage pickup.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.05.16",
+    "t": "15:07",
+    "type": "Mail",
+    "title": "Coastal Ecology Research Group",
+    "body": "New field assistants — preparation\n\nBefore your first field day, complete the short safety module and review the attached equipment list. We will send the survey calendar closer to the start date.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.05.16",
+    "t": "17:28",
+    "type": "Searches",
+    "title": "Google",
+    "body": "field work wading boots neoprene quick dry",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.05.16",
+    "t": "22:06",
+    "type": "Messages",
+    "p": "dad",
+    "chat": [
+      [
+        "22:06",
+        0,
+        "今年は長くこっちにいないんだったよな。",
+        "ja"
+      ],
+      [
+        "22:20",
+        1,
+        "8月に戻る予定。",
+        "ja"
+      ],
+      [
+        "22:24",
+        0,
+        "了解。まだ日程組んでないから分かったら教えてくれ。",
+        "ja"
+      ],
+      [
+        "22:25",
+        1,
+        "分かった。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.05.18",
+    "t": "11:46",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "11:46",
+        0,
+        "你那个柜子有多少书啊",
+        "zh"
+      ],
+      [
+        "11:51",
+        1,
+        "Two boxes so far.",
+        "en"
+      ],
+      [
+        "11:52",
+        0,
+        "你把我的那本Virginia Woolf还给我了吗",
+        "zh"
+      ],
+      [
+        "11:54",
+        1,
+        "The blue one?",
+        "en"
+      ],
+      [
+        "11:54",
+        0,
+        "yes yes yes",
+        "en"
+      ],
+      [
+        "11:56",
+        1,
+        "まだある",
+        "ja"
+      ],
+      [
+        "11:57",
+        0,
+        "留着下次给我",
+        "zh"
+      ]
+    ]
+  },
+  {
+    "d": "2025.05.18",
+    "t": "19:52",
+    "type": "Notes",
+    "title": "箱",
+    "body": "1 — 授業ノート、教科書\n2 — 本、資料\n3 — 冬服、靴\nななの本は手元。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.05.19",
+    "t": "09:28",
+    "type": "Mail",
+    "title": "Campus Housing",
+    "body": "Checkout appointment confirmed\n\nYour room inspection is scheduled for May 20 at 11 a.m. Please leave the room empty and return the key to the front desk.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.05.19",
+    "t": "20:44",
+    "type": "Messages",
+    "p": "sarahkim",
+    "chat": [
+      [
+        "20:44",
+        0,
+        "Congrats on the field placement!",
+        "en"
+      ],
+      [
+        "20:52",
+        1,
+        "Thank you. I'll send you any useful photos from the surveys.",
+        "en"
+      ],
+      [
+        "20:53",
+        0,
+        "Definitely. Maybe we'll finally get to see you outside the imaging room.",
+        "en"
+      ],
+      [
+        "20:56",
+        1,
+        "Ha.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.05.21",
+    "t": "14:12",
+    "type": "Notes",
+    "title": "夏の研修",
+    "body": "安全講習の資料をダウンロード。水辺の調査時は二人一組。\n長靴のサイズ確認。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.05.21",
+    "t": "16:32",
+    "type": "Searches",
+    "title": "Google",
+    "body": "field notebook waterproof pencil vs pen",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.05.22",
+    "t": "20:19",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "20:19",
+        0,
+        "今日は何した？",
+        "ja"
+      ],
+      [
+        "20:34",
+        1,
+        "Laundry. Fixed my schedule for June.",
+        "en"
+      ],
+      [
+        "20:36",
+        0,
+        "我今天什么都没有干",
+        "zh"
+      ],
+      [
+        "20:37",
+        0,
+        "哦不我看了一个电影",
+        "zh"
+      ],
+      [
+        "20:38",
+        1,
+        "何の映画",
+        "ja"
+      ],
+      [
+        "20:39",
+        0,
+        "很难概括",
+        "zh"
+      ],
+      [
+        "20:40",
+        0,
+        "I'm still thinking about the ending",
+        "en"
+      ],
+      [
+        "20:42",
+        1,
+        "Tell me about it when you call.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.05.23",
+    "t": "15:09",
+    "type": "Mail",
+    "title": "Coastal Ecology Research Group",
+    "body": "Safety training completion\n\nYour safety module has been recorded as complete. Please bring proof of completion to orientation.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.05.25",
+    "t": "10:37",
+    "type": "Searches",
+    "title": "Google",
+    "body": "New England intertidal tide charts summer survey",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.05.26",
+    "t": "13:26",
+    "type": "Messages",
+    "p": "mom",
+    "chat": [
+      [
+        "13:26",
+        0,
+        "おばあちゃんが大学どうだったか聞いてたよ。",
+        "ja"
+      ],
+      [
+        "13:44",
+        1,
+        "楽しいって言っといて。",
+        "ja"
+      ],
+      [
+        "13:45",
+        0,
+        "自分で電話したら？喜ぶわよ。",
+        "ja"
+      ],
+      [
+        "13:47",
+        1,
+        "今度する。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.05.27",
+    "t": "14:46",
+    "type": "Notes",
+    "title": "本",
+    "body": "夏に読む：沿岸生態学の資料、統計の復習。\nななから借りた本。途中のまま。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.05.28",
+    "t": "18:30",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "18:30",
+        0,
+        "我发现我一放假就忘了星期几",
+        "zh"
+      ],
+      [
+        "18:41",
+        1,
+        "水曜日",
+        "ja"
+      ],
+      [
+        "18:42",
+        0,
+        "谢谢你但是我也有手机日历",
+        "zh"
+      ],
+      [
+        "18:43",
+        1,
+        "じゃ見るよ",
+        "ja"
+      ],
+      [
+        "18:43",
+        0,
+        "哈哈哈哈哈哈哈",
+        "zh"
+      ],
+      [
+        "18:44",
+        0,
+        "最近忙不忙",
+        "zh"
+      ],
+      [
+        "18:46",
+        1,
+        "Not yet. Starts in mid-June.",
+        "en"
+      ],
+      [
+        "18:48",
+        0,
+        "明天有空打电话吗",
+        "zh"
+      ],
+      [
+        "18:49",
+        1,
+        "あるよ",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.05.30",
+    "t": "10:18",
+    "type": "Notes",
+    "title": "調査",
+    "body": "集合時刻、交通手段は通知待ち。\n日焼け止め、替えの靴下、飲み物。\n長時間歩いても足が痛まない靴。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.05.30",
+    "t": "19:47",
+    "type": "Messages",
+    "p": "danielpark",
+    "chat": [
+      [
+        "19:47",
+        0,
+        "first year done. feels like high school was last week",
+        "en"
+      ],
+      [
+        "20:14",
+        1,
+        "Doesn't feel that recent to me.",
+        "en"
+      ],
+      [
+        "20:15",
+        0,
+        "fair. reunion when we're back?",
+        "en"
+      ],
+      [
+        "20:18",
+        1,
+        "Sure. Let me know when.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.01.22",
+    "t": "22:15",
+    "type": "Searches",
+    "title": "Google",
+    "body": "why microscope image upside down reversed",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.02.17",
+    "t": "12:27",
+    "type": "Mail",
+    "title": "Dining Services",
+    "body": "Holiday hours\n\nThe main dining hall will operate on a reduced schedule today. Regular hours resume tomorrow.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.02.20",
+    "t": "22:56",
+    "type": "Notes",
+    "title": "読みかけ",
+    "body": "ななに貸した本は返ってきた。栞は挟んだまま。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.02.27",
+    "t": "20:36",
+    "type": "Messages",
+    "p": "nathanmiller",
+    "chat": [
+      [
+        "20:36",
+        0,
+        "you using the printer tomorrow? mine's dead",
+        "en"
+      ],
+      [
+        "20:40",
+        1,
+        "Sure. Send it to me as a PDF.",
+        "en"
+      ],
+      [
+        "20:41",
+        0,
+        "sent. it's two pages",
+        "en"
+      ],
+      [
+        "20:43",
+        1,
+        "I'll leave it by your door",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.03.08",
+    "t": "22:54",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "22:54",
+        0,
+        "Can I ask you something",
+        "en"
+      ],
+      [
+        "22:56",
+        1,
+        "Yeah",
+        "en"
+      ],
+      [
+        "22:57",
+        0,
+        "Do you ever get tired of talking about the thing you're studying? Like when you have to read about it for a course rather than just because you want to",
+        "en"
+      ],
+      [
+        "23:00",
+        1,
+        "Depends on the course.",
+        "en"
+      ],
+      [
+        "23:01",
+        1,
+        "There are things I don't like doing. The actual subject hasn't started bothering me though.",
+        "en"
+      ],
+      [
+        "23:03",
+        0,
+        "hmmm",
+        "en"
+      ],
+      [
+        "23:04",
+        0,
+        "I think I'm a bit tired of having to find something to say about every book I read",
+        "en"
+      ],
+      [
+        "23:08",
+        1,
+        "Then read one that you don't have to turn in an essay on.",
+        "en"
+      ],
+      [
+        "23:09",
+        0,
+        "I just bought one actually",
+        "en"
+      ],
+      [
+        "23:10",
+        0,
+        "I'll start it tonight",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.03.18",
+    "t": "12:48",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Key Largo tide chart March 18",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.03.20",
+    "t": "11:11",
+    "type": "Mail",
+    "title": "Hotel guest services",
+    "body": "Checkout reminder\n\nCheckout is by 11 a.m. tomorrow. Please leave room keys at the front desk. Thank you for staying with us.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.03.23",
+    "t": "12:56",
+    "type": "Messages",
+    "p": "mom",
+    "chat": [
+      [
+        "12:56",
+        0,
+        "写真見たわ。いい色の海ね。",
+        "ja"
+      ],
+      [
+        "13:31",
+        1,
+        "浅い所はもっと明るかった。",
+        "ja"
+      ],
+      [
+        "13:32",
+        0,
+        "ななちゃんの撮った写真もあるの？",
+        "ja"
+      ],
+      [
+        "13:34",
+        1,
+        "あるよ。あとで送る。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.03.27",
+    "t": "11:38",
+    "type": "Searches",
+    "title": "Google",
+    "body": "remove highlighter ink from shirt cotton",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.04.05",
+    "t": "14:17",
+    "type": "Notes",
+    "title": "服",
+    "body": "シャツの袖ボタンが取れた。糸は紺。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.04.08",
+    "t": "16:48",
+    "type": "Mail",
+    "title": "Campus bookstore",
+    "body": "Rental return reminder\n\nSpring textbook rentals are due at the end of the semester. Please check your account for individual return dates.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.04.10",
+    "t": "22:02",
+    "type": "Notes",
+    "title": "時間",
+    "body": "ななの授業の時間割は来年変わる。今学期は木曜の昼なら会える。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.04.18",
+    "t": "20:19",
+    "type": "Messages",
+    "p": "nathanmiller",
+    "chat": [
+      [
+        "20:19",
+        0,
+        "Are you coming to dinner with us today",
+        "en"
+      ],
+      [
+        "20:22",
+        1,
+        "Sorry, just got out of the lab. You guys already there?",
+        "en"
+      ],
+      [
+        "20:23",
+        0,
+        "ordering now",
+        "en"
+      ],
+      [
+        "20:24",
+        1,
+        "Send the address.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.04.22",
+    "t": "13:48",
+    "type": "Searches",
+    "title": "Google",
+    "body": "sea star regeneration decentralized nervous system",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.05.06",
+    "t": "15:31",
+    "type": "Messages",
+    "p": "mayapatel",
+    "chat": [
+      [
+        "15:31",
+        0,
+        "you left your pencil case on the table",
+        "en"
+      ],
+      [
+        "15:35",
+        1,
+        "Can you put it at the desk? I'll pick it up later.",
+        "en"
+      ],
+      [
+        "15:36",
+        0,
+        "sure",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.05.09",
+    "t": "18:35",
+    "type": "Notes",
+    "title": "成績",
+    "body": "化学は問題なし。統計の演習は夏にもう一度やる。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.05.22",
+    "t": "13:27",
+    "type": "Mail",
+    "title": "Storage service",
+    "body": "Receipt — summer storage\n\nYour items have been received and logged. Please retain this confirmation for fall delivery arrangements.",
+    "lang": "en",
+    "role": ""
   }
 ]
