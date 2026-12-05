@@ -1,20 +1,16 @@
 export function initTimeline(c,open,records=[]){
 const axis=document.querySelector('#axis'),stage=document.querySelector('#stage'),preview=document.querySelector('#preview'),year=document.querySelector('#year');
-const base=Date.parse(c.start),end=Math.round((Date.parse(c.end)-base)/86400000),ys=c.y,A=c.axis;
+const base=Date.parse(c.start),end=Math.round((Date.parse(c.end)-base)/86400000),A=c.axis;
 const step=9.921875,counts=new Map();
 for(const r of records){const key=String(r.d).replace(/-/g,'.');counts.set(key,(counts.get(key)||0)+1)}
 const maxCount=Math.max(1,...counts.values()),maxHeight=Math.min(A-86,570-A-70);
-// The record count sets the height band; a gentle tide varies heights within each band.
-const levels=[0,...new Set(counts.values())].sort((a,b)=>a-b);
-const baseHeight=n=>10+(maxHeight-22)*Math.sqrt(n/maxCount);
-const amplitudes=new Map(levels.map((n,j)=>{
-  const h=baseHeight(n),below=j? h-baseHeight(levels[j-1]):Infinity,above=j+1<levels.length?baseHeight(levels[j+1])-h:Infinity;
-  return [n,Math.min(12,0.44*below,0.44*above)];
-}));
+// B: an irregular, continuous swell, scaled by the actual daily record count.
+const swell=i=>Math.sin(i*.26+.9*Math.sin(i*.09))*.72+Math.sin(i*.53)*.22;
 const heightFor=i=>{
   const n=counts.get(fmt(i))||0;
-  const tide=0.72*Math.sin(i*2*Math.PI/8.5)+0.28*Math.sin(i*2*Math.PI/17+0.8);
-  return baseHeight(n)+(amplitudes.get(n)||0)*tide;
+  const baseHeight=10+(maxHeight-10)*Math.sqrt(n/maxCount);
+  const envelope=(95+23*Math.sin(i*.13))/118*(.8+.2*Math.cos(i*2.3));
+  return -baseHeight*swell(i)/.94*envelope;
 };
 const months=['Jan.','Feb.','Mar.','Apr.','May','Jun.','Jul.','Aug.','Sep.','Oct.','Nov.','Dec.'];
 let offset=0,hover=-1,rect=null,nodes=[],timer,down=false,moved=false,start=0,last=0,pressed=null;
@@ -23,14 +19,18 @@ const xFor=i=>14+i*step;
 function clamp(){offset=Math.max(0,Math.min(Math.max(0,xFor(end)-940),offset))}
 function render(){
 let s='<line x1="0" x2="1000" y1="'+A+'" y2="'+A+'" stroke="#6372a3" stroke-opacity=".7" stroke-width="'+c.lineWidth+'"/>';
-nodes=[];let firstVisible=null,first=Math.max(0,Math.floor((offset-14-50)/step));
+nodes=[];const labels=[];let firstVisible=null,first=Math.max(0,Math.floor((offset-14-50)/step));
 for(let i=first;i<=Math.min(end,first+Math.ceil(1100/step));i++){
 let x=xFor(i)-offset;if(x< -50||x>1000)continue;if(x>=0&&firstVisible===null)firstVisible=i;
-let direction=ys[i%ys.length]<279?-1:1,y=A+direction*heightFor(i),d=dt(i).getUTCDate(),m=dt(i).getUTCMonth();
+let y=A+heightFor(i),direction=y<A?-1:1,d=dt(i).getUTCDate(),m=dt(i).getUTCMonth();
 if(d===1||i===0)s+='<g style="pointer-events:none"><line x1="'+x+'" x2="'+x+'" y1="'+(A-6)+'" y2="'+(A+7)+'" stroke="#eeeae0" opacity=".65" stroke-width=".7"/><text x="'+(x+5)+'" y="'+(A-direction*16)+'" font-size="10" fill="#eeeae0" opacity=".85" font-style="italic">'+months[m]+(m===0&&d===1?' '+dt(i).getUTCFullYear():'')+'</text></g>';
 if(!counts.get(fmt(i)))continue;
-nodes.push({i,x,y});
-s+='<g class="node" data-i="'+i+'"><line x1="'+x+'" x2="'+x+'" y1="'+A+'" y2="'+y+'" stroke="#6372a3" opacity=".8" stroke-width="'+c.lineWidth+'"/><circle cx="'+x+'" cy="'+y+'" r="1.2" fill="#eeeae0" opacity=".8"/><text x="'+(x+5)+'" y="'+(y+3)+'" font-size="'+c.labelSize+'" fill="#eeeae0" opacity=".82">'+String(d).padStart(2,'0')+'</text><rect x="'+(x-5)+'" y="'+(y-8)+'" width="27" height="16" fill="transparent"/></g>';
+const ly=y+(y<A?-7:12),fs=c.labelSize*.8;
+const box={left:x-fs,right:x+fs,top:ly-fs,bottom:ly+2};
+const showLabel=(d===1||d%5===0)&&Math.abs(y-A)>20&&!labels.some(b=>box.left<b.right&&box.right>b.left&&box.top<b.bottom&&box.bottom>b.top);
+if(showLabel)labels.push(box);
+nodes.push({i,x,y,ly,showLabel});
+s+='<g class="node" data-i="'+i+'"><line x1="'+x+'" x2="'+x+'" y1="'+A+'" y2="'+y+'" stroke="#6372a3" opacity=".8" stroke-width="'+c.lineWidth+'"/><circle cx="'+x+'" cy="'+y+'" r="1.05" fill="#eeeae0" opacity=".8"/><text x="'+x+'" y="'+ly+'" text-anchor="middle" font-size="'+fs+'" fill="#eeeae0" opacity="'+(showLabel?.82:0)+'" pointer-events="none">'+String(d).padStart(2,'0')+'</text><rect x="'+(x-step/2)+'" y="'+(y-8)+'" width="'+step+'" height="16" fill="transparent"/></g>';
 }
 axis.innerHTML=s;if(firstVisible!==null)year.textContent=dt(firstVisible).getUTCFullYear();
 }
@@ -40,7 +40,7 @@ let i=Number(g.dataset.i),n=nodes.find(v=>v.i===i),on=i===hover;if(!n)return;
 let labelHit=rect&&n.x+24>rect.x&&n.x<rect.x+rect.w&&n.y+7>rect.y&&n.y-7<rect.y+rect.h;
 let stemHit=rect&&n.x>rect.x&&n.x<rect.x+rect.w&&Math.max(n.y,A)>rect.y&&Math.min(n.y,A)<rect.y+rect.h;
 let line=g.querySelector('line'),circle=g.querySelector('circle'),text=g.querySelector('text');
-line.setAttribute('stroke',on?'#eeeae0':'#6372a3');line.setAttribute('opacity',on?1:stemHit?.18:.8);line.setAttribute('stroke-width',on?1.1:c.lineWidth);circle.setAttribute('r',on?2.1:1.2);circle.setAttribute('opacity',on?1:labelHit?.15:.8);text.setAttribute('opacity',on?1:labelHit?.15:.82);
+line.setAttribute('stroke',on?'#eeeae0':'#6372a3');line.setAttribute('opacity',on?1:stemHit?.18:.8);line.setAttribute('stroke-width',on?1.1:c.lineWidth);circle.setAttribute('r',on?2.1:1.05);circle.setAttribute('opacity',on?1:labelHit?.15:.8);text.setAttribute('opacity',on?1:!n.showLabel?0:labelHit?.15:.82);
 });
 }
 function select(i){
