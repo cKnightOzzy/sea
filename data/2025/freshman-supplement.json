@@ -1,0 +1,2335 @@
+[
+  {
+    "d": "2024.09.19",
+    "t": "21:43",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "21:43",
+        1,
+        "There's a girl in my bio class who can identify most of the invertebrates without looking at the key.",
+        "en"
+      ],
+      [
+        "21:43",
+        0,
+        "好厉害",
+        "zh"
+      ],
+      [
+        "21:44",
+        0,
+        "Does that bother you?",
+        "en"
+      ],
+      [
+        "21:45",
+        1,
+        "Why would it?",
+        "en"
+      ],
+      [
+        "21:46",
+        0,
+        "I hate being the stupidest person in a room lol",
+        "en"
+      ],
+      [
+        "21:47",
+        1,
+        "I'm not the stupidest person in the room.",
+        "en"
+      ],
+      [
+        "21:48",
+        0,
+        "哈哈哈哈哈哈哈",
+        "zh"
+      ],
+      [
+        "21:49",
+        1,
+        "I asked her where she learned it. She used to volunteer at a museum.",
+        "en"
+      ],
+      [
+        "21:50",
+        0,
+        "Oh that's cool",
+        "en"
+      ],
+      [
+        "21:51",
+        1,
+        "She lent me a field guide.",
+        "en"
+      ],
+      [
+        "21:52",
+        0,
+        "Are you going to read the whole thing",
+        "en"
+      ],
+      [
+        "21:52",
+        1,
+        "Not tonight.",
+        "en"
+      ],
+      [
+        "21:53",
+        0,
+        "笑",
+        "ja"
+      ],
+      [
+        "21:54",
+        0,
+        "I think I'd be a little jealous though",
+        "en"
+      ],
+      [
+        "21:55",
+        1,
+        "I would be more annoyed if nobody knew anything I didn't.",
+        "en"
+      ],
+      [
+        "21:56",
+        0,
+        "Fair enough",
+        "en"
+      ],
+      [
+        "21:57",
+        0,
+        "好好学习吧你",
+        "zh"
+      ],
+      [
+        "21:58",
+        1,
+        "お前もな。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2024.09.20",
+    "t": "11:32",
+    "type": "Messages",
+    "p": "mayapatel",
+    "chat": [
+      [
+        "11:32",
+        1,
+        "Thanks for the guide. Is there a newer edition worth getting?",
+        "en"
+      ],
+      [
+        "11:32",
+        0,
+        "Honestly the old one is fine for the lab. Some names have changed though.",
+        "en"
+      ],
+      [
+        "11:33",
+        0,
+        "Check WoRMS if you're writing anything formal.",
+        "en"
+      ],
+      [
+        "11:34",
+        1,
+        "Got it. I'll bring it back Monday.",
+        "en"
+      ],
+      [
+        "11:35",
+        0,
+        "No rush",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2024.09.20",
+    "t": "17:21",
+    "type": "Searches",
+    "title": "Google",
+    "body": "World Register of Marine Species accepted names",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.09.22",
+    "t": "20:46",
+    "type": "Notes",
+    "title": "分類",
+    "body": "Mayaの本。図版が見やすい。\n名前を覚えるだけじゃなくて、何を根拠に分けるのか。\n棘皮動物の幼生、もう一度。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.09.23",
+    "t": "18:42",
+    "type": "Mail",
+    "title": "Jotaro Kujo → Biology Instructor",
+    "body": "Question about identification keys\n\nDear Professor,\n\nIn the lab key, two specimens appear to share the same diagnostic feature. Is the next distinction based on the position of the structures rather than their number? I may be interpreting the diagram incorrectly.\n\nBest,\nJotaro Kujo",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.09.24",
+    "t": "10:06",
+    "type": "Mail",
+    "title": "Biology Instructor",
+    "body": "Re: Question about identification keys\n\nYes, position is the useful distinction here. The diagram is not particularly clear. Bring the key on Wednesday and we can look at the specimens again.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.09.25",
+    "t": "14:10",
+    "type": "Calendar",
+    "title": "Check specimens after lab",
+    "body": "Bring borrowed identification guide.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.09.06",
+    "t": "18:17",
+    "type": "Searches",
+    "title": "Google",
+    "body": "how to remove detergent residue from black clothes",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.09.08",
+    "t": "10:42",
+    "type": "Notes",
+    "title": "買う",
+    "body": "洗濯ネット\n延長コード\n爪切り\nコーヒーフィルター（サイズ確認）",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.09.15",
+    "t": "09:30",
+    "type": "Calendar",
+    "title": "散歩",
+    "body": "川沿い。雨ならやめる。",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.09.15",
+    "t": "11:23",
+    "type": "Searches",
+    "title": "Google",
+    "body": "double crested cormorant wings spread drying",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.09.26",
+    "t": "23:11",
+    "type": "Searches",
+    "title": "Google",
+    "body": "how to cite a figure adapted from a journal article",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.09.28",
+    "t": "16:22",
+    "type": "Notes",
+    "title": "机",
+    "body": "ライトの位置変える。夜、ノートに自分の手の影が落ちる。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.10.03",
+    "t": "22:08",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "22:08",
+        0,
+        "If you could study anything without worrying about getting a job would you still do biology?",
+        "en"
+      ],
+      [
+        "22:08",
+        1,
+        "Yes.",
+        "en"
+      ],
+      [
+        "22:09",
+        0,
+        "Not even something else for a year?",
+        "en"
+      ],
+      [
+        "22:10",
+        1,
+        "I'd take more physics.",
+        "en"
+      ],
+      [
+        "22:11",
+        0,
+        "好无聊的人哈哈哈哈",
+        "zh"
+      ],
+      [
+        "22:12",
+        1,
+        "What would you do?",
+        "en"
+      ],
+      [
+        "22:13",
+        0,
+        "Literature",
+        "en"
+      ],
+      [
+        "22:14",
+        0,
+        "Maybe art history too",
+        "en"
+      ],
+      [
+        "22:15",
+        1,
+        "Then what's the difference?",
+        "en"
+      ],
+      [
+        "22:16",
+        0,
+        "I don't know if I want a job that has anything to do with literature",
+        "en"
+      ],
+      [
+        "22:17",
+        0,
+        "I just really want to read these things",
+        "en"
+      ],
+      [
+        "22:17",
+        1,
+        "You don't have to decide that now.",
+        "en"
+      ],
+      [
+        "22:18",
+        0,
+        "I know. I just don't like being asked what I'm going to do with my degree",
+        "en"
+      ],
+      [
+        "22:19",
+        1,
+        "What do you tell them?",
+        "en"
+      ],
+      [
+        "22:20",
+        0,
+        "Read",
+        "en"
+      ],
+      [
+        "22:21",
+        1,
+        "いいじゃねえか。",
+        "ja"
+      ],
+      [
+        "22:22",
+        0,
+        "对吧！！",
+        "zh"
+      ]
+    ]
+  },
+  {
+    "d": "2024.10.04",
+    "t": "12:17",
+    "type": "Searches",
+    "title": "Google",
+    "body": "university elective introductory physical oceanography prerequisites",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.10.06",
+    "t": "19:34",
+    "type": "Notes",
+    "title": "時間割",
+    "body": "物理も取りたい。来年以降。\n統計は先にやった方がいい。\n履修上限確認。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.10.09",
+    "t": "17:42",
+    "type": "Messages",
+    "p": "nathanmiller",
+    "chat": [
+      [
+        "17:42",
+        0,
+        "We're getting noodles after class tomorrow. You coming?",
+        "en"
+      ],
+      [
+        "17:42",
+        1,
+        "Where?",
+        "en"
+      ],
+      [
+        "17:43",
+        0,
+        "I'll send the place. Maya's coming too.",
+        "en"
+      ],
+      [
+        "17:44",
+        1,
+        "Sure.",
+        "en"
+      ],
+      [
+        "17:45",
+        0,
+        "Don't bring your laptop",
+        "en"
+      ],
+      [
+        "17:46",
+        1,
+        "Wasn't planning to.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2024.10.10",
+    "t": "18:15",
+    "type": "Calendar",
+    "title": "Dinner with Nathan and Maya",
+    "body": "Dinner with Nathan and Maya",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.10.20",
+    "t": "21:31",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "21:31",
+        1,
+        "Your friend was talking about that novel for almost forty minutes yesterday.",
+        "en"
+      ],
+      [
+        "21:31",
+        0,
+        "哈哈哈哈哈哈",
+        "zh"
+      ],
+      [
+        "21:32",
+        0,
+        "We haven't even finished arguing about it",
+        "en"
+      ],
+      [
+        "21:33",
+        1,
+        "I noticed.",
+        "en"
+      ],
+      [
+        "21:34",
+        0,
+        "Were you bored?",
+        "en"
+      ],
+      [
+        "21:35",
+        1,
+        "No. I didn't understand what you were arguing about for the first ten minutes.",
+        "en"
+      ],
+      [
+        "21:36",
+        0,
+        "You could've asked",
+        "en"
+      ],
+      [
+        "21:37",
+        1,
+        "I did. You both gave me different answers.",
+        "en"
+      ],
+      [
+        "21:38",
+        0,
+        "哈哈哈哈哈哈哈哈哈",
+        "zh"
+      ],
+      [
+        "21:39",
+        0,
+        "It's funny seeing you with Nathan too",
+        "en"
+      ],
+      [
+        "21:40",
+        1,
+        "何が？",
+        "ja"
+      ],
+      [
+        "21:40",
+        0,
+        "You actually laugh at his terrible jokes",
+        "en"
+      ],
+      [
+        "21:41",
+        1,
+        "Some of them are funny.",
+        "en"
+      ],
+      [
+        "21:42",
+        0,
+        "原来你是这种人",
+        "zh"
+      ],
+      [
+        "21:43",
+        1,
+        "どういう意味だ。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2024.10.20",
+    "t": "22:05",
+    "type": "Searches",
+    "title": "Google",
+    "body": "unreliable narrator definition literature",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.10.22",
+    "t": "18:41",
+    "type": "Notes",
+    "title": "Other Minds",
+    "body": "タコの神経系。腕の独立性を人間の意識にそのまま置き換えない。\n著者は哲学者。引用元も読む。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.10.26",
+    "t": "13:08",
+    "type": "Searches",
+    "title": "Google",
+    "body": "used book stores science section Cambridge",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.10.26",
+    "t": "14:00",
+    "type": "Calendar",
+    "title": "古本屋",
+    "body": "一人で。帰りに靴下。",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.10.26",
+    "t": "18:55",
+    "type": "Notes",
+    "title": "本",
+    "body": "買った：海洋学の古い教科書、短編集。\n教科書の図はいいがデータが古い。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.11.06",
+    "t": "21:12",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "21:12",
+        1,
+        "We had a preserved specimen in lab today.",
+        "en"
+      ],
+      [
+        "21:12",
+        0,
+        "Did you have to cut it open?",
+        "en"
+      ],
+      [
+        "21:13",
+        1,
+        "Yeah.",
+        "en"
+      ],
+      [
+        "21:14",
+        0,
+        "I don't think I could do that",
+        "en"
+      ],
+      [
+        "21:15",
+        1,
+        "The smell was worse than the actual procedure.",
+        "en"
+      ],
+      [
+        "21:16",
+        0,
+        "Does it ever feel strange to you? Studying something because you like it and then doing that to it",
+        "en"
+      ],
+      [
+        "21:17",
+        1,
+        "It does sometimes.",
+        "en"
+      ],
+      [
+        "21:18",
+        0,
+        "I thought you'd say it's necessary for science",
+        "en"
+      ],
+      [
+        "21:19",
+        1,
+        "It depends what you're doing.",
+        "en"
+      ],
+      [
+        "21:20",
+        1,
+        "I don't know if we needed a separate specimen for every pair today.",
+        "en"
+      ],
+      [
+        "21:21",
+        0,
+        "Could you learn the same thing from a video?",
+        "en"
+      ],
+      [
+        "21:21",
+        1,
+        "Not all of it. Some of it, probably.",
+        "en"
+      ],
+      [
+        "21:22",
+        0,
+        "Hmm",
+        "en"
+      ],
+      [
+        "21:23",
+        1,
+        "I want to know where they get them from.",
+        "en"
+      ],
+      [
+        "21:24",
+        0,
+        "Tell me when you find out",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2024.11.06",
+    "t": "22:02",
+    "type": "Searches",
+    "title": "Google",
+    "body": "preserved dogfish specimens educational sourcing",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.06",
+    "t": "22:11",
+    "type": "Searches",
+    "title": "Google",
+    "body": "replacement reduction refinement animal research 3Rs",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.07",
+    "t": "13:24",
+    "type": "Mail",
+    "title": "Jotaro Kujo → Biology Laboratory Coordinator",
+    "body": "Specimen sourcing question\n\nHello,\n\nCould you tell me where the preserved specimens used in yesterday's practical are sourced? I am also interested in whether specimens can be reused between sections for demonstrations.\n\nThank you,\nJotaro Kujo",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.08",
+    "t": "11:18",
+    "type": "Mail",
+    "title": "Biology Laboratory Coordinator",
+    "body": "Re: Specimen sourcing question\n\nOur specimens are purchased from an educational supplier. I can request more information about the particular batch. Demonstration specimens are reused when possible, although the dissection exercise itself limits reuse.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.09",
+    "t": "17:44",
+    "type": "Notes",
+    "title": "実習",
+    "body": "必要かどうかと、必要な数かどうかは別。\n供給元の返事待ち。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.11.13",
+    "t": "12:03",
+    "type": "Searches",
+    "title": "Google",
+    "body": "winter bicycle chain salt maintenance",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.15",
+    "t": "19:12",
+    "type": "Notes",
+    "title": "洗濯",
+    "body": "乾燥機3番、全然乾かない。次から使わない。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.11.20",
+    "t": "18:37",
+    "type": "Messages",
+    "p": "nathanmiller",
+    "chat": [
+      [
+        "18:37",
+        0,
+        "You going to the summer research info thing?",
+        "en"
+      ],
+      [
+        "18:37",
+        1,
+        "Probably.",
+        "en"
+      ],
+      [
+        "18:38",
+        0,
+        "I looked at one of those programs but it's unpaid and I need to work this summer",
+        "en"
+      ],
+      [
+        "18:39",
+        1,
+        "Are the paid ones closed already?",
+        "en"
+      ],
+      [
+        "18:40",
+        0,
+        "Some don't take freshmen. Still looking.",
+        "en"
+      ],
+      [
+        "18:41",
+        1,
+        "I'll send you anything I find.",
+        "en"
+      ],
+      [
+        "18:42",
+        0,
+        "Thanks man",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2024.11.20",
+    "t": "21:11",
+    "type": "Searches",
+    "title": "Google",
+    "body": "paid undergraduate summer biology research first year students",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.20",
+    "t": "21:24",
+    "type": "Searches",
+    "title": "Google",
+    "body": "undergraduate research stipend housing travel support",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.21",
+    "t": "22:13",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "22:13",
+        1,
+        "Nathan might not be able to do research this summer.",
+        "en"
+      ],
+      [
+        "22:13",
+        0,
+        "Why?",
+        "en"
+      ],
+      [
+        "22:14",
+        1,
+        "He needs a paid job. The program he wanted doesn't pay.",
+        "en"
+      ],
+      [
+        "22:15",
+        0,
+        "That's so annoying",
+        "en"
+      ],
+      [
+        "22:16",
+        1,
+        "I didn't even check whether the one I was looking at paid.",
+        "en"
+      ],
+      [
+        "22:17",
+        0,
+        "Because you don't have to",
+        "en"
+      ],
+      [
+        "22:18",
+        1,
+        "Yeah.",
+        "en"
+      ],
+      [
+        "22:19",
+        0,
+        "Imagine doing everything right and still not being able to go",
+        "en"
+      ],
+      [
+        "22:20",
+        1,
+        "It makes the application requirements a bit ridiculous.",
+        "en"
+      ],
+      [
+        "22:21",
+        0,
+        "What do you mean",
+        "en"
+      ],
+      [
+        "22:22",
+        1,
+        "They want previous experience. Where are you supposed to get it if you can't afford to work for free?",
+        "en"
+      ],
+      [
+        "22:22",
+        0,
+        "Exactly",
+        "en"
+      ],
+      [
+        "22:23",
+        1,
+        "I'll ask Morgan if he knows of funded positions.",
+        "en"
+      ],
+      [
+        "22:24",
+        0,
+        "いいね",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2024.11.25",
+    "t": "10:42",
+    "type": "Mail",
+    "title": "Jotaro Kujo → Professor Morgan",
+    "body": "Summer funding resources\n\nDear Professor Morgan,\n\nDo you know of any summer research opportunities that provide a stipend and accept first-year students? I am collecting options for myself and another student. Housing support would also be useful to know about.\n\nBest,\nJotaro Kujo",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.26",
+    "t": "15:12",
+    "type": "Mail",
+    "title": "Professor Morgan",
+    "body": "Re: Summer funding resources\n\nCheck the undergraduate research office's internal awards in addition to external programs. Some awards can fund a project with a faculty mentor even when the laboratory itself has no paid opening. Eligibility varies, so read the individual requirements.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.26",
+    "t": "17:08",
+    "type": "Messages",
+    "p": "nathanmiller",
+    "chat": [
+      [
+        "17:08",
+        1,
+        "Morgan suggested internal undergraduate research awards. I'll send the page.",
+        "en"
+      ],
+      [
+        "17:08",
+        0,
+        "Oh I hadn't seen those. Thanks.",
+        "en"
+      ],
+      [
+        "17:09",
+        1,
+        "Check the eligibility section. Some need a faculty sponsor.",
+        "en"
+      ],
+      [
+        "17:10",
+        0,
+        "Will do",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2024.11.27",
+    "t": "09:44",
+    "type": "Notes",
+    "title": "夏",
+    "body": "有給の募集と学内助成を別に調べる。\n締切だけでなく応募資格。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.11.24",
+    "t": "15:31",
+    "type": "Searches",
+    "title": "Google",
+    "body": "how long cooked rice refrigerator",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.24",
+    "t": "16:12",
+    "type": "Notes",
+    "title": "飯",
+    "body": "米炊きすぎた。冷凍する。\n次は1合。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.12.03",
+    "t": "22:12",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "22:12",
+        0,
+        "Do you ever get lonely?",
+        "en"
+      ],
+      [
+        "22:12",
+        1,
+        "Right now?",
+        "en"
+      ],
+      [
+        "22:13",
+        0,
+        "No just in general",
+        "en"
+      ],
+      [
+        "22:14",
+        1,
+        "Not often.",
+        "en"
+      ],
+      [
+        "22:15",
+        0,
+        "You can spend like an entire day alone and be completely fine",
+        "en"
+      ],
+      [
+        "22:16",
+        1,
+        "Yeah.",
+        "en"
+      ],
+      [
+        "22:17",
+        0,
+        "I can too but sometimes it suddenly feels horrible",
+        "en"
+      ],
+      [
+        "22:18",
+        1,
+        "What were you doing?",
+        "en"
+      ],
+      [
+        "22:19",
+        0,
+        "Nothing in particular",
+        "en"
+      ],
+      [
+        "22:20",
+        0,
+        "It's just very quiet in here",
+        "en"
+      ],
+      [
+        "22:21",
+        1,
+        "Want to call?",
+        "en"
+      ],
+      [
+        "22:21",
+        0,
+        "You have a final to study for",
+        "en"
+      ],
+      [
+        "22:22",
+        1,
+        "I'm eating.",
+        "en"
+      ],
+      [
+        "22:23",
+        0,
+        "じゃあ電話しよ",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2024.12.04",
+    "t": "23:08",
+    "type": "Notes",
+    "title": "試験",
+    "body": "生物：図を見ずに説明できるか。\n化学：単位。計算ミス2問。\n明日昼まで寝ないこと。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.12.07",
+    "t": "13:16",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Boston museum natural history student admission",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.12.07",
+    "t": "14:30",
+    "type": "Calendar",
+    "title": "博物館",
+    "body": "一人で。閉館時間確認。",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.12.07",
+    "t": "18:22",
+    "type": "Notes",
+    "title": "標本",
+    "body": "魚の骨格、顎の位置。\n説明札に年代がないものがあった。\n展示の順番で進化が一直線に見える。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.12.08",
+    "t": "11:26",
+    "type": "Searches",
+    "title": "Google",
+    "body": "evolution branching tree misconception museum exhibits",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.12.09",
+    "t": "15:18",
+    "type": "Mail",
+    "title": "University Library",
+    "body": "Interlibrary loan available\n\nYour requested article on passive acoustic monitoring is available electronically. Please download it before the access period expires.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.12.13",
+    "t": "21:03",
+    "type": "Notes",
+    "title": "終わったもの",
+    "body": "Writing提出。\n化学のノートは捨てない。\n生物あと3日。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.12.20",
+    "t": "14:22",
+    "type": "Searches",
+    "title": "Google",
+    "body": "東京 古いジャズ レコード 中古",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.12.21",
+    "t": "13:00",
+    "type": "Calendar",
+    "title": "レコード屋",
+    "body": "父さんの棚にないものを探す。",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.12.21",
+    "t": "18:04",
+    "type": "Messages",
+    "p": "mom",
+    "chat": [
+      [
+        "18:04",
+        0,
+        "どこにいるの？",
+        "ja"
+      ],
+      [
+        "18:04",
+        1,
+        "電車。もう帰る。",
+        "ja"
+      ],
+      [
+        "18:05",
+        0,
+        "お魚買ったからお腹空けておいてね。",
+        "ja"
+      ],
+      [
+        "18:06",
+        1,
+        "了解。",
+        "ja"
+      ],
+      [
+        "18:07",
+        0,
+        "パパのレコード買えた？",
+        "ja"
+      ],
+      [
+        "18:08",
+        1,
+        "あった。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2024.12.28",
+    "t": "16:41",
+    "type": "Notes",
+    "title": "秋学期",
+    "body": "成績確認。\n統計の知識が足りない。論文のmethodsを飛ばして読む癖を直す。\n来学期は週末に何もしない時間も作る。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.01.19",
+    "t": "21:14",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "21:14",
+        0,
+        "日本語で話す時、私ちょっとバカみたい？",
+        "ja"
+      ],
+      [
+        "21:14",
+        1,
+        "何で？",
+        "ja"
+      ],
+      [
+        "21:15",
+        0,
+        "I can only say really basic things",
+        "en"
+      ],
+      [
+        "21:16",
+        0,
+        "It's frustrating when I know exactly what I want to say in English",
+        "en"
+      ],
+      [
+        "21:17",
+        1,
+        "You can say it in English.",
+        "en"
+      ],
+      [
+        "21:18",
+        0,
+        "That's not the point lol",
+        "en"
+      ],
+      [
+        "21:19",
+        1,
+        "I know.",
+        "en"
+      ],
+      [
+        "21:20",
+        0,
+        "Do you think you're a different person when you speak English?",
+        "en"
+      ],
+      [
+        "21:21",
+        1,
+        "I don't think so. I have to explain more things.",
+        "en"
+      ],
+      [
+        "21:22",
+        0,
+        "I feel less funny in Japanese",
+        "en"
+      ],
+      [
+        "21:23",
+        1,
+        "そうか？",
+        "ja"
+      ],
+      [
+        "21:23",
+        0,
+        "うん",
+        "ja"
+      ],
+      [
+        "21:24",
+        1,
+        "You're pretty funny when you're complaining about Japanese.",
+        "en"
+      ],
+      [
+        "21:25",
+        0,
+        "哈哈哈哈哈哈哈",
+        "zh"
+      ],
+      [
+        "21:26",
+        0,
+        "That's all I know how to do",
+        "en"
+      ],
+      [
+        "21:27",
+        1,
+        "十分だろ。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.01.20",
+    "t": "18:12",
+    "type": "Searches",
+    "title": "Google",
+    "body": "第二言語 ユーモア 言語 人格",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.01.20",
+    "t": "18:20",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Chinese sentence final particles 吧 呢 啊",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.01.21",
+    "t": "20:38",
+    "type": "Notes",
+    "title": "中国語",
+    "body": "吧：提案？断定を弱める？\nななの使い方を聞く。辞書だけだとよく分からない。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.01.22",
+    "t": "16:30",
+    "type": "Calendar",
+    "title": "Statistics tutoring center orientation",
+    "body": "Statistics tutoring center orientation",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.01.23",
+    "t": "21:46",
+    "type": "Notes",
+    "title": "統計",
+    "body": "平均が同じでも分布が違う。\n標準偏差と標準誤差を混同しない。\n例題を自分で作る。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.01.27",
+    "t": "17:02",
+    "type": "Searches",
+    "title": "Google",
+    "body": "R read csv preserve missing values NA",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.01.30",
+    "t": "19:33",
+    "type": "Notes",
+    "title": "R",
+    "body": "0とNAを一緒にしない。\n元のcsvは触らない。コピーで試す。\nグラフの軸、単位を書く。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.02.02",
+    "t": "20:16",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "20:16",
+        0,
+        "我明天不想去那节课了",
+        "zh"
+      ],
+      [
+        "20:16",
+        1,
+        "Then go to bed early.",
+        "en"
+      ],
+      [
+        "20:17",
+        0,
+        "It's not because I'm tired",
+        "en"
+      ],
+      [
+        "20:18",
+        1,
+        "You said you didn't sleep much last night.",
+        "en"
+      ],
+      [
+        "20:19",
+        0,
+        "Can you let me finish",
+        "en"
+      ],
+      [
+        "20:20",
+        1,
+        "I'm just saying you'll feel worse if you stay up.",
+        "en"
+      ],
+      [
+        "20:21",
+        0,
+        "I wasn't asking you to fix my sleep schedule",
+        "en"
+      ],
+      [
+        "20:22",
+        1,
+        "Fine.",
+        "en"
+      ],
+      [
+        "20:23",
+        0,
+        "Never mind",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.02.02",
+    "t": "23:08",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "23:08",
+        1,
+        "Sorry about earlier.",
+        "en"
+      ],
+      [
+        "23:08",
+        0,
+        "It's okay",
+        "en"
+      ],
+      [
+        "23:09",
+        1,
+        "No. I didn't let you finish.",
+        "en"
+      ],
+      [
+        "23:10",
+        1,
+        "What happened in class?",
+        "en"
+      ],
+      [
+        "23:11",
+        0,
+        "We had this discussion on Friday and I felt like I couldn't get a word in",
+        "en"
+      ],
+      [
+        "23:12",
+        0,
+        "I was going to tell you about it",
+        "en"
+      ],
+      [
+        "23:13",
+        1,
+        "Right.",
+        "en"
+      ],
+      [
+        "23:14",
+        0,
+        "I know you were trying to help but it was really annoying",
+        "en"
+      ],
+      [
+        "23:15",
+        1,
+        "Yeah. Sorry.",
+        "en"
+      ],
+      [
+        "23:16",
+        0,
+        "Can we talk tomorrow?",
+        "en"
+      ],
+      [
+        "23:17",
+        1,
+        "うん。おやすみ。",
+        "ja"
+      ],
+      [
+        "23:17",
+        0,
+        "おやすみ",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.02.03",
+    "t": "12:48",
+    "type": "Searches",
+    "title": "Google",
+    "body": "how to repair loose glasses screw",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.02.05",
+    "t": "17:00",
+    "type": "Calendar",
+    "title": "眼鏡のネジ",
+    "body": "修理。",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.02.06",
+    "t": "14:36",
+    "type": "Mail",
+    "title": "Jotaro Kujo → Statistics Course Staff",
+    "body": "Question about sampling assumptions\n\nHello,\n\nIn problem 4, would the usual standard error calculation still be appropriate if several observations came from the same individual? I am trying to connect the example to repeated measurements in a biological dataset.\n\nBest,\nJotaro",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.02.07",
+    "t": "09:41",
+    "type": "Mail",
+    "title": "Statistics Course Staff",
+    "body": "Re: Question about sampling assumptions\n\nNot without accounting for dependence. For now, assume independent draws in the assigned exercises. Your biological example is a good reason to revisit that assumption later.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.02.07",
+    "t": "20:54",
+    "type": "Notes",
+    "title": "統計と音",
+    "body": "同じ個体の鳴音を10回拾っても個体数10ではない。\n独立性。後でMorganに聞く。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.02.09",
+    "t": "10:15",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Boston winter bird identification common goldeneye",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.02.09",
+    "t": "10:30",
+    "type": "Calendar",
+    "title": "川沿い",
+    "body": "双眼鏡。手袋。",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.02.09",
+    "t": "13:20",
+    "type": "Notes",
+    "title": "鳥",
+    "body": "カモの種類不明。遠い。写真では頭の模様が潰れてる。\n次は双眼鏡の倍率を上げるより近くで見る。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.02.16",
+    "t": "21:32",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "21:32",
+        0,
+        "Would you care if you never got married?",
+        "en"
+      ],
+      [
+        "21:32",
+        1,
+        "To anyone?",
+        "en"
+      ],
+      [
+        "21:33",
+        0,
+        "No I mean if we stayed together but never got married",
+        "en"
+      ],
+      [
+        "21:34",
+        1,
+        "Probably.",
+        "en"
+      ],
+      [
+        "21:35",
+        0,
+        "Why?",
+        "en"
+      ],
+      [
+        "21:36",
+        1,
+        "Why wouldn't we?",
+        "en"
+      ],
+      [
+        "21:37",
+        0,
+        "That's not an answer",
+        "en"
+      ],
+      [
+        "21:38",
+        1,
+        "I know.",
+        "en"
+      ],
+      [
+        "21:39",
+        0,
+        "I don't think a ceremony changes how much you love someone",
+        "en"
+      ],
+      [
+        "21:40",
+        1,
+        "Neither do I.",
+        "en"
+      ],
+      [
+        "21:41",
+        0,
+        "So what does it change?",
+        "en"
+      ],
+      [
+        "21:41",
+        1,
+        "Some legal things. And I think I'd want to do it.",
+        "en"
+      ],
+      [
+        "21:42",
+        0,
+        "The ceremony?",
+        "en"
+      ],
+      [
+        "21:43",
+        1,
+        "Not a big one.",
+        "en"
+      ],
+      [
+        "21:44",
+        0,
+        "哈哈哈哈哈哈",
+        "zh"
+      ],
+      [
+        "21:45",
+        0,
+        "You'd hate having to stand in front of a hundred people",
+        "en"
+      ],
+      [
+        "21:46",
+        1,
+        "絶対嫌だ。",
+        "ja"
+      ],
+      [
+        "21:47",
+        0,
+        "Same actually",
+        "en"
+      ],
+      [
+        "21:48",
+        1,
+        "Why are you asking?",
+        "en"
+      ],
+      [
+        "21:49",
+        0,
+        "We were talking about marriage in class",
+        "en"
+      ],
+      [
+        "21:50",
+        0,
+        "I was curious",
+        "en"
+      ],
+      [
+        "21:50",
+        1,
+        "そうか。",
+        "ja"
+      ],
+      [
+        "21:51",
+        0,
+        "笑",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.02.17",
+    "t": "19:26",
+    "type": "Searches",
+    "title": "Google",
+    "body": "marriage legal rights hospital visitation inheritance US",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.02.18",
+    "t": "21:02",
+    "type": "Notes",
+    "title": "寮",
+    "body": "来年の部屋。Nathanに希望聞く。\n窓側、暖房の音がうるさくないところ。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.02.18",
+    "t": "21:24",
+    "type": "Messages",
+    "p": "nathanmiller",
+    "chat": [
+      [
+        "21:24",
+        1,
+        "Any preference for housing next year?",
+        "en"
+      ],
+      [
+        "21:24",
+        0,
+        "Somewhere with a kitchen that isn't disgusting",
+        "en"
+      ],
+      [
+        "21:25",
+        1,
+        "Reasonable.",
+        "en"
+      ],
+      [
+        "21:26",
+        0,
+        "Also not the ground floor please",
+        "en"
+      ],
+      [
+        "21:27",
+        1,
+        "Agreed.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.02.24",
+    "t": "13:05",
+    "type": "Mail",
+    "title": "University Research Office",
+    "body": "Undergraduate research funding workshop\n\nThe workshop will cover summer funding, faculty sponsorship, and application materials. Students at any stage of their degree are welcome.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.02.26",
+    "t": "16:00",
+    "type": "Calendar",
+    "title": "Research funding workshop",
+    "body": "Bring list of programs and eligibility questions.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.02.26",
+    "t": "18:49",
+    "type": "Notes",
+    "title": "応募",
+    "body": "推薦状は早めに頼む。\n経験を盛らない。annotationで実際にやったことを書く。\n自分で立てた問いを一つ。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.03.01",
+    "t": "12:14",
+    "type": "Searches",
+    "title": "Google",
+    "body": "how to sharpen kitchen knife whetstone angle",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.03.02",
+    "t": "19:48",
+    "type": "Notes",
+    "title": "料理",
+    "body": "玉ねぎ焦がした。火が強すぎる。\n次は先に全部切る。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.03.04",
+    "t": "16:19",
+    "type": "Mail",
+    "title": "Jotaro Kujo → Sarah Kim",
+    "body": "Repeated detections\n\nHi Sarah,\n\nI've been reviewing the annotation files and had a question about repeated calls. Is there an established rule for grouping calls into encounters, or does that depend on the species and recording context?\n\nBest,\nJotaro",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.03.05",
+    "t": "11:02",
+    "type": "Mail",
+    "title": "Sarah Kim",
+    "body": "Re: Repeated detections\n\nIt depends on the question and the dataset. For our current task, please keep the individual annotations and do not merge them. We can discuss encounter definitions at the next meeting.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.03.07",
+    "t": "17:41",
+    "type": "Notes",
+    "title": "データ",
+    "body": "集計の単位を後から変えられるようにする。\n元の時刻とラベルは残す。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.03.10",
+    "t": "21:14",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Florida Keys coral bleaching temperature stress NOAA",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.03.11",
+    "t": "21:26",
+    "type": "Searches",
+    "title": "Google",
+    "body": "reef safe sunscreen evidence coral UV filters",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.03.12",
+    "t": "18:31",
+    "type": "Notes",
+    "title": "旅行",
+    "body": "マスク、日焼け止め、充電器。\n海に入る時サンゴに触らない。\n水中写真は無理に撮らない。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.03.25",
+    "t": "21:17",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "21:17",
+        0,
+        "你居然还留着这个",
+        "zh"
+      ],
+      [
+        "21:17",
+        1,
+        "何？",
+        "ja"
+      ],
+      [
+        "21:18",
+        0,
+        "The ticket from the museum",
+        "en"
+      ],
+      [
+        "21:19",
+        1,
+        "It's in the pocket of my bag.",
+        "en"
+      ],
+      [
+        "21:20",
+        0,
+        "I found it when I was looking for the charger",
+        "en"
+      ],
+      [
+        "21:21",
+        0,
+        "Do you keep all your tickets?",
+        "en"
+      ],
+      [
+        "21:22",
+        1,
+        "Not all of them.",
+        "en"
+      ],
+      [
+        "21:23",
+        0,
+        "I always throw mine away",
+        "en"
+      ],
+      [
+        "21:24",
+        1,
+        "Then throw them away.",
+        "en"
+      ],
+      [
+        "21:25",
+        0,
+        "But sometimes I wonder if something disappears completely when nobody remembers it anymore",
+        "en"
+      ],
+      [
+        "21:26",
+        1,
+        "It still happened.",
+        "en"
+      ],
+      [
+        "21:26",
+        0,
+        "Yeah but where does it exist?",
+        "en"
+      ],
+      [
+        "21:27",
+        1,
+        "What do you mean where?",
+        "en"
+      ],
+      [
+        "21:28",
+        0,
+        "Like if there's no trace of it anywhere",
+        "en"
+      ],
+      [
+        "21:29",
+        1,
+        "I don't think it needs to exist somewhere now to have happened.",
+        "en"
+      ],
+      [
+        "21:30",
+        0,
+        "Hmm",
+        "en"
+      ],
+      [
+        "21:31",
+        0,
+        "I kind of want to write something about that",
+        "en"
+      ],
+      [
+        "21:32",
+        1,
+        "書けばいい。",
+        "ja"
+      ],
+      [
+        "21:33",
+        0,
+        "うん",
+        "ja"
+      ],
+      [
+        "21:34",
+        0,
+        "那个票你别扔了",
+        "zh"
+      ],
+      [
+        "21:35",
+        1,
+        "分かった。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.03.26",
+    "t": "18:52",
+    "type": "Notes",
+    "title": "机の引き出し",
+    "body": "チケット類、封筒にまとめた。\n保証書と混ぜない。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.03.27",
+    "t": "14:13",
+    "type": "Searches",
+    "title": "Google",
+    "body": "acid free paper envelopes photo storage",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.03.28",
+    "t": "15:00",
+    "type": "Calendar",
+    "title": "Library seminar",
+    "body": "Research data management for undergraduates.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.03.28",
+    "t": "18:10",
+    "type": "Notes",
+    "title": "保存",
+    "body": "ファイル名に日付。\n何を変更したか残す。\nバックアップと同期は別。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.03.30",
+    "t": "10:12",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Boston public library card student Massachusetts",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.03.30",
+    "t": "13:30",
+    "type": "Calendar",
+    "title": "図書館",
+    "body": "カード作る。",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.04.03",
+    "t": "09:44",
+    "type": "Mail",
+    "title": "Jotaro Kujo → Professor Morgan",
+    "body": "Summer application recommendation\n\nDear Professor Morgan,\n\nI am applying for a summer coastal ecology research position. Would you be willing to provide a recommendation? The deadline is April 11. I have attached my CV and a draft statement describing my annotation work.\n\nBest,\nJotaro Kujo",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.04.03",
+    "t": "16:22",
+    "type": "Mail",
+    "title": "Professor Morgan",
+    "body": "Re: Summer application recommendation\n\nOf course. Your draft is clear. In the second paragraph, be specific about what you did independently and what was part of the training exercise. That distinction will make the statement stronger.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.04.04",
+    "t": "21:16",
+    "type": "Notes",
+    "title": "statement",
+    "body": "independently conducted → 言い過ぎ。training dataのannotation。\n質問したことと解決したことを区別。\n200 words削る。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.04.06",
+    "t": "11:21",
+    "type": "Searches",
+    "title": "Google",
+    "body": "intertidal transect quadrat sampling observer bias",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.04.07",
+    "t": "18:29",
+    "type": "Notes",
+    "title": "潮間帯",
+    "body": "同じ面積でも観察者によって数が違う。\n見落としと本当にいない場合を区別する方法。\n現場で何を記録するか。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.04.10",
+    "t": "17:26",
+    "type": "Messages",
+    "p": "mayapatel",
+    "chat": [
+      [
+        "17:26",
+        0,
+        "Did you get a weird value for the second trial?",
+        "en"
+      ],
+      [
+        "17:26",
+        1,
+        "Yes. I left it in the table.",
+        "en"
+      ],
+      [
+        "17:27",
+        0,
+        "Same. Should we mention the pipette?",
+        "en"
+      ],
+      [
+        "17:28",
+        1,
+        "We can mention it as a possible cause. We don't know that's what happened.",
+        "en"
+      ],
+      [
+        "17:29",
+        0,
+        "Right, I'll phrase it that way.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.04.13",
+    "t": "16:05",
+    "type": "Notes",
+    "title": "日曜",
+    "body": "シーツ洗う。\n冷蔵庫の牛乳捨てる。\n図書館は夕方から。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.04.16",
+    "t": "12:17",
+    "type": "Searches",
+    "title": "Google",
+    "body": "campus bike tire puncture repair patch",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.04.16",
+    "t": "16:45",
+    "type": "Calendar",
+    "title": "自転車",
+    "body": "後輪確認。",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.04.21",
+    "t": "11:08",
+    "type": "Mail",
+    "title": "University Library",
+    "body": "Requested book ready for pickup\n\nYour interlibrary loan copy of a marine ecology field methods text is available at the circulation desk.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.04.22",
+    "t": "21:37",
+    "type": "Notes",
+    "title": "field methods",
+    "body": "調査地点を選んだ理由を記録。\nアクセスしやすい場所だけでは偏る。\n天候で中止した日もデータの一部。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.04.24",
+    "t": "20:04",
+    "type": "Searches",
+    "title": "Google",
+    "body": "coastal ecology field assistant interview questions",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.04.27",
+    "t": "19:12",
+    "type": "Notes",
+    "title": "面接",
+    "body": "分からないことは分からないと言う。\nRは基礎のみ。\n聞く：現場での記録方法、指導担当、悪天候時の作業。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.04.30",
+    "t": "18:04",
+    "type": "Messages",
+    "p": "mom",
+    "chat": [
+      [
+        "18:04",
+        0,
+        "面接どうだった？",
+        "ja"
+      ],
+      [
+        "18:04",
+        1,
+        "昨日終わった。普通。",
+        "ja"
+      ],
+      [
+        "18:05",
+        0,
+        "普通って何よ笑",
+        "ja"
+      ],
+      [
+        "18:06",
+        1,
+        "ちゃんと話せたよ。",
+        "ja"
+      ],
+      [
+        "18:07",
+        0,
+        "じゃあよかった。ご飯食べてね。",
+        "ja"
+      ],
+      [
+        "18:08",
+        1,
+        "今食ってる。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.05.01",
+    "t": "16:12",
+    "type": "Searches",
+    "title": "Google",
+    "body": "why confidence interval not probability parameter frequentist",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.05.04",
+    "t": "20:32",
+    "type": "Notes",
+    "title": "試験",
+    "body": "統計：解釈を文章で書く練習。\n化学：明日。計算機の電池。\n生物：週末。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.05.09",
+    "t": "15:00",
+    "type": "Calendar",
+    "title": "Office hours",
+    "body": "Biology final questions.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.05.13",
+    "t": "10:17",
+    "type": "Mail",
+    "title": "Jotaro Kujo → Sarah Kim",
+    "body": "End of semester files\n\nHi Sarah,\n\nI've finished the remaining annotations and left the uncertain cases in the review folder. The original recordings and earlier versions are unchanged. Thank you for your help this year.\n\nBest,\nJotaro",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.05.14",
+    "t": "14:42",
+    "type": "Mail",
+    "title": "Sarah Kim",
+    "body": "Re: End of semester files\n\nThanks, Jotaro. The review notes are useful. Good luck with your summer fieldwork, and let us know what you learn.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.05.16",
+    "t": "19:33",
+    "type": "Notes",
+    "title": "一年目",
+    "body": "音だけで何が分かるか、何が分からないか。\n夏は実際に現場を見る。\n統計はもう少しやる。\n本棚の教科書、全部持っていく必要なし。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.05.17",
+    "t": "12:08",
+    "type": "Searches",
+    "title": "Google",
+    "body": "how to store books in humid storage unit",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.05.18",
+    "t": "17:52",
+    "type": "Notes",
+    "title": "荷物",
+    "body": "箱1 本\n箱2 冬服\n箱3 台所用品\n双眼鏡は手荷物。",
+    "lang": "ja",
+    "role": ""
+  }
+]
