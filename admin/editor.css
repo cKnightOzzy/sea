@@ -1,0 +1,23 @@
+#sea-admin-login{position:fixed;inset:0;display:grid;place-items:center;padding:24px;overflow:auto}
+#sea-login-form{width:min(100%,450px);font:14px/1.7 system-ui,sans-serif}
+#sea-login-form h1{font:36px Georgia,serif;margin:0 0 22px}
+#sea-login-form h1 small{font:14px system-ui;margin-left:15px;opacity:.7}
+#sea-login-form label{display:block;margin-top:20px}
+#sea-login-form input,.sea-dialog input,.sea-dialog select,.sea-dialog textarea{display:block;width:100%;padding:9px 12px;margin:6px 0 14px;border:1px solid #8291bd;border-radius:4px;background:#172457;color:#eeeae0;font:inherit;box-sizing:border-box;color-scheme:dark}
+#sea-login-form button,.sea-dialog button,.sea-toolbar button{border:1px solid #8291bd;border-radius:4px;padding:7px 11px;color:#eeeae0;font:inherit;background:#263b83}
+#sea-login-form a,.sea-toolbar a{color:inherit;text-decoration:underline}
+.sea-muted{opacity:.7;font-size:12px}
+.sea-toolbar{position:fixed;z-index:40;bottom:10px;right:12px;max-width:calc(100% - 24px);display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:8px;background:#172457;border:1px solid #8291bd;border-radius:6px;font:12px/1.4 system-ui,sans-serif}
+.sea-toolbar button:disabled,.sea-dialog button:disabled{opacity:.4;cursor:not-allowed}
+.sea-status{max-width:300px;overflow-wrap:anywhere}
+#stage [data-edit-message],#stage [data-edit-body]{cursor:pointer;outline:1px dashed #b2bce744;outline-offset:2px}
+#stage [data-edit-message]:hover,#stage [data-edit-body]:hover,#stage [data-edit-message]:focus-visible,#stage [data-edit-body]:focus-visible{outline-color:#eeeae0;background:#ffffff13}
+#stage .sea-record-edit{display:block;margin-top:7px;font:11px system-ui,sans-serif;text-decoration:underline;color:#c3cee9}
+#stage #page{padding-bottom:100px}
+.sea-dialog{border:1px solid #8291bd;border-radius:7px;background:#202e70;color:#eeeae0;width:min(620px,calc(100vw - 28px));max-height:85vh;overflow:auto;padding:20px;font:14px/1.6 system-ui,sans-serif}
+.sea-dialog::backdrop{background:#081239bd}
+.sea-dialog h2{font:21px Georgia,serif;margin:0 0 12px}
+.sea-dialog textarea{min-height:100px;resize:vertical;white-space:pre-wrap}
+.sea-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:12px}
+.sea-dialog .sea-danger{border-color:#e89999;color:#ffd0d0}
+#stage [data-edit-message]:empty,#stage [data-edit-body]:empty{display:inline-block;min-width:28px;min-height:1em}
