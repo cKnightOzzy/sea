@@ -8908,5 +8908,2161 @@
         "ja"
       ]
     ]
+  },
+  {
+    "d": "2025.07.08",
+    "t": "10:42",
+    "type": "Messages",
+    "p": "ethan2025",
+    "chat": [
+      [
+        "10:42",
+        1,
+        "Do you have the original field sheets from Thursday?",
+        "en"
+      ],
+      [
+        "10:43",
+        0,
+        "Should be in the shared folder",
+        "en"
+      ],
+      [
+        "10:44",
+        1,
+        "The sampling times aren't recorded.",
+        "en"
+      ],
+      [
+        "10:45",
+        0,
+        "Oh yeah I forgot to write those down",
+        "en"
+      ],
+      [
+        "10:46",
+        0,
+        "Just put around 9 for all of them",
+        "en"
+      ],
+      [
+        "10:47",
+        1,
+        "Were they all collected around 9?",
+        "en"
+      ],
+      [
+        "10:48",
+        0,
+        "More or less",
+        "en"
+      ],
+      [
+        "10:49",
+        1,
+        "How much is more or less?",
+        "en"
+      ],
+      [
+        "10:50",
+        0,
+        "Idk maybe an hour",
+        "en"
+      ],
+      [
+        "10:51",
+        1,
+        "I'll leave them blank for now.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.07.08",
+    "t": "13:26",
+    "type": "Notes",
+    "title": "7/3 調査データ",
+    "body": "採集時刻の記録なし。潮位との対応が取れない。\n推定値は入力しない。\n元の記録は別ファイルに保存。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.07.08",
+    "t": "15:48",
+    "type": "Mail",
+    "title": "Jotaro Kujo → Dr. Morgan",
+    "body": "Subject: Missing sampling times — July 3\n\nHi Dr. Morgan,\n\nWhile reviewing Thursday's field data, I noticed that the sampling times were missing for several quadrats. I've checked with Ethan, but we haven't been able to establish the exact times.\n\nSince tidal conditions changed considerably that morning, I don't think we should assign estimated times to these observations.\n\nI've marked the affected entries in the spreadsheet and retained the original records.\n\nBest,\nJotaro",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.07.09",
+    "t": "08:17",
+    "type": "Mail",
+    "title": "Dr. Morgan",
+    "body": "Subject: Re: Missing sampling times — July 3\n\nHi Jotaro,\n\nThanks for catching this. Could you check whether the timestamps on the original photographs might help reconstruct the sampling sequence?\n\nWe should avoid discarding observations unnecessarily if the timing can be independently verified.\n\nBest,\nDr. Morgan",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.07.09",
+    "t": "09:23",
+    "type": "Searches",
+    "title": "Google",
+    "body": "recover original EXIF timestamps exported photographs",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.07.09",
+    "t": "09:32",
+    "type": "Searches",
+    "title": "Google",
+    "body": "camera clock offset EXIF metadata",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.07.09",
+    "t": "09:41",
+    "type": "Searches",
+    "title": "Google",
+    "body": "intertidal sampling tidal height variability",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.07.09",
+    "t": "11:36",
+    "type": "Messages",
+    "p": "ethan2025",
+    "chat": [
+      [
+        "11:36",
+        0,
+        "Morgan mentioned the missing times this morning",
+        "en"
+      ],
+      [
+        "11:37",
+        0,
+        "You could've just asked me before emailing her",
+        "en"
+      ],
+      [
+        "11:38",
+        1,
+        "I did.",
+        "en"
+      ],
+      [
+        "11:39",
+        0,
+        "I mean before making it a whole thing",
+        "en"
+      ],
+      [
+        "11:40",
+        1,
+        "She needs to know which data we can use.",
+        "en"
+      ],
+      [
+        "11:41",
+        0,
+        "It's not that serious man",
+        "en"
+      ],
+      [
+        "11:42",
+        1,
+        "Do you still have the original photos on your camera?",
+        "en"
+      ],
+      [
+        "11:43",
+        0,
+        "Yeah probably",
+        "en"
+      ],
+      [
+        "11:44",
+        1,
+        "Can you bring the SD card tomorrow?",
+        "en"
+      ],
+      [
+        "11:45",
+        0,
+        "Sure",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.07.10",
+    "t": "17:32",
+    "type": "Messages",
+    "p": "claire2025",
+    "chat": [
+      [
+        "17:32",
+        0,
+        "Did you end up fixing the Thursday data?",
+        "en"
+      ],
+      [
+        "17:33",
+        1,
+        "Most of it. Six entries still have no reliable timestamps.",
+        "en"
+      ],
+      [
+        "17:34",
+        0,
+        "You've been working on that all afternoon haven't you",
+        "en"
+      ],
+      [
+        "17:35",
+        1,
+        "Yeah.",
+        "en"
+      ],
+      [
+        "17:36",
+        0,
+        "Ethan told Morgan this morning that he'd sorted it out",
+        "en"
+      ],
+      [
+        "17:37",
+        1,
+        "When?",
+        "en"
+      ],
+      [
+        "17:38",
+        0,
+        "At the meeting",
+        "en"
+      ],
+      [
+        "17:39",
+        1,
+        "I see.",
+        "en"
+      ],
+      [
+        "17:40",
+        0,
+        "You weren't there so I thought you should know",
+        "en"
+      ],
+      [
+        "17:41",
+        1,
+        "Thanks.",
+        "en"
+      ],
+      [
+        "17:42",
+        0,
+        "Are you going to say something?",
+        "en"
+      ],
+      [
+        "17:43",
+        1,
+        "I'll send her the updated file.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.07.10",
+    "t": "18:04",
+    "type": "Mail",
+    "title": "Jotaro Kujo → Dr. Morgan",
+    "body": "Subject: July 3 — revised dataset\n\nHi Dr. Morgan,\n\nI've recovered the sampling times for 18 of the 24 affected entries using the original image metadata. The remaining six cannot be reliably reconstructed.\n\nThe revised spreadsheet and a brief record of the corrections are attached.\n\nEthan provided the original photographs this morning.\n\nBest,\nJotaro\n\nAttachments: July03_revised.xlsx; July03_correction_log.pdf",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.07.10",
+    "t": "21:14",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "21:14",
+        0,
+        "今日どうだった？",
+        "ja"
+      ],
+      [
+        "21:15",
+        1,
+        "疲れた。",
+        "ja"
+      ],
+      [
+        "21:16",
+        0,
+        "还在弄那个data吗",
+        "zh"
+      ],
+      [
+        "21:17",
+        1,
+        "終わった。",
+        "ja"
+      ],
+      [
+        "21:18",
+        0,
+        "よかった",
+        "ja"
+      ],
+      [
+        "21:19",
+        0,
+        "那个男的呢",
+        "zh"
+      ],
+      [
+        "21:20",
+        1,
+        "あいつ？",
+        "ja"
+      ],
+      [
+        "21:21",
+        0,
+        "对啊哈哈哈哈",
+        "zh"
+      ],
+      [
+        "21:22",
+        1,
+        "Apparently he told our supervisor he'd sorted everything out.",
+        "en"
+      ],
+      [
+        "21:23",
+        0,
+        "？？？？？？",
+        "zh"
+      ],
+      [
+        "21:24",
+        0,
+        "不是你弄的吗",
+        "zh"
+      ],
+      [
+        "21:25",
+        1,
+        "そうだけど。",
+        "ja"
+      ],
+      [
+        "21:26",
+        0,
+        "我服了",
+        "zh"
+      ],
+      [
+        "21:27",
+        0,
+        "你没说什么吗",
+        "zh"
+      ],
+      [
+        "21:28",
+        1,
+        "修正したファイルは送った。",
+        "ja"
+      ],
+      [
+        "21:29",
+        0,
+        "But that's not the point",
+        "en"
+      ],
+      [
+        "21:30",
+        0,
+        "Does she know you did it?",
+        "en"
+      ],
+      [
+        "21:31",
+        1,
+        "She should. I sent her the correction log.",
+        "en"
+      ],
+      [
+        "21:32",
+        0,
+        "你生气了吗",
+        "zh"
+      ],
+      [
+        "21:33",
+        1,
+        "ちょっとな。",
+        "ja"
+      ],
+      [
+        "21:34",
+        0,
+        "哈哈哈哈哈哈哈哈",
+        "zh"
+      ],
+      [
+        "21:35",
+        1,
+        "笑うな。",
+        "ja"
+      ],
+      [
+        "21:36",
+        0,
+        "ごめん笑",
+        "ja"
+      ],
+      [
+        "21:37",
+        0,
+        "Do you think academia is going to be full of people like that",
+        "en"
+      ],
+      [
+        "21:38",
+        1,
+        "Probably no more than anywhere else.",
+        "en"
+      ],
+      [
+        "21:39",
+        0,
+        "你以后肯定很讨厌这种人",
+        "zh"
+      ],
+      [
+        "21:40",
+        1,
+        "今も嫌いだよ。",
+        "ja"
+      ],
+      [
+        "21:41",
+        0,
+        "HAHAHAHAHAHA",
+        "en"
+      ],
+      [
+        "21:42",
+        0,
+        "But what if being good at talking to people actually gets you further than being good at research",
+        "en"
+      ],
+      [
+        "21:43",
+        1,
+        "It probably does in some cases.",
+        "en"
+      ],
+      [
+        "21:44",
+        0,
+        "你不觉得很不公平吗",
+        "zh"
+      ],
+      [
+        "21:45",
+        1,
+        "不公平だな。",
+        "ja"
+      ],
+      [
+        "21:46",
+        0,
+        "Would you ever do the same thing if you knew it would help your career?",
+        "en"
+      ],
+      [
+        "21:47",
+        1,
+        "No.",
+        "en"
+      ],
+      [
+        "21:48",
+        0,
+        "即答啊",
+        "ja"
+      ],
+      [
+        "21:49",
+        1,
+        "I don't want to spend my time doing that.",
+        "en"
+      ],
+      [
+        "21:50",
+        0,
+        "你这个人真的很固执",
+        "zh"
+      ],
+      [
+        "21:51",
+        1,
+        "知ってる。",
+        "ja"
+      ],
+      [
+        "21:52",
+        0,
+        "まあ、いいことだと思う",
+        "ja"
+      ],
+      [
+        "21:53",
+        1,
+        "そうか。",
+        "ja"
+      ],
+      [
+        "21:54",
+        0,
+        "ご飯食べた？",
+        "ja"
+      ],
+      [
+        "21:55",
+        1,
+        "食った。",
+        "ja"
+      ],
+      [
+        "21:56",
+        0,
+        "何食べた？",
+        "ja"
+      ],
+      [
+        "21:57",
+        1,
+        "パスタ。",
+        "ja"
+      ],
+      [
+        "21:58",
+        0,
+        "又？？？",
+        "zh"
+      ],
+      [
+        "21:59",
+        1,
+        "うるさい。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.07.11",
+    "t": "09:06",
+    "type": "Mail",
+    "title": "Dr. Morgan",
+    "body": "Subject: Re: July 3 — revised dataset\n\nHi Jotaro,\n\nI've reviewed the corrections. This is very thorough work, particularly the documentation of how each timestamp was recovered.\n\nLet's exclude the remaining six entries from the tide-dependent analysis. Please keep them in the master dataset with the appropriate flags.\n\nI'd also like you to walk the other assistants through your correction log at our next meeting.\n\nThank you for taking the time to do this properly.\n\nBest,\nDr. Morgan",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.07.11",
+    "t": "22:36",
+    "type": "Notes",
+    "title": "月曜",
+    "body": "修正方法の説明。5分程度。\n個人名は出さなくていい。\n今後は採集時刻を現場で確認する。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.07.14",
+    "t": "10:00",
+    "type": "Calendar",
+    "title": "Weekly research meeting",
+    "body": "10:00–11:00\nPresent data correction procedure. Bring laptop.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.07.20",
+    "t": "20:14",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "20:14",
+        0,
+        "[Video]",
+        "en"
+      ],
+      [
+        "20:15",
+        0,
+        "他们在一起20年了诶",
+        "zh"
+      ],
+      [
+        "20:16",
+        1,
+        "アホウドリは長生きするからな。",
+        "ja"
+      ],
+      [
+        "20:17",
+        0,
+        "好浪漫啊",
+        "zh"
+      ],
+      [
+        "20:18",
+        0,
+        "恋してると思う？",
+        "ja"
+      ],
+      [
+        "20:19",
+        1,
+        "They form long-term pair bonds.",
+        "en"
+      ],
+      [
+        "20:20",
+        0,
+        "好不浪漫的回答",
+        "zh"
+      ],
+      [
+        "20:21",
+        1,
+        "そういう鳥だから。",
+        "ja"
+      ],
+      [
+        "20:22",
+        0,
+        "我问的不是这个啊",
+        "zh"
+      ],
+      [
+        "20:23",
+        1,
+        "How would you establish that they're in love?",
+        "en"
+      ],
+      [
+        "20:24",
+        0,
+        "How would you establish that humans are in love",
+        "en"
+      ],
+      [
+        "20:25",
+        1,
+        "You can ask them.",
+        "en"
+      ],
+      [
+        "20:26",
+        0,
+        "And humans never lie of course",
+        "en"
+      ],
+      [
+        "20:27",
+        1,
+        "そういう話じゃない。",
+        "ja"
+      ],
+      [
+        "20:28",
+        0,
+        "我知道",
+        "zh"
+      ],
+      [
+        "20:29",
+        0,
+        "But even if someone tells you they're in love you still don't actually know what they're experiencing",
+        "en"
+      ],
+      [
+        "20:30",
+        1,
+        "True.",
+        "en"
+      ],
+      [
+        "20:31",
+        0,
+        "So why are we so confident that animals aren't experiencing something similar",
+        "en"
+      ],
+      [
+        "20:32",
+        1,
+        "I'm not saying they aren't.",
+        "en"
+      ],
+      [
+        "20:33",
+        1,
+        "I'm saying I don't know.",
+        "en"
+      ],
+      [
+        "20:34",
+        0,
+        "じゃあ愛って何？",
+        "ja"
+      ],
+      [
+        "20:35",
+        1,
+        "人間の？",
+        "ja"
+      ],
+      [
+        "20:36",
+        0,
+        "うん",
+        "ja"
+      ],
+      [
+        "20:37",
+        1,
+        "I haven't thought about how to define it.",
+        "en"
+      ],
+      [
+        "20:38",
+        0,
+        "你都有女朋友了你好好想想吧",
+        "zh"
+      ],
+      [
+        "20:39",
+        1,
+        "そうだな。",
+        "ja"
+      ],
+      [
+        "20:40",
+        0,
+        "Maybe you're just forming a long-term pair bond with me",
+        "en"
+      ],
+      [
+        "20:41",
+        1,
+        "Seems to be going well so far.",
+        "en"
+      ],
+      [
+        "20:42",
+        0,
+        "滚哈哈哈哈哈哈",
+        "zh"
+      ],
+      [
+        "20:43",
+        1,
+        "笑",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.08.10",
+    "t": "22:08",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "22:08",
+        1,
+        "親父、木曜にまた出るらしい。",
+        "ja"
+      ],
+      [
+        "22:09",
+        0,
+        "啊？",
+        "zh"
+      ],
+      [
+        "22:10",
+        0,
+        "不是刚回来吗",
+        "zh"
+      ],
+      [
+        "22:11",
+        1,
+        "三日前にな。",
+        "ja"
+      ],
+      [
+        "22:12",
+        0,
+        "来週旅行じゃなかった？",
+        "ja"
+      ],
+      [
+        "22:13",
+        1,
+        "なくなった。",
+        "ja"
+      ],
+      [
+        "22:14",
+        0,
+        "お母さんは？",
+        "ja"
+      ],
+      [
+        "22:15",
+        1,
+        "大丈夫だって。",
+        "ja"
+      ],
+      [
+        "22:16",
+        0,
+        "本当に？",
+        "ja"
+      ],
+      [
+        "22:17",
+        1,
+        "さあ。",
+        "ja"
+      ],
+      [
+        "22:18",
+        1,
+        "来週の展覧会、一緒に行かないかって聞かれた。",
+        "ja"
+      ],
+      [
+        "22:19",
+        0,
+        "もともとお父さんと？",
+        "ja"
+      ],
+      [
+        "22:20",
+        1,
+        "うん。",
+        "ja"
+      ],
+      [
+        "22:21",
+        0,
+        "行くの？",
+        "ja"
+      ],
+      [
+        "22:22",
+        1,
+        "行くよ。",
+        "ja"
+      ],
+      [
+        "22:23",
+        0,
+        "什么展啊",
+        "zh"
+      ],
+      [
+        "22:24",
+        1,
+        "知らん。",
+        "ja"
+      ],
+      [
+        "22:25",
+        0,
+        "哈哈哈哈哈哈哈哈",
+        "zh"
+      ],
+      [
+        "22:26",
+        0,
+        "你倒是问一下啊",
+        "zh"
+      ],
+      [
+        "22:27",
+        1,
+        "明日聞く。",
+        "ja"
+      ],
+      [
+        "22:28",
+        0,
+        "お母さん、怒ってないの？",
+        "ja"
+      ],
+      [
+        "22:29",
+        1,
+        "俺の前ではな。",
+        "ja"
+      ],
+      [
+        "22:30",
+        0,
+        "你小时候他也这样吗",
+        "zh"
+      ],
+      [
+        "22:31",
+        1,
+        "昔からだよ。",
+        "ja"
+      ],
+      [
+        "22:32",
+        0,
+        "寂しかった？",
+        "ja"
+      ],
+      [
+        "22:33",
+        1,
+        "子供の頃はな。",
+        "ja"
+      ],
+      [
+        "22:34",
+        0,
+        "今は？",
+        "ja"
+      ],
+      [
+        "22:35",
+        1,
+        "慣れた。",
+        "ja"
+      ],
+      [
+        "22:36",
+        1,
+        "むしろお袋の方が気になる。",
+        "ja"
+      ],
+      [
+        "22:37",
+        0,
+        "When did you start noticing that she was upset about it too?",
+        "en"
+      ],
+      [
+        "22:38",
+        1,
+        "I don't remember exactly.",
+        "en"
+      ],
+      [
+        "22:39",
+        1,
+        "When I was little I used to ask her when he was coming home.",
+        "en"
+      ],
+      [
+        "22:40",
+        1,
+        "She'd always know the date.",
+        "en"
+      ],
+      [
+        "22:41",
+        1,
+        "Then at some point she started saying she wasn't sure.",
+        "en"
+      ],
+      [
+        "22:42",
+        0,
+        "啊",
+        "zh"
+      ],
+      [
+        "22:43",
+        1,
+        "She used to get dressed up when he came home, even if he wasn't arriving until late at night.",
+        "en"
+      ],
+      [
+        "22:44",
+        0,
+        "今も？",
+        "ja"
+      ],
+      [
+        "22:45",
+        1,
+        "Sometimes.",
+        "en"
+      ],
+      [
+        "22:46",
+        0,
+        "なんか悲しいね",
+        "ja"
+      ],
+      [
+        "22:47",
+        1,
+        "まあな。",
+        "ja"
+      ],
+      [
+        "22:48",
+        0,
+        "Do you think she's happy with him?",
+        "en"
+      ],
+      [
+        "22:49",
+        1,
+        "I think she loves him.",
+        "en"
+      ],
+      [
+        "22:50",
+        0,
+        "That's not really what I asked",
+        "en"
+      ],
+      [
+        "22:51",
+        1,
+        "I know.",
+        "en"
+      ],
+      [
+        "22:52",
+        1,
+        "She's happy when he's here.",
+        "en"
+      ],
+      [
+        "22:53",
+        0,
+        "Have you ever asked her?",
+        "en"
+      ],
+      [
+        "22:54",
+        1,
+        "What am I supposed to ask her?",
+        "en"
+      ],
+      [
+        "22:55",
+        0,
+        "I don't know",
+        "en"
+      ],
+      [
+        "22:56",
+        0,
+        "If she's happy with the way things are",
+        "en"
+      ],
+      [
+        "22:57",
+        1,
+        "She's not going to tell her son she's unhappy with her marriage.",
+        "en"
+      ],
+      [
+        "22:58",
+        0,
+        "そうか",
+        "ja"
+      ],
+      [
+        "22:59",
+        1,
+        "And I don't know if she'd want me to know even if she was.",
+        "en"
+      ],
+      [
+        "23:00",
+        0,
+        "That's true actually",
+        "en"
+      ],
+      [
+        "23:01",
+        0,
+        "There are probably things she tells her friends that she'd never tell you",
+        "en"
+      ],
+      [
+        "23:02",
+        1,
+        "Probably.",
+        "en"
+      ],
+      [
+        "23:03",
+        0,
+        "你也不用什么都知道",
+        "zh"
+      ],
+      [
+        "23:04",
+        1,
+        "分かってる。",
+        "ja"
+      ],
+      [
+        "23:05",
+        0,
+        "I mean she's allowed to have a life that you don't know about too",
+        "en"
+      ],
+      [
+        "23:06",
+        1,
+        "Of course.",
+        "en"
+      ],
+      [
+        "23:07",
+        1,
+        "It's just irritating when she makes excuses for him in front of me.",
+        "en"
+      ],
+      [
+        "23:08",
+        0,
+        "What does she say",
+        "en"
+      ],
+      [
+        "23:09",
+        1,
+        "That he's tired. That the schedule isn't up to him. That he misses us too.",
+        "en"
+      ],
+      [
+        "23:10",
+        0,
+        "Do you not believe her?",
+        "en"
+      ],
+      [
+        "23:11",
+        1,
+        "I believe her.",
+        "en"
+      ],
+      [
+        "23:12",
+        1,
+        "He's not a bad person.",
+        "en"
+      ],
+      [
+        "23:13",
+        1,
+        "I just don't think any of that means she can't be disappointed.",
+        "en"
+      ],
+      [
+        "23:14",
+        0,
+        "うん",
+        "ja"
+      ],
+      [
+        "23:15",
+        0,
+        "Maybe she doesn't want you to think badly of him",
+        "en"
+      ],
+      [
+        "23:16",
+        1,
+        "I'm nineteen. She doesn't need to do that anymore.",
+        "en"
+      ],
+      [
+        "23:17",
+        0,
+        "哈哈哈哈哈",
+        "zh"
+      ],
+      [
+        "23:18",
+        0,
+        "でもお母さんにとってまだ子供だよ",
+        "ja"
+      ],
+      [
+        "23:19",
+        1,
+        "やれやれ。",
+        "ja"
+      ],
+      [
+        "23:20",
+        0,
+        "笑",
+        "ja"
+      ],
+      [
+        "23:21",
+        0,
+        "でもさ",
+        "ja"
+      ],
+      [
+        "23:22",
+        0,
+        "You might have to travel a lot for work in the future too",
+        "en"
+      ],
+      [
+        "23:23",
+        1,
+        "そうだな。",
+        "ja"
+      ],
+      [
+        "23:24",
+        0,
+        "海に出たり",
+        "ja"
+      ],
+      [
+        "23:25",
+        1,
+        "うん。",
+        "ja"
+      ],
+      [
+        "23:26",
+        0,
+        "会議とか",
+        "ja"
+      ],
+      [
+        "23:27",
+        1,
+        "うん。",
+        "ja"
+      ],
+      [
+        "23:28",
+        0,
+        "你会不会也一年到头不回家啊",
+        "zh"
+      ],
+      [
+        "23:29",
+        1,
+        "そこまでじゃないだろ。",
+        "ja"
+      ],
+      [
+        "23:30",
+        0,
+        "まだ分からないじゃん",
+        "ja"
+      ],
+      [
+        "23:31",
+        1,
+        "Well, I'd have to discuss it with you.",
+        "en"
+      ],
+      [
+        "23:32",
+        0,
+        "私と？",
+        "ja"
+      ],
+      [
+        "23:33",
+        1,
+        "他に誰がいるんだよ。",
+        "ja"
+      ],
+      [
+        "23:34",
+        0,
+        "哈哈哈哈哈哈哈哈",
+        "zh"
+      ],
+      [
+        "23:35",
+        0,
+        "But what if it's something you've always wanted to do",
+        "en"
+      ],
+      [
+        "23:36",
+        1,
+        "I'd probably want to do it.",
+        "en"
+      ],
+      [
+        "23:37",
+        0,
+        "And what if I didn't want you to go",
+        "en"
+      ],
+      [
+        "23:38",
+        1,
+        "Depends on why.",
+        "en"
+      ],
+      [
+        "23:39",
+        0,
+        "What if I just missed you",
+        "en"
+      ],
+      [
+        "23:40",
+        1,
+        "Then I'd want to know that.",
+        "en"
+      ],
+      [
+        "23:41",
+        0,
+        "Even if you couldn't do anything about it?",
+        "en"
+      ],
+      [
+        "23:42",
+        1,
+        "Yeah.",
+        "en"
+      ],
+      [
+        "23:43",
+        1,
+        "I'd rather know than come home thinking everything was fine.",
+        "en"
+      ],
+      [
+        "23:44",
+        0,
+        "I see",
+        "en"
+      ],
+      [
+        "23:45",
+        0,
+        "でも私たち二人とも忙しそうだね、将来",
+        "ja"
+      ],
+      [
+        "23:46",
+        1,
+        "そうだな。",
+        "ja"
+      ],
+      [
+        "23:47",
+        0,
+        "到时候说不定是你等我回家",
+        "zh"
+      ],
+      [
+        "23:48",
+        1,
+        "ありそうだな。",
+        "ja"
+      ],
+      [
+        "23:49",
+        0,
+        "哈哈哈哈哈哈",
+        "zh"
+      ],
+      [
+        "23:50",
+        0,
+        "寂しくなる？",
+        "ja"
+      ],
+      [
+        "23:51",
+        1,
+        "なるだろうな。",
+        "ja"
+      ],
+      [
+        "23:52",
+        0,
+        "え",
+        "ja"
+      ],
+      [
+        "23:53",
+        0,
+        "もう一回言って",
+        "ja"
+      ],
+      [
+        "23:54",
+        1,
+        "寝ろ。",
+        "ja"
+      ],
+      [
+        "23:55",
+        0,
+        "HAHAHAHAHAHAHA",
+        "en"
+      ],
+      [
+        "23:56",
+        0,
+        "おやすみ",
+        "ja"
+      ],
+      [
+        "23:57",
+        1,
+        "おやすみ。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.08.11",
+    "t": "10:16",
+    "type": "Messages",
+    "p": "mom",
+    "chat": [
+      [
+        "10:16",
+        0,
+        "承太郎、来週の水曜日なんだけど、本当に大丈夫？お友達との予定があったら無理しなくていいのよ。",
+        "ja"
+      ],
+      [
+        "10:17",
+        1,
+        "大丈夫。何時から？",
+        "ja"
+      ],
+      [
+        "10:18",
+        0,
+        "11時からよ！久しぶりに二人でお出かけね☺️",
+        "ja"
+      ],
+      [
+        "10:19",
+        1,
+        "昼も外で食うか。",
+        "ja"
+      ],
+      [
+        "10:20",
+        0,
+        "いいの？嬉しい！",
+        "ja"
+      ],
+      [
+        "10:21",
+        1,
+        "何か食いたいものある？",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.08.11",
+    "t": "10:32",
+    "type": "Searches",
+    "title": "Google",
+    "body": "美術館 周辺 ランチ 静か",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.08.11",
+    "t": "10:38",
+    "type": "Searches",
+    "title": "Google",
+    "body": "美術館 レストラン 予約",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.08.11",
+    "t": "10:46",
+    "type": "Searches",
+    "title": "Google",
+    "body": "美術館 水曜日 混雑状況",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.08.20",
+    "t": "11:00",
+    "type": "Calendar",
+    "title": "お袋と美術館",
+    "body": "11:00 美術館\n13:00 昼飯",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.09.23",
+    "t": "21:05",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "21:05",
+        0,
+        "去年我们什么时候去的那个水族馆",
+        "zh"
+      ],
+      [
+        "21:06",
+        1,
+        "8月17日。",
+        "ja"
+      ],
+      [
+        "21:07",
+        0,
+        "等一下",
+        "zh"
+      ],
+      [
+        "21:08",
+        0,
+        "なんで覚えてるの",
+        "ja"
+      ],
+      [
+        "21:09",
+        1,
+        "飛行機の前の日だったから。",
+        "ja"
+      ],
+      [
+        "21:10",
+        0,
+        "那我哪天的飞机",
+        "zh"
+      ],
+      [
+        "21:11",
+        1,
+        "18日。",
+        "ja"
+      ],
+      [
+        "21:12",
+        0,
+        "神经病啊哈哈哈哈哈",
+        "zh"
+      ],
+      [
+        "21:13",
+        1,
+        "何だよ",
+        "ja"
+      ],
+      [
+        "21:14",
+        0,
+        "全部覚えてるの？",
+        "ja"
+      ],
+      [
+        "21:15",
+        1,
+        "いや。",
+        "ja"
+      ],
+      [
+        "21:16",
+        0,
+        "昨日の晩ご飯は？",
+        "ja"
+      ],
+      [
+        "21:17",
+        1,
+        "覚えてない。",
+        "ja"
+      ],
+      [
+        "21:18",
+        0,
+        "HAHAHAHAHAHA",
+        "en"
+      ],
+      [
+        "21:19",
+        0,
+        "我第一次去你宿舍呢",
+        "zh"
+      ],
+      [
+        "21:20",
+        1,
+        "9月7日。",
+        "ja"
+      ],
+      [
+        "21:21",
+        0,
+        "？？？？？？",
+        "zh"
+      ],
+      [
+        "21:22",
+        1,
+        "傘忘れてっただろ。",
+        "ja"
+      ],
+      [
+        "21:23",
+        0,
+        "我都不记得我有伞",
+        "zh"
+      ],
+      [
+        "21:24",
+        1,
+        "まだあるよ。",
+        "ja"
+      ],
+      [
+        "21:25",
+        0,
+        "WHAT",
+        "en"
+      ],
+      [
+        "21:26",
+        1,
+        "黒いやつ。",
+        "ja"
+      ],
+      [
+        "21:27",
+        0,
+        "你留了一年啊？",
+        "zh"
+      ],
+      [
+        "21:28",
+        1,
+        "捨てるわけにもいかないだろ。",
+        "ja"
+      ],
+      [
+        "21:29",
+        0,
+        "你可以告诉我啊",
+        "zh"
+      ],
+      [
+        "21:30",
+        1,
+        "言ったよ。",
+        "ja"
+      ],
+      [
+        "21:31",
+        0,
+        "哦",
+        "zh"
+      ],
+      [
+        "21:32",
+        0,
+        "すみません笑",
+        "ja"
+      ],
+      [
+        "21:33",
+        1,
+        "やれやれ。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.10.15",
+    "t": "21:22",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "21:22",
+        0,
+        "你这几天怎么了",
+        "zh"
+      ],
+      [
+        "21:23",
+        1,
+        "ん？",
+        "ja"
+      ],
+      [
+        "21:24",
+        0,
+        "なんか元気ないね",
+        "ja"
+      ],
+      [
+        "21:25",
+        1,
+        "研究室のこと。",
+        "ja"
+      ],
+      [
+        "21:26",
+        0,
+        "怎么不跟我说啊",
+        "zh"
+      ],
+      [
+        "21:27",
+        1,
+        "大したことじゃない。",
+        "ja"
+      ],
+      [
+        "21:28",
+        0,
+        "你都烦了三天了",
+        "zh"
+      ],
+      [
+        "21:29",
+        1,
+        "まだ解決してないからな。",
+        "ja"
+      ],
+      [
+        "21:30",
+        0,
+        "But you could've told me earlier",
+        "en"
+      ],
+      [
+        "21:31",
+        1,
+        "You had your own stuff to do.",
+        "en"
+      ],
+      [
+        "21:32",
+        0,
+        "那又怎么了",
+        "zh"
+      ],
+      [
+        "21:33",
+        0,
+        "I don't think everything we tell each other has to be necessary",
+        "en"
+      ],
+      [
+        "21:34",
+        1,
+        "分かってる。",
+        "ja"
+      ],
+      [
+        "21:35",
+        0,
+        "本当に？",
+        "ja"
+      ],
+      [
+        "21:36",
+        1,
+        "うん。",
+        "ja"
+      ],
+      [
+        "21:37",
+        1,
+        "I just don't really feel like talking about things when I'm still trying to figure them out.",
+        "en"
+      ],
+      [
+        "21:38",
+        0,
+        "哦哦",
+        "zh"
+      ],
+      [
+        "21:39",
+        0,
+        "But sometimes I can't tell if you're upset with me or something else",
+        "en"
+      ],
+      [
+        "21:40",
+        1,
+        "ななに怒ってるわけじゃないよ。",
+        "ja"
+      ],
+      [
+        "21:41",
+        0,
+        "我现在知道了啊",
+        "zh"
+      ],
+      [
+        "21:42",
+        1,
+        "悪かった。",
+        "ja"
+      ],
+      [
+        "21:43",
+        0,
+        "没事",
+        "zh"
+      ],
+      [
+        "21:44",
+        0,
+        "ご飯食べた？",
+        "ja"
+      ],
+      [
+        "21:45",
+        1,
+        "まだ。",
+        "ja"
+      ],
+      [
+        "21:46",
+        0,
+        "？？？？",
+        "zh"
+      ],
+      [
+        "21:47",
+        0,
+        "もう10時だよ",
+        "ja"
+      ],
+      [
+        "21:48",
+        1,
+        "今から食う。",
+        "ja"
+      ],
+      [
+        "21:49",
+        0,
+        "はやく行け",
+        "ja"
+      ],
+      [
+        "21:50",
+        1,
+        "はいはい。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.11.06",
+    "t": "16:42",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Sylvia Plath Morning Song",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.11.06",
+    "t": "16:49",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Morning Song Sylvia Plath cloud mirror meaning",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.11.06",
+    "t": "17:03",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Sylvia Plath Ariel original manuscript order",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.11.06",
+    "t": "21:05",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "21:05",
+        1,
+        "送ってくれた詩、読んだ。",
+        "ja"
+      ],
+      [
+        "21:06",
+        0,
+        "Morning Song?",
+        "en"
+      ],
+      [
+        "21:07",
+        1,
+        "うん。",
+        "ja"
+      ],
+      [
+        "21:08",
+        0,
+        "どうだった？",
+        "ja"
+      ],
+      [
+        "21:09",
+        1,
+        "思ってたのと違った。",
+        "ja"
+      ],
+      [
+        "21:10",
+        0,
+        "どんなのだと思った？",
+        "ja"
+      ],
+      [
+        "21:11",
+        1,
+        "Something more sentimental, from what you told me.",
+        "en"
+      ],
+      [
+        "21:12",
+        0,
+        "好き？",
+        "ja"
+      ],
+      [
+        "21:13",
+        1,
+        "たぶん。",
+        "ja"
+      ],
+      [
+        "21:14",
+        0,
+        "たぶん是什么鬼哈哈哈",
+        "zh"
+      ],
+      [
+        "21:15",
+        1,
+        "I don't understand the part about the mirror.",
+        "en"
+      ],
+      [
+        "21:16",
+        0,
+        "The cloud and the mirror?",
+        "en"
+      ],
+      [
+        "21:17",
+        1,
+        "そう。",
+        "ja"
+      ],
+      [
+        "21:18",
+        0,
+        "I think she's trying to describe how strange it is to become someone's mother",
+        "en"
+      ],
+      [
+        "21:19",
+        0,
+        "Like suddenly your existence is defined in relation to someone else's",
+        "en"
+      ],
+      [
+        "21:20",
+        1,
+        "Does she not want that?",
+        "en"
+      ],
+      [
+        "21:21",
+        0,
+        "I don't think it's necessarily about wanting or not wanting it",
+        "en"
+      ],
+      [
+        "21:22",
+        0,
+        "You can love someone and still feel estranged from the role you're supposed to occupy",
+        "en"
+      ],
+      [
+        "21:23",
+        1,
+        "なるほど。",
+        "ja"
+      ],
+      [
+        "21:24",
+        0,
+        "どこが好きだった？",
+        "ja"
+      ],
+      [
+        "21:25",
+        1,
+        "最後の連。",
+        "ja"
+      ],
+      [
+        "21:26",
+        0,
+        "え、本当？",
+        "ja"
+      ],
+      [
+        "21:27",
+        1,
+        "うん。",
+        "ja"
+      ],
+      [
+        "21:28",
+        0,
+        "なんで？",
+        "ja"
+      ],
+      [
+        "21:29",
+        1,
+        "I don't know. I can hear it.",
+        "en"
+      ],
+      [
+        "21:30",
+        0,
+        "What do you mean",
+        "en"
+      ],
+      [
+        "21:31",
+        1,
+        "The sound she's describing.",
+        "en"
+      ],
+      [
+        "21:32",
+        0,
+        "哦",
+        "zh"
+      ],
+      [
+        "21:33",
+        0,
+        "That's actually a very nice answer",
+        "en"
+      ],
+      [
+        "21:34",
+        1,
+        "そうか？",
+        "ja"
+      ],
+      [
+        "21:35",
+        0,
+        "はい先生",
+        "ja"
+      ],
+      [
+        "21:36",
+        1,
+        "やめろ。",
+        "ja"
+      ],
+      [
+        "21:37",
+        0,
+        "哈哈哈哈哈哈",
+        "zh"
+      ],
+      [
+        "21:38",
+        0,
+        "明日もう一つ送るね",
+        "ja"
+      ],
+      [
+        "21:39",
+        1,
+        "先にこの本読ませてくれ。",
+        "ja"
+      ],
+      [
+        "21:40",
+        0,
+        "等等你在读整本？？？",
+        "zh"
+      ],
+      [
+        "21:41",
+        1,
+        "置いてっただろ。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.11.06",
+    "t": "23:18",
+    "type": "Notes",
+    "title": "ななの本",
+    "body": "Morning Song、最後の連。\n読み終わったら返す。",
+    "lang": "ja",
+    "role": ""
   }
 ]
