@@ -1,10 +1,12 @@
-import {initTimeline} from './timeline.js?v=taller-swell-1';
+import {initTimeline} from './timeline.js?v=private-editor-1';
 const $=s=>document.querySelector(s),page=$('#page'),nav=$('#nav');
 const archiveRevision=Date.now().toString(36);
 async function json(path){const url=new URL(path,location.href);url.searchParams.set('rev',archiveRevision);const r=await fetch(url,{cache:'no-store'});if(!r.ok)throw Error(path+': '+r.status);return r.json()}
-async function main(){
-const [config,people,manifest]=await Promise.all(['timeline-config.json','data/people.json','data/manifest.json'].map(json));
-const records=(await Promise.all(manifest.map(json))).flat();
+export async function main(editor=null){
+const read=editor?editor.read:json;
+const [config,people,manifest]=await Promise.all(['timeline-config.json','data/people.json','data/manifest.json'].map(read));
+const files=await Promise.all(manifest.map(read));
+const records=files.flat();
 const tabs=['Index','Messages','Mail','Searches','Notes','Calendar'],categories=['All','Personal','Family','Friends','Colleagues','Academic','Students','Other'];
 let view='Index',category='All',person='All',expanded=null,query='',day=0,order='asc';
 const timeline=initTimeline(config,showDay,records);
@@ -14,8 +16,8 @@ function row(r,dayView=false){
 let p=r.p?people[r.p]:null,title=p?p[0]:r.title,role=p?p[3]:r.role;
 if(p?.[4])for(const entry of p[4])if(entry.from<=r.d)role=entry.role;
 let source=p?'<button data-contact="'+r.p+'" class="person" lang="'+p[2]+'">'+esc(title)+'</button>':'<span class="person" lang="'+esc(r.lang||'en')+'">'+esc(title)+'</span>';
-let content=r.chat?r.chat.map(m=>'<div class="speech '+(m[1]?'self':'other')+'" title="'+(m[1]?'空条承太郎':esc(title))+'"><time>'+esc(m[0])+'</time><span lang="'+esc(m[3])+'">'+esc(m[2])+'</span></div>').join(''):'<div class="body" lang="'+esc(r.lang||'en')+'">'+esc(r.body)+'</div>';
-return '<div class="record"><div class="date">'+(dayView?esc(r.t):'<button data-day="'+esc(r.d)+'">'+esc(r.d)+'</button><br>'+(r.chat?'':esc(r.t)))+'</div><div>'+(dayView?'<div style="font-size:7px;opacity:.5;margin-bottom:4px">'+esc(r.type)+'</div>':'')+source+(role?'<div class="role" lang="zh">'+esc(role)+'</div>':'')+'</div><div>'+content+'</div></div>';
+let content=r.chat?r.chat.map((m,j)=>'<div class="speech '+(m[1]?'self':'other')+'" title="'+(m[1]?'空条承太郎':esc(title))+'"><time>'+esc(m[0])+'</time><span'+(editor?' data-edit-message="'+j+'" tabindex="0" role="button"':'')+' lang="'+esc(m[3])+'">'+esc(m[2])+'</span></div>').join(''):'<div class="body"'+(editor?' data-edit-body tabindex="0" role="button"':'')+' lang="'+esc(r.lang||'en')+'">'+esc(r.body)+'</div>';
+return '<div class="record"'+(editor?' data-edit-record="'+records.indexOf(r)+'"':'')+'><div class="date">'+(dayView?esc(r.t):'<button data-day="'+esc(r.d)+'">'+esc(r.d)+'</button><br>'+(r.chat?'':esc(r.t)))+'</div><div>'+(dayView?'<div style="font-size:7px;opacity:.5;margin-bottom:4px">'+esc(r.type)+'</div>':'')+source+(role?'<div class="role" lang="zh">'+esc(role)+'</div>':'')+(editor?'<button class="sea-record-edit" data-edit-meta>✎ Edit record</button>':'')+'</div><div>'+content+'</div></div>';
 }
 function compareRecords(a,b){return (order==='desc'?-1:1)*(a.d.localeCompare(b.d)||String(a.t??'').localeCompare(String(b.t??'')))}
 function sortControl(){return '<div role="group" aria-label="Chronological order" style="display:flex;align-items:center;gap:12px;font-size:clamp(10px,.8cqw,13px);white-space:nowrap"><span style="color:var(--muted)">Order</span>'+[['asc','Oldest first ↑'],['desc','Newest first ↓']].map(([key,label])=>'<button data-order="'+key+'" aria-pressed="'+(order===key)+'" style="padding:3px 0;'+(order===key?'border-bottom:1px solid var(--ink);':'color:var(--muted);border-bottom:1px solid transparent;')+'">'+label+'</button>').join('')+'</div>'}
@@ -68,5 +70,10 @@ $('#menu').onclick=()=>{$('#jump').hidden=!$('#jump').hidden};
 $('#jumpDate').min=config.start;$('#jumpDate').max=config.end;$('#jumpDate').value=config.start;
 $('#go').onclick=()=>{let i=timeline.index($('#jumpDate').value);if(Number.isFinite(i)){show('Index');timeline.jump(i,true);$('#jump').hidden=true}};
 show('Index');
+if(editor)editor.mount({files,manifest,people,config,records,current:()=>({view,date:timeline.fmt(day)}),refresh(){
+const scroll=page.scrollTop;records.splice(0,records.length,...files.flat());timeline.refresh();
+if(view==='Day')showDay(day,true);else if(view!=='Index')list();page.scrollTop=scroll;
+}});
 }
-main().catch(e=>{page.hidden=false;page.textContent='Unable to load archive: '+e.message;console.error(e)});
+if(!document.getElementById('sea-admin-login'))main().catch(e=>{page.hidden=false;page.textContent='Unable to load archive: '+e.message;console.error(e)});
+
