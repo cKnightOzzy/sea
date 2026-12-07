@@ -3,7 +3,7 @@ const axis=document.querySelector('#axis'),stage=document.querySelector('#stage'
 const base=Date.parse(c.start),end=Math.round((Date.parse(c.end)-base)/86400000),A=c.axis;
 const step=9.921875,counts=new Map();
 for(const r of records){const key=String(r.d).replace(/-/g,'.');counts.set(key,(counts.get(key)||0)+1)}
-const maxCount=Math.max(1,...counts.values()),maxHeight=Math.min(A-86,570-A-70);
+let maxCount=Math.max(1,...counts.values());const maxHeight=Math.min(A-86,570-A-70);
 // B: an irregular, continuous swell, scaled by the actual daily record count.
 const swell=i=>Math.sin(i*.26+.9*Math.sin(i*.09))*.72+Math.sin(i*.53)*.22;
 const heightFor=i=>{
@@ -68,5 +68,5 @@ axis.onpointercancel=()=>{down=false;pressed=null;axis.style.cursor='default'};
 axis.addEventListener('wheel',e=>{e.preventDefault();select(-1);offset+=(Math.abs(e.deltaX)>Math.abs(e.deltaY)?e.deltaX:e.deltaY)*1000/stage.clientWidth;clamp();render()},{passive:false});
 axis.onkeydown=e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();let i=Math.max(0,Math.min(end,(hover<0?(nodes.find(n=>n.x>=0)?.i??0):hover)+(e.key==='ArrowRight'?1:-1)));jump(i,true)}else if(e.key==='Enter'&&hover>=0)open(hover,true)};
 new ResizeObserver(()=>{if(!axis.hidden&&!axis.hasAttribute('hidden')){select(-1);render()}}).observe(stage);
-return {dt,fmt,index,end,jump,render,select,show(){axis.removeAttribute('hidden');year.hidden=false;render()},hide(){select(-1);axis.setAttribute('hidden','');year.hidden=true}};
+return {dt,fmt,index,end,jump,render,select,refresh(){counts.clear();for(const r of records){const key=String(r.d).replace(/-/g,'.');counts.set(key,(counts.get(key)||0)+1)}maxCount=Math.max(1,...counts.values());if(!axis.hasAttribute('hidden'))render()},show(){axis.removeAttribute('hidden');year.hidden=false;render()},hide(){select(-1);axis.setAttribute('hidden','');year.hidden=true}};
 }
