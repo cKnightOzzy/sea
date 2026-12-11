@@ -1489,6 +1489,346 @@
   },
   {
     "d": "2024.10.26",
+    "t": "01:17",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "01:17",
+        1,
+        "I'm outside.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "え？",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "why",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Too loud in there.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "come back!! they're playing my favorite song",
+        "en"
+      ],
+      [
+        "01:20",
+        1,
+        "I think I'm gonna head back.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "もう？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "We've been here for three hours.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "wait a little longer?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "You said that half an hour ago.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "じゃ先に帰っていいよ",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "Alright.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "え",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "本当に帰るの？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "Yeah.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "ok",
+        "en"
+      ],
+      [
+        "02:46",
+        1,
+        "Back yet?",
+        "en"
+      ],
+      [
+        "03:08",
+        0,
+        "うん",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "おやすみ。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2024.10.26",
+    "t": "11:32",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "11:32",
+        1,
+        "起きた？",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "うん",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "Want to get lunch?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "not really",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "What's wrong?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "nothing",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "なな。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "you could've stayed a little longer yesterday",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I didn't want to stay any longer.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "yeah i could tell",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "you looked miserable the entire time",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I was tired.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "then you shouldn't have come",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I came because you wanted me to.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "well now i feel great about asking you",
+        "en"
+      ],
+      [
+        "11:41",
+        1,
+        "That's not what I meant.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "i know",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "it's just not very fun when the person you're with clearly wants to leave",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "It's not particularly fun being that person either.",
+        "en"
+      ],
+      [
+        "12:16",
+        1,
+        "I thought we were going to spend some time together yesterday.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "we did?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I could barely hear you.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "oh",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "you wanted to just hang out with me?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Yeah.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "why didn't you say so yesterday",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "You seemed excited about going.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "じょうたろう……",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "you can just tell me next time",
+        "en"
+      ],
+      [
+        "12:24",
+        0,
+        "お腹すいた",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "何食べたい？",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "ラーメン",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "まだ怒ってる？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "怒ってねえよ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "じゃ来て",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2024.10.26",
     "t": "14:46",
     "type": "Searches",
     "title": "Google",
