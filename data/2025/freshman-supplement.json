@@ -3065,6 +3065,190 @@
     "role": ""
   },
   {
+    "d": "2025.08.18",
+    "t": "19:12",
+    "type": "Searches",
+    "title": "Google",
+    "body": "apartment near campus lease September student renters insurance",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.08.19",
+    "t": "10:30",
+    "type": "Calendar",
+    "title": "Apartment viewing",
+    "body": "Check commute, windows, heating, laundry.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.08.19",
+    "t": "12:42",
+    "type": "Notes",
+    "title": "部屋",
+    "body": "大学まで徒歩圏内。\n机を窓際に置ける。\n洗濯は地下。\n暖房の種類を確認。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.08.21",
+    "t": "15:10",
+    "type": "Mail",
+    "title": "Property management",
+    "body": "Move-in arrangements\n\nYour lease begins September 1. Please arrange key collection and submit proof of renters insurance before move-in.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.08.22",
+    "t": "20:14",
+    "type": "Searches",
+    "title": "Google",
+    "body": "renters insurance personal property liability Massachusetts",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.08.25",
+    "t": "20:16",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "20:16",
+        0,
+        "I finally found a place",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "決まった？",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "うん！",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "the kitchen is actually nice",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "大学から近い？",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "yeah like ten minutes",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "よかったな。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "you can come over whenever",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "そっちもな。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.08.30",
+    "t": "11:00",
+    "type": "Calendar",
+    "title": "Move-in supplies",
+    "body": "Bedding, desk lamp, shower curtain.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.09.01",
+    "t": "10:00",
+    "type": "Calendar",
+    "title": "鍵受け取り",
+    "body": "Lease begins. Photograph existing damage.",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.09.01",
+    "t": "19:08",
+    "type": "Notes",
+    "title": "部屋",
+    "body": "机、椅子、ベッド。\n本棚は後で。\n窓の鍵が固い。管理会社に連絡。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.09.02",
+    "t": "18:43",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "18:43",
+        0,
+        "もう片付けた？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "大体。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "my room looks like a warehouse",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Need a hand?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "tomorrow maybe",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "bring scissors",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "了解。",
+        "ja"
+      ]
+    ]
+  },
+  {
     "d": "2025.09.03",
     "t": "09:00",
     "type": "Calendar",
@@ -3092,11 +3276,132 @@
     "role": ""
   },
   {
+    "d": "2025.09.05",
+    "t": "17:48",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "17:48",
+        1,
+        "何か持ってくものある？",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "your toothbrush",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "and the big tote bag",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "夕飯は？",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "i wanna cook",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "わかった。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.09.05",
+    "t": "18:30",
+    "type": "Calendar",
+    "title": "ななの家",
+    "body": "泊まり。翌朝買い物。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
     "d": "2025.09.06",
     "t": "10:24",
     "type": "Mail",
     "title": "Sarah Kim",
     "body": "Re: Fall lab schedule\n\nGood to hear from you. We have a set of recordings that still need annotation. Come by Tuesday and we can look at them together. Don't worry about proposing a project yet.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.09.06",
+    "t": "11:00",
+    "type": "Calendar",
+    "title": "買い出し",
+    "body": "ななと。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.09.06",
+    "t": "15:36",
+    "type": "Notes",
+    "title": "ななの家",
+    "body": "歯ブラシ置いてきた。\n次は充電器も。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.09.07",
+    "t": "13:16",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "13:16",
+        1,
+        "冷蔵庫に俺のヨーグルト残ってる？",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "あるよ",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "食べていい？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "いいよ。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.09.08",
+    "t": "21:12",
+    "type": "Searches",
+    "title": "Google",
+    "body": "used car Boston compact hatchback reliable",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.09.08",
+    "t": "21:28",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Massachusetts auto insurance young driver international license",
     "lang": "en",
     "role": ""
   },
@@ -3137,6 +3442,24 @@
     "role": ""
   },
   {
+    "d": "2025.09.10",
+    "t": "20:32",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Boston residential parking permit off street parking monthly cost",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.09.10",
+    "t": "20:46",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Massachusetts vehicle excise tax registration inspection used car",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2025.09.11",
     "t": "16:08",
     "type": "Messages",
@@ -3170,6 +3493,65 @@
   },
   {
     "d": "2025.09.12",
+    "t": "17:12",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "17:12",
+        0,
+        "do you have a cutting board",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "ある。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "a good knife?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "一本。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "ok i'll bring mine",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "そんなに違うのか。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "YES",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.09.12",
+    "t": "18:30",
+    "type": "Calendar",
+    "title": "なな泊まり",
+    "body": "夕飯は家で。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.09.12",
     "t": "21:07",
     "type": "Searches",
     "title": "Google",
@@ -3194,6 +3576,92 @@
     "body": "Don't overwrite raw files.\nannotation_v1 → working copy\nNA is not zero.\nCheck timezone before joining tables.",
     "lang": "en",
     "role": ""
+  },
+  {
+    "d": "2025.09.13",
+    "t": "16:18",
+    "type": "Searches",
+    "title": "Google",
+    "body": "how to sharpen kitchen knife whetstone beginner",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.09.14",
+    "t": "20:04",
+    "type": "Notes",
+    "title": "車",
+    "body": "購入費だけじゃない。\n保険、駐車場、税金、点検、冬の雪かき。\n大学は徒歩。研究室も徒歩。\n週末は地下鉄で足りる。\n遠出は必要な時だけレンタカー。\n保留。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.09.15",
+    "t": "20:32",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "20:32",
+        1,
+        "I was looking at cars.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "え 買うの？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "Probably not.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "why were you looking then",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Groceries. Getting to field sites. Seeing you.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "we can take the train",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Yeah. I'd be paying for it to sit outside most of the week.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "and snow",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Exactly.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "じゃいらないね",
+        "ja"
+      ]
+    ]
   },
   {
     "d": "2025.09.16",
@@ -3228,6 +3696,15 @@
     ]
   },
   {
+    "d": "2025.09.17",
+    "t": "12:18",
+    "type": "Searches",
+    "title": "Google",
+    "body": "MBTA monthly linkpass subway bus",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2025.09.18",
     "t": "15:00",
     "type": "Calendar",
@@ -3243,6 +3720,68 @@
     "title": "Seminar",
     "body": "The speaker showed the tracks of three animals from the same population. Completely different routes.\nI had assumed the mean route would be representative. It wasn't.\nRead about individual variation.",
     "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.09.19",
+    "t": "17:26",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "17:26",
+        0,
+        "meet me at the station?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "何時？",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "six",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "bring the bags",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "持ってる。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "さすが",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.09.19",
+    "t": "18:00",
+    "type": "Calendar",
+    "title": "買い物",
+    "body": "ななと。帰りは地下鉄。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.09.20",
+    "t": "10:42",
+    "type": "Notes",
+    "title": "買い物",
+    "body": "卵\n牛乳\n玉ねぎ\nななが欲しがってたバター\n洗剤",
+    "lang": "ja",
     "role": ""
   },
   {
@@ -3262,6 +3801,38 @@
     "body": "Bolnick et al. (2003), The ecology of individuals.\nRead introduction and discussion. Methods again later.\nPopulation-level generalizations can hide consistent differences between individuals.",
     "lang": "en",
     "role": ""
+  },
+  {
+    "d": "2025.09.21",
+    "t": "18:02",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "18:02",
+        1,
+        "鍋持って帰るの忘れた。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "leave it here",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "you have another one right",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "ある。",
+        "ja"
+      ]
+    ]
   },
   {
     "d": "2025.09.24",
@@ -3302,12 +3873,39 @@
     ]
   },
   {
+    "d": "2025.09.26",
+    "t": "18:30",
+    "type": "Calendar",
+    "title": "ななの家",
+    "body": "泊まり。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
     "d": "2025.09.27",
     "t": "08:30",
     "type": "Calendar",
     "title": "Swimming",
     "body": "Pool.",
     "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.09.27",
+    "t": "10:18",
+    "type": "Searches",
+    "title": "Google",
+    "body": "why onions brown faster in stainless steel pan",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.09.28",
+    "t": "15:06",
+    "type": "Notes",
+    "title": "包丁",
+    "body": "手伝おうとしたら台所から追い出された。\n皿洗いは任された。",
+    "lang": "ja",
     "role": ""
   },
   {
@@ -3330,6 +3928,50 @@
   },
   {
     "d": "2025.10.03",
+    "t": "17:18",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "17:18",
+        0,
+        "今日うち来る？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "うん。何か買う？",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "生クリーム",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "not whipped cream",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Heavy cream?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "yes!!",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.10.03",
     "t": "20:06",
     "type": "Searches",
     "title": "Google",
@@ -3344,6 +3986,24 @@
     "title": "Agreement",
     "body": "High agreement can happen when almost everything is negative.\nReport the actual table as well as the summary statistic.\nDo not quietly discard uncertain clips.",
     "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.10.04",
+    "t": "12:00",
+    "type": "Calendar",
+    "title": "スーパー",
+    "body": "ななと。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.10.05",
+    "t": "19:18",
+    "type": "Notes",
+    "title": "冷蔵庫",
+    "body": "ななのスープ。月曜までに食べる。\n容器は次の週末返す。",
+    "lang": "ja",
     "role": ""
   },
   {
@@ -3466,6 +4126,53 @@
     "role": ""
   },
   {
+    "d": "2025.10.11",
+    "t": "11:00",
+    "type": "Calendar",
+    "title": "買い出し",
+    "body": "ななと。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.10.12",
+    "t": "16:38",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "16:38",
+        0,
+        "i left my book on your desk",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "詩集？",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "うん",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "次持ってく。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "ありがとう",
+        "ja"
+      ]
+    ]
+  },
+  {
     "d": "2025.10.13",
     "t": "16:40",
     "type": "Searches",
@@ -3481,6 +4188,74 @@
     "title": "仮説",
     "body": "船舶騒音と発声の関係。\n録音から言える範囲を先に決める。\n行動変化を主張するには別の観測が要る。",
     "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.10.17",
+    "t": "16:48",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "16:48",
+        0,
+        "i have so much reading",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "俺も。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "can we just work at your place tonight",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "いいよ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "don't talk to me until i finish",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "お前が話しかけてくるんだろ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "うるさい",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.10.17",
+    "t": "18:30",
+    "type": "Calendar",
+    "title": "なな泊まり",
+    "body": "各自課題。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.10.18",
+    "t": "09:42",
+    "type": "Searches",
+    "title": "Google",
+    "body": "foldable grocery cart subway stairs",
+    "lang": "en",
     "role": ""
   },
   {
@@ -3511,6 +4286,59 @@
     "role": ""
   },
   {
+    "d": "2025.10.24",
+    "t": "17:08",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "17:08",
+        1,
+        "駅着いた。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "あと5分",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "改札の外にいる。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "お腹すいた",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "先に何か食うか。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "nooo i wanna look at everything in the supermarket",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.10.24",
+    "t": "17:30",
+    "type": "Calendar",
+    "title": "買い出し",
+    "body": "ななと。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
     "d": "2025.10.25",
     "t": "09:30",
     "type": "Calendar",
@@ -3526,6 +4354,15 @@
     "title": "Proposal — rough",
     "body": "Question: Does annotation agreement vary with background noise?\nUse a randomly selected subset, independent reviewers, pre-defined noise categories.\nLimitations: agreement is not accuracy; no independent ground truth.\nAsk Sarah whether a second reviewer is available.",
     "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.10.26",
+    "t": "20:16",
+    "type": "Notes",
+    "title": "食材",
+    "body": "ななに教えてもらったトマト缶。\n次買う時は同じやつ。",
+    "lang": "ja",
     "role": ""
   },
   {
@@ -3555,6 +4392,53 @@
     ]
   },
   {
+    "d": "2025.11.01",
+    "t": "11:00",
+    "type": "Calendar",
+    "title": "食材買い出し",
+    "body": "ななと。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.11.02",
+    "t": "17:12",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "17:12",
+        0,
+        "did i leave my slippers at yours",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "ある。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "good",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "keep them there",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "そうする。",
+        "ja"
+      ]
+    ]
+  },
+  {
     "d": "2025.11.03",
     "t": "19:42",
     "type": "Searches",
@@ -3578,6 +4462,15 @@
     "type": "Notes",
     "title": "Pilot",
     "body": "Noise categories need clearer definitions. Two reviewers interpreted 'moderate' differently.\nRewrite instructions before collecting more labels.\nKeep pilot separate from final analysis.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.11.10",
+    "t": "19:16",
+    "type": "Searches",
+    "title": "Google",
+    "body": "how long homemade chicken stock lasts refrigerator",
     "lang": "en",
     "role": ""
   },
@@ -3620,6 +4513,65 @@
     "title": "Dinner — Nathan",
     "body": "Dining hall.",
     "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.11.14",
+    "t": "17:32",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "17:32",
+        1,
+        "玉ねぎ切っとく？",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "no!!",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "i wanna do it",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "じゃ何すればいい？",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "nothing",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "just come and sit in the kitchen",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "了解。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.11.14",
+    "t": "18:00",
+    "type": "Calendar",
+    "title": "ななの家",
+    "body": "泊まり。",
+    "lang": "ja",
     "role": ""
   },
   {
@@ -3697,6 +4649,15 @@
     ]
   },
   {
+    "d": "2025.11.16",
+    "t": "18:24",
+    "type": "Notes",
+    "title": "日曜",
+    "body": "夕飯持たされた。\n明日の昼に食べる。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
     "d": "2025.11.17",
     "t": "10:18",
     "type": "Mail",
@@ -3715,6 +4676,15 @@
     "role": ""
   },
   {
+    "d": "2025.11.22",
+    "t": "10:30",
+    "type": "Calendar",
+    "title": "買い物",
+    "body": "ななと。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
     "d": "2025.11.23",
     "t": "10:42",
     "type": "Searches",
@@ -3724,12 +4694,59 @@
     "role": ""
   },
   {
+    "d": "2025.11.23",
+    "t": "15:46",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "15:46",
+        0,
+        "i think grocery shopping is my favorite part of the week",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "買いすぎるけどな。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "you carry everything anyway",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "だから言ってる。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "www",
+        "en"
+      ]
+    ]
+  },
+  {
     "d": "2025.11.24",
     "t": "18:20",
     "type": "Calendar",
     "title": "Swimming",
     "body": "Pool.",
     "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.11.29",
+    "t": "11:30",
+    "type": "Calendar",
+    "title": "スーパー",
+    "body": "試験前の買い出し。",
+    "lang": "ja",
     "role": ""
   },
   {
@@ -3766,6 +4783,56 @@
     "title": "Jotaro Kujo → Sarah Kim",
     "body": "Re: Spring project\n\nThank you. I'll finish the paperwork this week and leave the remaining annotations until January.\n\nBest,\nJotaro",
     "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.12.05",
+    "t": "17:42",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "17:42",
+        0,
+        "can i stay over tonight",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "もちろん。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "i'll bring my laptop and food",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "机空けとく。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.12.05",
+    "t": "18:30",
+    "type": "Calendar",
+    "title": "なな泊まり",
+    "body": "試験勉強。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.12.06",
+    "t": "10:12",
+    "type": "Notes",
+    "title": "買い物",
+    "body": "コーヒー\n卵\nパン\nみかん\nななの好きなヨーグルト",
+    "lang": "ja",
     "role": ""
   }
 ]
