@@ -3063,5 +3063,709 @@
     "body": "箱1 本\n箱2 冬服\n箱3 台所用品\n双眼鏡は手荷物。",
     "lang": "ja",
     "role": ""
+  },
+  {
+    "d": "2025.09.03",
+    "t": "09:00",
+    "type": "Calendar",
+    "title": "Fall advising",
+    "body": "Discuss ecology, statistics and research credit.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.09.03",
+    "t": "11:42",
+    "type": "Notes",
+    "title": "履修",
+    "body": "統計は今学期取る。\n海洋生物の論文を読むたびに解析のところで止まる。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.09.05",
+    "t": "14:10",
+    "type": "Mail",
+    "title": "Jotaro Kujo → Sarah Kim",
+    "body": "Subject: Fall lab schedule\n\nHi Sarah,\n\nI'm back on campus and would like to continue helping with the recordings this semester. I spent part of the summer doing coastal surveys and would be interested in comparing field observations with the acoustic data, if there is a suitable project.\n\nI'm free Tuesday and Thursday afternoons.\n\nBest,\nJotaro",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.09.06",
+    "t": "10:24",
+    "type": "Mail",
+    "title": "Sarah Kim",
+    "body": "Re: Fall lab schedule\n\nGood to hear from you. We have a set of recordings that still need annotation. Come by Tuesday and we can look at them together. Don't worry about proposing a project yet.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.09.09",
+    "t": "14:00",
+    "type": "Calendar",
+    "title": "Lab — Sarah",
+    "body": "Review annotation protocol and autumn recordings.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.09.09",
+    "t": "19:32",
+    "type": "Searches",
+    "title": "Google Scholar",
+    "body": "passive acoustic monitoring detection probability marine mammals",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.09.09",
+    "t": "19:46",
+    "type": "Searches",
+    "title": "Google Scholar",
+    "body": "hydrophone ambient noise vessel traffic detection range",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.09.09",
+    "t": "22:11",
+    "type": "Notes",
+    "title": "録音",
+    "body": "聞こえない＝いない、ではない。\n船の音が強い時間帯に検出数が落ちる。\n実際に鳴かなくなるのか、こちらが拾えないだけなのか。\n今のデータだけでは区別できない。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.09.11",
+    "t": "16:08",
+    "type": "Messages",
+    "p": "sarahkim",
+    "chat": [
+      [
+        "16:08",
+        1,
+        "For the clips where I'm not sure whether it's a call or machinery, should I leave them blank?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Use uncertain. Blank means you haven't reviewed it yet.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Got it. I'll go back through yesterday's batch.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Thanks. Keep the original labels in a separate column.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.09.12",
+    "t": "21:07",
+    "type": "Searches",
+    "title": "Google",
+    "body": "R read csv preserve missing values NA",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.09.12",
+    "t": "21:19",
+    "type": "Searches",
+    "title": "Google",
+    "body": "R ggplot geom point jitter overlapping observations",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.09.13",
+    "t": "10:28",
+    "type": "Notes",
+    "title": "R",
+    "body": "Don't overwrite raw files.\nannotation_v1 → working copy\nNA is not zero.\nCheck timezone before joining tables.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.09.16",
+    "t": "18:24",
+    "type": "Messages",
+    "p": "nathanmiller",
+    "chat": [
+      [
+        "18:24",
+        0,
+        "Basketball at 7?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Yeah. Need to eat first.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Dining hall?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Meet you there at 6:40.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.09.18",
+    "t": "15:00",
+    "type": "Calendar",
+    "title": "Department seminar",
+    "body": "Animal movement and environmental variability.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.09.18",
+    "t": "17:12",
+    "type": "Notes",
+    "title": "Seminar",
+    "body": "The speaker showed the tracks of three animals from the same population. Completely different routes.\nI had assumed the mean route would be representative. It wasn't.\nRead about individual variation.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.09.21",
+    "t": "09:46",
+    "type": "Searches",
+    "title": "Google Scholar",
+    "body": "individual specialization marine predators Bolnick 2003",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.09.21",
+    "t": "10:18",
+    "type": "Notes",
+    "title": "Reading",
+    "body": "Bolnick et al. (2003), The ecology of individuals.\nRead introduction and discussion. Methods again later.\nPopulation-level generalizations can hide consistent differences between individuals.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.09.24",
+    "t": "19:16",
+    "type": "Messages",
+    "p": "mayapatel",
+    "chat": [
+      [
+        "19:16",
+        1,
+        "Do you have a minute tomorrow? I'm getting a different confidence interval from the one in the worksheet.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Sure. Did you use the sample SD?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I used the SD of the observations, not the SE.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "That'll do it.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Right. Thanks.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.09.27",
+    "t": "08:30",
+    "type": "Calendar",
+    "title": "Swimming",
+    "body": "Pool.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.10.01",
+    "t": "12:18",
+    "type": "Mail",
+    "title": "Jotaro Kujo → Sarah Kim",
+    "body": "Subject: Annotation comparison\n\nI reviewed a subset of 40 clips twice, a week apart. Six labels changed, mostly in the noisy recordings. Would it be useful to have another annotator review the same subset independently?\n\nI can prepare a blinded copy of the clips.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.10.02",
+    "t": "09:41",
+    "type": "Mail",
+    "title": "Sarah Kim",
+    "body": "Re: Annotation comparison\n\nYes, that's a sensible check. Select the subset without looking at the existing labels and keep the uncertain category. Let's discuss how to report agreement on Tuesday.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.10.03",
+    "t": "20:06",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Cohen kappa limitations imbalanced categories percent agreement",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.10.04",
+    "t": "11:22",
+    "type": "Notes",
+    "title": "Agreement",
+    "body": "High agreement can happen when almost everything is negative.\nReport the actual table as well as the summary statistic.\nDo not quietly discard uncertain clips.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.10.07",
+    "t": "14:00",
+    "type": "Calendar",
+    "title": "Lab meeting",
+    "body": "Annotation agreement; bring confusion table.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.10.08",
+    "t": "22:36",
+    "type": "Notes",
+    "title": "修正",
+    "body": "昨日の図、縦軸の単位が違った。\n直して送った。\n発表前に元の表と照合すること。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.10.10",
+    "t": "17:42",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "17:42",
+        0,
+        "Anna asked if we wanna go out tonight",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "行きたい？",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "あんまり",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "なんか疲れた",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "じゃあ飯でも作るか。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "いいね",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "パスタ食べたい",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "帰りに材料買ってく。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "ワインも",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "白？",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "うん",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "あとアイス",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "はいはい。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "早く来て〜",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.10.10",
+    "t": "18:01",
+    "type": "Notes",
+    "title": "買い物",
+    "body": "パスタ\nトマト缶\nにんにく\nアイス\nななの部屋に置く充電器",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.10.13",
+    "t": "16:40",
+    "type": "Searches",
+    "title": "Google Scholar",
+    "body": "marine mammal acoustic masking shipping noise review",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.10.14",
+    "t": "23:08",
+    "type": "Notes",
+    "title": "仮説",
+    "body": "船舶騒音と発声の関係。\n録音から言える範囲を先に決める。\n行動変化を主張するには別の観測が要る。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.10.20",
+    "t": "11:32",
+    "type": "Mail",
+    "title": "Jotaro Kujo → Faculty advising",
+    "body": "Subject: Independent research credit\n\nI'm interested in developing a small project on the reliability of acoustic annotations next semester. Would it be possible to discuss the requirements for undergraduate research credit during office hours?\n\nI am not looking to collect new field data at this stage.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.10.22",
+    "t": "15:00",
+    "type": "Calendar",
+    "title": "Office hours",
+    "body": "Research credit; scope of proposed project.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.10.22",
+    "t": "17:48",
+    "type": "Notes",
+    "title": "Office hours",
+    "body": "Start with a question that can actually be answered using the recordings we have.\nA methods project is still a project.\nNeed a short proposal before registration.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.10.25",
+    "t": "09:30",
+    "type": "Calendar",
+    "title": "Library",
+    "body": "Read papers. Draft proposal.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.10.25",
+    "t": "12:46",
+    "type": "Notes",
+    "title": "Proposal — rough",
+    "body": "Question: Does annotation agreement vary with background noise?\nUse a randomly selected subset, independent reviewers, pre-defined noise categories.\nLimitations: agreement is not accuracy; no independent ground truth.\nAsk Sarah whether a second reviewer is available.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.10.28",
+    "t": "15:22",
+    "type": "Messages",
+    "p": "sarahkim",
+    "chat": [
+      [
+        "15:22",
+        1,
+        "I have a one-page draft. Could I send it to you before the meeting?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Of course. Keep the scope small enough for one semester.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "That's what I'm trying to do.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.11.03",
+    "t": "19:42",
+    "type": "Searches",
+    "title": "Google",
+    "body": "R set seed reproducible random sample",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.11.04",
+    "t": "14:00",
+    "type": "Calendar",
+    "title": "Lab meeting",
+    "body": "Pilot subset and reviewer instructions.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.11.04",
+    "t": "21:06",
+    "type": "Notes",
+    "title": "Pilot",
+    "body": "Noise categories need clearer definitions. Two reviewers interpreted 'moderate' differently.\nRewrite instructions before collecting more labels.\nKeep pilot separate from final analysis.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.11.12",
+    "t": "18:12",
+    "type": "Messages",
+    "p": "nathanmiller",
+    "chat": [
+      [
+        "18:12",
+        0,
+        "You alive? Haven't seen you at dinner all week.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Yeah. Lab ran late yesterday.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Food tomorrow?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Sure.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.11.13",
+    "t": "17:30",
+    "type": "Calendar",
+    "title": "Dinner — Nathan",
+    "body": "Dining hall.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.11.15",
+    "t": "16:23",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "16:23",
+        0,
+        "remember how we used to go out every weekend last year",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "You did.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "HAHAHAHAHA",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "なんか最近全然行ってないね",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "行きたいのか？",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "no not really",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "i like our weekends now",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "俺も。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "今日何時に来る？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "六時頃。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "待ってるね",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.11.17",
+    "t": "10:18",
+    "type": "Mail",
+    "title": "Jotaro Kujo → Sarah Kim",
+    "body": "Subject: Revised pilot protocol\n\nI've separated the pilot annotations from the planned dataset and added examples for each noise category. The revised instructions are attached. Please let me know if the categories still seem ambiguous.\n\nThanks,\nJotaro",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.11.21",
+    "t": "16:05",
+    "type": "Notes",
+    "title": "来学期",
+    "body": "研究単位の申請。\n統計の復習。\n冬休みに論文を二本読む。全部読む必要はない。まず方法。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.11.23",
+    "t": "10:42",
+    "type": "Searches",
+    "title": "Google",
+    "body": "how to remove coffee stain from canvas backpack",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.11.24",
+    "t": "18:20",
+    "type": "Calendar",
+    "title": "Swimming",
+    "body": "Pool.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.12.02",
+    "t": "14:00",
+    "type": "Calendar",
+    "title": "Lab — end of semester",
+    "body": "Back up files; confirm spring project.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.12.02",
+    "t": "18:46",
+    "type": "Notes",
+    "title": "Backup",
+    "body": "Raw recordings unchanged.\nAnnotation files dated.\nREADME: uncertain, missing, negative.\nSend Sarah the folder location.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.12.04",
+    "t": "11:08",
+    "type": "Mail",
+    "title": "Sarah Kim",
+    "body": "Spring project\n\nThe revised proposal looks manageable. We can start with the existing recordings in January, subject to the research credit paperwork. Please don't spend your break annotating the whole dataset.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.12.04",
+    "t": "12:02",
+    "type": "Mail",
+    "title": "Jotaro Kujo → Sarah Kim",
+    "body": "Re: Spring project\n\nThank you. I'll finish the paperwork this week and leave the remaining annotations until January.\n\nBest,\nJotaro",
+    "lang": "en",
+    "role": ""
   }
 ]
