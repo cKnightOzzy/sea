@@ -1,5 +1,216 @@
 [
   {
+    "d": "2024.09.06",
+    "t": "18:17",
+    "type": "Searches",
+    "title": "Google",
+    "body": "how to remove detergent residue from black clothes",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.09.06",
+    "t": "22:38",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "22:38",
+        0,
+        "刚刚进去",
+        "zh"
+      ],
+      [
+        "",
+        0,
+        "omg",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "this is exactly what i imagined american college to be like",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "That good?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "YES",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "i love it here",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "笑",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "你在干嘛",
+        "zh"
+      ],
+      [
+        "",
+        1,
+        "Laundry.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "哈哈哈哈哈哈哈哈",
+        "zh"
+      ],
+      [
+        "",
+        0,
+        "have fun with your laundry",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Thanks.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2024.09.08",
+    "t": "10:42",
+    "type": "Notes",
+    "title": "買う",
+    "body": "洗濯ネット\n延長コード\n爪切り\nコーヒーフィルター（サイズ確認）",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.09.13",
+    "t": "20:16",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "20:16",
+        0,
+        "[照片]",
+        "zh"
+      ],
+      [
+        "",
+        0,
+        "[照片]",
+        "zh"
+      ],
+      [
+        "",
+        0,
+        "which one",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Second.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "really",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "i like the first one more",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Then wear the first one.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "but why the second one",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "It looks good on you.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "那第一件呢",
+        "zh"
+      ],
+      [
+        "",
+        1,
+        "Both look good.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "你真没用",
+        "zh"
+      ],
+      [
+        "",
+        1,
+        "……",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2024.09.14",
+    "t": "12:08",
+    "type": "Notes",
+    "title": "ななの友達の名前",
+    "body": "Anna — 同じ寮\nJulia — 昨日会った\nKatherine — 文学の授業",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.09.15",
+    "t": "09:30",
+    "type": "Calendar",
+    "title": "散歩",
+    "body": "川沿い。雨ならやめる。",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.09.15",
+    "t": "11:23",
+    "type": "Searches",
+    "title": "Google",
+    "body": "double crested cormorant wings spread drying",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2024.09.19",
     "t": "21:43",
     "type": "Messages",
@@ -199,42 +410,6 @@
     "role": ""
   },
   {
-    "d": "2024.09.06",
-    "t": "18:17",
-    "type": "Searches",
-    "title": "Google",
-    "body": "how to remove detergent residue from black clothes",
-    "lang": "en",
-    "role": ""
-  },
-  {
-    "d": "2024.09.08",
-    "t": "10:42",
-    "type": "Notes",
-    "title": "買う",
-    "body": "洗濯ネット\n延長コード\n爪切り\nコーヒーフィルター（サイズ確認）",
-    "lang": "ja",
-    "role": ""
-  },
-  {
-    "d": "2024.09.15",
-    "t": "09:30",
-    "type": "Calendar",
-    "title": "散歩",
-    "body": "川沿い。雨ならやめる。",
-    "lang": "en",
-    "role": ""
-  },
-  {
-    "d": "2024.09.15",
-    "t": "11:23",
-    "type": "Searches",
-    "title": "Google",
-    "body": "double crested cormorant wings spread drying",
-    "lang": "en",
-    "role": ""
-  },
-  {
     "d": "2024.09.26",
     "t": "23:11",
     "type": "Searches",
@@ -372,6 +547,107 @@
     "role": ""
   },
   {
+    "d": "2024.10.04",
+    "t": "23:21",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "23:21",
+        1,
+        "もう帰りたい。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "HAHAHAHA",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "how long have you been there",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "An hour.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "承太郎さん……",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "一時間だけ？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "十分だろ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "did you dance",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "No.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "did you talk to people",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Yes.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "then what have you been doing",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Talking to people.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "笑死我了",
+        "zh"
+      ]
+    ]
+  },
+  {
+    "d": "2024.10.05",
+    "t": "00:14",
+    "type": "Mail",
+    "title": "Uber",
+    "body": "Your Friday night ride\n\nTrip completed: 12:14 AM\nDestination: Campus residence hall\n\nThank you for riding with Uber.",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2024.10.06",
     "t": "19:34",
     "type": "Notes",
@@ -432,6 +708,80 @@
     "body": "Dinner with Nathan and Maya",
     "lang": "en",
     "role": ""
+  },
+  {
+    "d": "2024.10.13",
+    "t": "02:12",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "02:12",
+        0,
+        "起きてる？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "うん。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "can i call you",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Sure.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "[语音通话 18分42秒]",
+        "zh"
+      ],
+      [
+        "02:33",
+        1,
+        "水飲んで寝ろよ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "はい先生",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "おやすみ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "おやすみ〜",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "すき",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "俺も。",
+        "ja"
+      ]
+    ]
   },
   {
     "d": "2024.10.20",
@@ -574,6 +924,15 @@
     "title": "本",
     "body": "買った：海洋学の古い教科書、短編集。\n教科書の図はいいがデータが古い。",
     "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.11.01",
+    "t": "10:23",
+    "type": "Searches",
+    "title": "Google",
+    "body": "How to get glitter off clothes",
+    "lang": "en",
     "role": ""
   },
   {
@@ -898,6 +1257,104 @@
     ]
   },
   {
+    "d": "2024.11.22",
+    "t": "18:42",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "18:42",
+        0,
+        "going out with the girls tonight",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "楽しんで。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "wanna come",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "今日はいい。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "okie",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "明日会う？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "昼飯でも食うか。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "いいよ！",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "but not too early",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I wasn't planning on waking you up at eight.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "十二時",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "はいはい。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2024.11.24",
+    "t": "15:31",
+    "type": "Searches",
+    "title": "Google",
+    "body": "how long cooked rice refrigerator",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.24",
+    "t": "16:12",
+    "type": "Notes",
+    "title": "飯",
+    "body": "米炊きすぎた。冷凍する。\n次は1合。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
     "d": "2024.11.25",
     "t": "10:42",
     "type": "Mail",
@@ -953,24 +1410,6 @@
     "type": "Notes",
     "title": "夏",
     "body": "有給の募集と学内助成を別に調べる。\n締切だけでなく応募資格。",
-    "lang": "ja",
-    "role": ""
-  },
-  {
-    "d": "2024.11.24",
-    "t": "15:31",
-    "type": "Searches",
-    "title": "Google",
-    "body": "how long cooked rice refrigerator",
-    "lang": "en",
-    "role": ""
-  },
-  {
-    "d": "2024.11.24",
-    "t": "16:12",
-    "type": "Notes",
-    "title": "飯",
-    "body": "米炊きすぎた。冷凍する。\n次は1合。",
     "lang": "ja",
     "role": ""
   },
@@ -1128,6 +1567,86 @@
     "body": "Writing提出。\n化学のノートは捨てない。\n生物あと3日。",
     "lang": "ja",
     "role": ""
+  },
+  {
+    "d": "2024.12.15",
+    "t": "00:46",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "00:46",
+        0,
+        "[视频 0:14]",
+        "zh"
+      ],
+      [
+        "",
+        0,
+        "FINALLY DONE",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "お疲れ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "can you believe we survived our first semester",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Barely.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "wwww",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "i'm so happy",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "見れば分かる。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "miss you though",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "明日会えるだろ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "i knowww",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "俺も会いたい。",
+        "ja"
+      ]
+    ]
   },
   {
     "d": "2024.12.20",
@@ -1784,6 +2303,98 @@
     ]
   },
   {
+    "d": "2025.02.23",
+    "t": "14:06",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "14:06",
+        0,
+        "i have a question",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "何？",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "why are you actually decent at dancing",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "What were you expecting?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "i thought you would just stand there",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "……",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "did your mom teach you",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "昔な。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "WAIT REALLY",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "She used to put records on in the living room.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "かわいい😭",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "やめろ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "i'm asking holly for pictures",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Don't.",
+        "en"
+      ]
+    ]
+  },
+  {
     "d": "2025.02.24",
     "t": "13:05",
     "type": "Mail",
@@ -1791,6 +2402,50 @@
     "body": "Undergraduate research funding workshop\n\nThe workshop will cover summer funding, faculty sponsorship, and application materials. Students at any stage of their degree are welcome.",
     "lang": "en",
     "role": ""
+  },
+  {
+    "d": "2025.02.24",
+    "t": "20:12",
+    "type": "Messages",
+    "p": "mom",
+    "chat": [
+      [
+        "20:12",
+        1,
+        "昔リビングでよくかけてたレコード、何だったっけ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "どれ？ いっぱいあるわよ。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "母さんが踊ってたやつ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "あら、承太郎も一緒に踊ってたじゃない。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "Earth, Wind & Fire かしら。今度探してみるね。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "頼む。",
+        "ja"
+      ]
+    ]
   },
   {
     "d": "2025.02.26",
@@ -1809,6 +2464,15 @@
     "body": "推薦状は早めに頼む。\n経験を盛らない。annotationで実際にやったことを書く。\n自分で立てた問いを一つ。",
     "lang": "ja",
     "role": ""
+  },
+  {
+    "d": "2025.02.28",
+    "t": "18:00",
+    "type": "Calendar",
+    "title": "なな birthday weekend",
+    "body": "なな birthday weekend",
+    "lang": "en",
+    "role": "个人"
   },
   {
     "d": "2025.03.01",
@@ -2179,6 +2843,74 @@
     "body": "後輪確認。",
     "lang": "en",
     "role": ""
+  },
+  {
+    "d": "2025.04.19",
+    "t": "11:53",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "11:53",
+        0,
+        "昨日楽しかったね",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "ああ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "你居然没有提前走",
+        "zh"
+      ],
+      [
+        "",
+        1,
+        "The music was better this time.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "so you admit you had fun",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I never said I couldn't have fun at parties.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "また行こうね",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "来月な。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "哈哈哈哈哈哈哈哈哈",
+        "zh"
+      ],
+      [
+        "",
+        1,
+        "笑うな。",
+        "ja"
+      ]
+    ]
   },
   {
     "d": "2025.04.21",
