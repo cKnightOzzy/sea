@@ -3320,15 +3320,6 @@
     ]
   },
   {
-    "d": "2025.09.05",
-    "t": "18:30",
-    "type": "Calendar",
-    "title": "ななの家",
-    "body": "泊まり。翌朝買い物。",
-    "lang": "ja",
-    "role": ""
-  },
-  {
     "d": "2025.09.06",
     "t": "10:24",
     "type": "Mail",
@@ -3343,15 +3334,6 @@
     "type": "Calendar",
     "title": "買い出し",
     "body": "ななと。",
-    "lang": "ja",
-    "role": ""
-  },
-  {
-    "d": "2025.09.06",
-    "t": "15:36",
-    "type": "Notes",
-    "title": "ななの家",
-    "body": "歯ブラシ置いてきた。\n次は充電器も。",
     "lang": "ja",
     "role": ""
   },
@@ -3386,6 +3368,15 @@
         "ja"
       ]
     ]
+  },
+  {
+    "d": "2025.09.08",
+    "t": "10:16",
+    "type": "Mail",
+    "title": "Property Management",
+    "body": "Subject: Maintenance Request #1048\n\nYour maintenance request regarding the bedroom window has been received. A technician will visit on Wednesday between 10 AM and 2 PM.",
+    "lang": "en",
+    "role": ""
   },
   {
     "d": "2025.09.08",
@@ -3460,6 +3451,51 @@
     "role": ""
   },
   {
+    "d": "2025.09.10",
+    "t": "21:04",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Toyota Corolla hatchback used Boston",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.09.10",
+    "t": "21:18",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Mazda 3 hatchback rear cargo space",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.09.10",
+    "t": "21:32",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Massachusetts car insurance under 21",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.09.10",
+    "t": "21:46",
+    "type": "Searches",
+    "title": "Google",
+    "body": "international driving permit Massachusetts resident",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.09.10",
+    "t": "22:03",
+    "type": "Searches",
+    "title": "Google",
+    "body": "apartment parking snow removal Boston",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2025.09.11",
     "t": "16:08",
     "type": "Messages",
@@ -3488,6 +3524,56 @@
         0,
         "Thanks. Keep the original labels in a separate column.",
         "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.09.12",
+    "t": "16:38",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "16:38",
+        1,
+        "今スーパーにいる。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "バター、どれ？",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "the french one",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "[写真]",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "左の！",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "二つ買って",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "了解。",
+        "ja"
       ]
     ]
   },
@@ -3543,15 +3629,6 @@
   },
   {
     "d": "2025.09.12",
-    "t": "18:30",
-    "type": "Calendar",
-    "title": "なな泊まり",
-    "body": "夕飯は家で。",
-    "lang": "ja",
-    "role": ""
-  },
-  {
-    "d": "2025.09.12",
     "t": "21:07",
     "type": "Searches",
     "title": "Google",
@@ -3579,10 +3656,28 @@
   },
   {
     "d": "2025.09.13",
+    "t": "14:28",
+    "type": "Notes",
+    "title": "車",
+    "body": "購入費\n保険\n駐車場\nガソリン\n点検・税金\n\n平日はほぼ使わない。\n大学まで徒歩9分。\n研究室まで徒歩12分。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.09.13",
     "t": "16:18",
     "type": "Searches",
     "title": "Google",
     "body": "how to sharpen kitchen knife whetstone beginner",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.09.14",
+    "t": "19:26",
+    "type": "Searches",
+    "title": "Google",
+    "body": "how to remove turmeric stains from white countertop",
     "lang": "en",
     "role": ""
   },
@@ -3596,72 +3691,22 @@
     "role": ""
   },
   {
-    "d": "2025.09.15",
-    "t": "20:32",
-    "type": "Messages",
-    "p": "nana",
-    "chat": [
-      [
-        "20:32",
-        1,
-        "I was looking at cars.",
-        "en"
-      ],
-      [
-        "",
-        0,
-        "え 買うの？",
-        "ja"
-      ],
-      [
-        "",
-        1,
-        "Probably not.",
-        "en"
-      ],
-      [
-        "",
-        0,
-        "why were you looking then",
-        "en"
-      ],
-      [
-        "",
-        1,
-        "Groceries. Getting to field sites. Seeing you.",
-        "en"
-      ],
-      [
-        "",
-        0,
-        "we can take the train",
-        "en"
-      ],
-      [
-        "",
-        1,
-        "Yeah. I'd be paying for it to sit outside most of the week.",
-        "en"
-      ],
-      [
-        "",
-        0,
-        "and snow",
-        "en"
-      ],
-      [
-        "",
-        1,
-        "Exactly.",
-        "en"
-      ],
-      [
-        "",
-        0,
-        "じゃいらないね",
-        "ja"
-      ]
-    ]
+    "d": "2025.09.14",
+    "t": "20:36",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Zipcar student membership",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.09.14",
+    "t": "20:48",
+    "type": "Searches",
+    "title": "Google",
+    "body": "MBTA weekend commuter rail pass",
+    "lang": "en",
+    "role": ""
   },
   {
     "d": "2025.09.16",
@@ -3705,6 +3750,24 @@
     "role": ""
   },
   {
+    "d": "2025.09.17",
+    "t": "23:18",
+    "type": "Searches",
+    "title": "Google",
+    "body": "refrigerator humming noise normal",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.09.17",
+    "t": "23:26",
+    "type": "Searches",
+    "title": "Google",
+    "body": "refrigerator compressor noise at night",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2025.09.18",
     "t": "15:00",
     "type": "Calendar",
@@ -3720,6 +3783,15 @@
     "title": "Seminar",
     "body": "The speaker showed the tracks of three animals from the same population. Completely different routes.\nI had assumed the mean route would be representative. It wasn't.\nRead about individual variation.",
     "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.09.19",
+    "t": "12:06",
+    "type": "Notes",
+    "title": "買い物",
+    "body": "卵\n牛乳\n無塩バター\nレモン\nキッチンペーパー\n45L ゴミ袋",
+    "lang": "ja",
     "role": ""
   },
   {
@@ -3835,6 +3907,148 @@
     ]
   },
   {
+    "d": "2025.09.21",
+    "t": "21:46",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "21:46",
+        0,
+        "did you take my tupperware",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "冷蔵庫にある。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "ok don't microwave the lid",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "わかった。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.09.23",
+    "t": "22:06",
+    "type": "Searches",
+    "title": "Google",
+    "body": "marine mammal population abundance estimation",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.09.23",
+    "t": "22:18",
+    "type": "Searches",
+    "title": "Google",
+    "body": "distance sampling detection function",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.09.23",
+    "t": "22:43",
+    "type": "Searches",
+    "title": "Google",
+    "body": "detection probability mathematical explanation",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.09.23",
+    "t": "23:12",
+    "type": "Searches",
+    "title": "Google",
+    "body": "likelihood function explained",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.09.24",
+    "t": "00:16",
+    "type": "Searches",
+    "title": "Google",
+    "body": "likelihood vs probability",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.09.24",
+    "t": "00:42",
+    "type": "Notes",
+    "title": "統計",
+    "body": "尤度。\nわかったつもりになっているだけかもしれない。\n明日もう一度。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.09.24",
+    "t": "18:42",
+    "type": "Messages",
+    "p": "mom",
+    "chat": [
+      [
+        "18:42",
+        0,
+        "ちゃんとご飯食べてる？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "食ってる。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "お部屋の写真送ってよ。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "[写真]",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "カーテンまだ買ってないの！？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "今週買う。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "もう一ヶ月経つじゃない。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "わかってる。",
+        "ja"
+      ]
+    ]
+  },
+  {
     "d": "2025.09.24",
     "t": "19:16",
     "type": "Messages",
@@ -3873,12 +4087,12 @@
     ]
   },
   {
-    "d": "2025.09.26",
-    "t": "18:30",
-    "type": "Calendar",
-    "title": "ななの家",
-    "body": "泊まり。",
-    "lang": "ja",
+    "d": "2025.09.25",
+    "t": "10:16",
+    "type": "Mail",
+    "title": "Jotaro Kujo → Statistics Professor",
+    "body": "Dear Professor,\n\nI've been reading a paper that uses a detection function to estimate animal abundance. I understand why the probability of detection decreases with distance, but I'm having trouble understanding how the parameters of the function are estimated.\n\nWould it be appropriate to bring the paper to your office hours?\n\nBest,\nJotaro Kujo",
+    "lang": "en",
     "role": ""
   },
   {
@@ -3900,15 +4114,6 @@
     "role": ""
   },
   {
-    "d": "2025.09.28",
-    "t": "15:06",
-    "type": "Notes",
-    "title": "包丁",
-    "body": "手伝おうとしたら台所から追い出された。\n皿洗いは任された。",
-    "lang": "ja",
-    "role": ""
-  },
-  {
     "d": "2025.10.01",
     "t": "12:18",
     "type": "Mail",
@@ -3923,6 +4128,15 @@
     "type": "Mail",
     "title": "Sarah Kim",
     "body": "Re: Annotation comparison\n\nYes, that's a sensible check. Select the subset without looking at the existing labels and keep the uncertain category. Let's discuss how to report agreement on Tuesday.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.10.02",
+    "t": "22:08",
+    "type": "Searches",
+    "title": "Google",
+    "body": "blackout curtains 84 inch navy",
     "lang": "en",
     "role": ""
   },
@@ -3998,6 +4212,42 @@
     "role": ""
   },
   {
+    "d": "2025.10.04",
+    "t": "17:12",
+    "type": "Searches",
+    "title": "Google",
+    "body": "reusable grocery bag reinforced handles",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.10.05",
+    "t": "08:16",
+    "type": "Searches",
+    "title": "Google",
+    "body": "octopus sleep active sleep chromatophores",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.10.05",
+    "t": "08:29",
+    "type": "Searches",
+    "title": "Google",
+    "body": "do octopuses dream evidence",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.10.05",
+    "t": "08:42",
+    "type": "Searches",
+    "title": "Google",
+    "body": "cephalopod sleep neural activity",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2025.10.05",
     "t": "19:18",
     "type": "Notes",
@@ -4014,6 +4264,71 @@
     "body": "Annotation agreement; bring confusion table.",
     "lang": "en",
     "role": ""
+  },
+  {
+    "d": "2025.10.07",
+    "t": "21:16",
+    "type": "Searches",
+    "title": "Google",
+    "body": "difference between bread flour and all purpose flour",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.10.08",
+    "t": "16:24",
+    "type": "Messages",
+    "p": "sarahkim",
+    "chat": [
+      [
+        "16:24",
+        0,
+        "Are you still in the lab?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Yeah.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Can you check if I left my notebook next to the monitor?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Black one?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "YES",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "It's here.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "You're a lifesaver",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I'll leave it in your drawer.",
+        "en"
+      ]
+    ]
   },
   {
     "d": "2025.10.08",
@@ -4173,6 +4488,56 @@
     ]
   },
   {
+    "d": "2025.10.12",
+    "t": "22:36",
+    "type": "Messages",
+    "p": "kakyoin",
+    "chat": [
+      [
+        "22:36",
+        0,
+        "[リンク]",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "これ好きそう。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "見た。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "早いな。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "昨日読んだ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "君に何か新しい情報を教えるのは難しいね。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "笑",
+        "ja"
+      ]
+    ]
+  },
+  {
     "d": "2025.10.13",
     "t": "16:40",
     "type": "Searches",
@@ -4188,6 +4553,15 @@
     "title": "仮説",
     "body": "船舶騒音と発声の関係。\n録音から言える範囲を先に決める。\n行動変化を主張するには別の観測が要る。",
     "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.10.16",
+    "t": "09:32",
+    "type": "Mail",
+    "title": "Electricity — Monthly Statement Available",
+    "body": "Your October electricity statement is now available.",
+    "lang": "en",
     "role": ""
   },
   {
@@ -4241,15 +4615,6 @@
     ]
   },
   {
-    "d": "2025.10.17",
-    "t": "18:30",
-    "type": "Calendar",
-    "title": "なな泊まり",
-    "body": "各自課題。",
-    "lang": "ja",
-    "role": ""
-  },
-  {
     "d": "2025.10.18",
     "t": "09:42",
     "type": "Searches",
@@ -4259,11 +4624,38 @@
     "role": ""
   },
   {
+    "d": "2025.10.19",
+    "t": "15:26",
+    "type": "Searches",
+    "title": "Google",
+    "body": "oldest known Greenland shark age estimation",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.10.19",
+    "t": "15:34",
+    "type": "Searches",
+    "title": "Google",
+    "body": "radiocarbon dating eye lens nucleus sharks",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2025.10.20",
     "t": "11:32",
     "type": "Mail",
     "title": "Jotaro Kujo → Faculty advising",
     "body": "Subject: Independent research credit\n\nI'm interested in developing a small project on the reliability of acoustic annotations next semester. Would it be possible to discuss the requirements for undergraduate research credit during office hours?\n\nI am not looking to collect new field data at this stage.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.10.21",
+    "t": "12:18",
+    "type": "Mail",
+    "title": "Marine Biology Research Group",
+    "body": "Lab lunch this Thursday\n\nWe'll be ordering pizza after the weekly meeting. Please let us know about any dietary restrictions.",
     "lang": "en",
     "role": ""
   },
@@ -4282,6 +4674,15 @@
     "type": "Notes",
     "title": "Office hours",
     "body": "Start with a question that can actually be answered using the recordings we have.\nA methods project is still a project.\nNeed a short proposal before registration.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.10.23",
+    "t": "12:42",
+    "type": "Searches",
+    "title": "Google",
+    "body": "where to buy vanilla beans Boston",
     "lang": "en",
     "role": ""
   },
@@ -4392,6 +4793,24 @@
     ]
   },
   {
+    "d": "2025.10.28",
+    "t": "22:14",
+    "type": "Searches",
+    "title": "Google",
+    "body": "marine biology PhD programs animal behavior quantitative ecology",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.10.30",
+    "t": "22:14",
+    "type": "Notes",
+    "title": "論文",
+    "body": "結果と考察を分けて読む。\n図から言えることと著者の解釈を混同しない。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
     "d": "2025.11.01",
     "t": "11:00",
     "type": "Calendar",
@@ -4439,6 +4858,51 @@
     ]
   },
   {
+    "d": "2025.11.02",
+    "t": "23:06",
+    "type": "Searches",
+    "title": "Google",
+    "body": "whale fall ecosystem succession",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.11.02",
+    "t": "23:24",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Osedax bone eating worms",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.11.02",
+    "t": "23:38",
+    "type": "Searches",
+    "title": "Google",
+    "body": "whale fall deep sea footage",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.11.03",
+    "t": "14:16",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Le Creuset Dutch oven 22 cm",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.11.03",
+    "t": "14:24",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Staub cocotte 22 cm weight",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2025.11.03",
     "t": "19:42",
     "type": "Searches",
@@ -4455,6 +4919,50 @@
     "body": "Pilot subset and reviewer instructions.",
     "lang": "en",
     "role": ""
+  },
+  {
+    "d": "2025.11.04",
+    "t": "19:16",
+    "type": "Messages",
+    "p": "mayapatel",
+    "chat": [
+      [
+        "19:16",
+        0,
+        "Did you finish question 6?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Yeah, but I'm not sure about the last part.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "I got a negative value",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Send me what you did.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "[Photo]",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Wait. I think mine is wrong.",
+        "en"
+      ]
+    ]
   },
   {
     "d": "2025.11.04",
@@ -4507,71 +5015,39 @@
     ]
   },
   {
+    "d": "2025.11.12",
+    "t": "21:48",
+    "type": "Notes",
+    "title": "明日",
+    "body": "9:00 Lecture\n11:30 Office hours\n14:00 Lab\n洗濯\n牛乳買う",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.11.12",
+    "t": "22:38",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Bill Evans Peace Piece",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.11.13",
+    "t": "00:12",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Boston first snowfall average date",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2025.11.13",
     "t": "17:30",
     "type": "Calendar",
     "title": "Dinner — Nathan",
     "body": "Dining hall.",
     "lang": "en",
-    "role": ""
-  },
-  {
-    "d": "2025.11.14",
-    "t": "17:32",
-    "type": "Messages",
-    "p": "nana",
-    "chat": [
-      [
-        "17:32",
-        1,
-        "玉ねぎ切っとく？",
-        "ja"
-      ],
-      [
-        "",
-        0,
-        "no!!",
-        "en"
-      ],
-      [
-        "",
-        0,
-        "i wanna do it",
-        "en"
-      ],
-      [
-        "",
-        1,
-        "じゃ何すればいい？",
-        "ja"
-      ],
-      [
-        "",
-        0,
-        "nothing",
-        "en"
-      ],
-      [
-        "",
-        0,
-        "just come and sit in the kitchen",
-        "en"
-      ],
-      [
-        "",
-        1,
-        "了解。",
-        "ja"
-      ]
-    ]
-  },
-  {
-    "d": "2025.11.14",
-    "t": "18:00",
-    "type": "Calendar",
-    "title": "ななの家",
-    "body": "泊まり。",
-    "lang": "ja",
     "role": ""
   },
   {
@@ -4649,20 +5125,29 @@
     ]
   },
   {
-    "d": "2025.11.16",
-    "t": "18:24",
-    "type": "Notes",
-    "title": "日曜",
-    "body": "夕飯持たされた。\n明日の昼に食べる。",
-    "lang": "ja",
-    "role": ""
-  },
-  {
     "d": "2025.11.17",
     "t": "10:18",
     "type": "Mail",
     "title": "Jotaro Kujo → Sarah Kim",
     "body": "Subject: Revised pilot protocol\n\nI've separated the pilot annotations from the planned dataset and added examples for each noise category. The revised instructions are attached. Please let me know if the categories still seem ambiguous.\n\nThanks,\nJotaro",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.11.17",
+    "t": "23:08",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Rainer Maria Rilke Letters to a Young Poet English translation",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.11.18",
+    "t": "20:06",
+    "type": "Searches",
+    "title": "Google",
+    "body": "marine bioacoustics graduate research labs",
     "lang": "en",
     "role": ""
   },
@@ -4694,49 +5179,88 @@
     "role": ""
   },
   {
-    "d": "2025.11.23",
-    "t": "15:46",
-    "type": "Messages",
-    "p": "nana",
-    "chat": [
-      [
-        "15:46",
-        0,
-        "i think grocery shopping is my favorite part of the week",
-        "en"
-      ],
-      [
-        "",
-        1,
-        "買いすぎるけどな。",
-        "ja"
-      ],
-      [
-        "",
-        0,
-        "you carry everything anyway",
-        "en"
-      ],
-      [
-        "",
-        1,
-        "だから言ってる。",
-        "ja"
-      ],
-      [
-        "",
-        0,
-        "www",
-        "en"
-      ]
-    ]
-  },
-  {
     "d": "2025.11.24",
     "t": "18:20",
     "type": "Calendar",
     "title": "Swimming",
     "body": "Pool.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.11.24",
+    "t": "20:16",
+    "type": "Messages",
+    "p": "kakyoin",
+    "chat": [
+      [
+        "20:16",
+        0,
+        "年末帰ってくる？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "帰る予定。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "じゃあ飯でも行こうか。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "いいぜ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "久しぶりにゲームもしたいね。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "まだやってんのか。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "君がやらなくなっただけだよ。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.11.25",
+    "t": "21:14",
+    "type": "Searches",
+    "title": "Google",
+    "body": "neck stiffness after microscope work",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.11.26",
+    "t": "12:18",
+    "type": "Mail",
+    "title": "University Library",
+    "body": "Interlibrary loan request available\n\nYour requested article is now available through the library portal.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.11.28",
+    "t": "10:16",
+    "type": "Mail",
+    "title": "Bookstore — Order Confirmation",
+    "body": "Letters to a Young Poet\nQuantity: 1",
     "lang": "en",
     "role": ""
   },
@@ -4747,6 +5271,15 @@
     "title": "スーパー",
     "body": "試験前の買い出し。",
     "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.12.01",
+    "t": "18:16",
+    "type": "Searches",
+    "title": "Google",
+    "body": "winter boots waterproof sole ice",
+    "lang": "en",
     "role": ""
   },
   {
@@ -4787,44 +5320,47 @@
   },
   {
     "d": "2025.12.05",
-    "t": "17:42",
+    "t": "16:28",
     "type": "Messages",
     "p": "nana",
     "chat": [
       [
-        "17:42",
+        "16:28",
         0,
-        "can i stay over tonight",
-        "en"
+        "外めっちゃ寒い",
+        "ja"
       ],
       [
         "",
         1,
-        "もちろん。",
+        "今どこ？",
         "ja"
       ],
       [
         "",
         0,
-        "i'll bring my laptop and food",
-        "en"
+        "駅",
+        "ja"
       ],
       [
         "",
         1,
-        "机空けとく。",
+        "迎えに行く。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "不用啦",
+        "zh"
+      ],
+      [
+        "",
+        0,
+        "もうすぐ着く",
         "ja"
       ]
     ]
-  },
-  {
-    "d": "2025.12.05",
-    "t": "18:30",
-    "type": "Calendar",
-    "title": "なな泊まり",
-    "body": "試験勉強。",
-    "lang": "ja",
-    "role": ""
   },
   {
     "d": "2025.12.06",
@@ -4834,5 +5370,58 @@
     "body": "コーヒー\n卵\nパン\nみかん\nななの好きなヨーグルト",
     "lang": "ja",
     "role": ""
+  },
+  {
+    "d": "2025.12.06",
+    "t": "11:42",
+    "type": "Searches",
+    "title": "Google",
+    "body": "supermarket opening hours",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.12.07",
+    "t": "20:36",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "20:36",
+        1,
+        "着いた？",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "うん",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "你围巾在我这里",
+        "zh"
+      ],
+      [
+        "",
+        1,
+        "来週でいい。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "おやすみ",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "おやすみ。",
+        "ja"
+      ]
+    ]
   }
 ]
