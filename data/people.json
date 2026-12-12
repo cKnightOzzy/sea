@@ -190,5 +190,47 @@
     "Family",
     "en",
     "外公"
+  ],
+  "danielmercer": [
+    "Daniel Mercer",
+    "Friends",
+    "en",
+    "大学好友"
+  ],
+  "mayasrinivasan": [
+    "Maya Srinivasan",
+    "Academic",
+    "en",
+    "数量生态学研究者"
+  ],
+  "thomasbennett": [
+    "Thomas Bennett",
+    "Academic",
+    "en",
+    "博士导师"
+  ],
+  "lucasferreira": [
+    "Lucas Ferreira",
+    "Friends",
+    "en",
+    "博士同门"
+  ],
+  "tanakakeiko": [
+    "田中恵子",
+    "Academic",
+    "ja",
+    "科研技术员"
+  ],
+  "elenarossi": [
+    "Elena Rossi",
+    "Colleagues",
+    "en",
+    "同事"
+  ],
+  "noahpark": [
+    "Noah Park",
+    "Students",
+    "en",
+    "博士生"
   ]
 }
