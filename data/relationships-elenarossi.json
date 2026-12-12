@@ -160,6 +160,62 @@
     ]
   },
   {
+    "d": "2036.07.11",
+    "t": "14:06",
+    "type": "Messages",
+    "p": "elenarossi",
+    "chat": [
+      [
+        "14:06",
+        0,
+        "Is Nana home?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "No.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Do you know where she bought those plates?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Which plates?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "The blue ones we used last Saturday",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "We have about four sets of blue plates.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "You're useless",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Ask her.",
+        "en"
+      ]
+    ]
+  },
+  {
     "d": "2036.08.13",
     "t": "11:26",
     "type": "Messages",
@@ -395,6 +451,44 @@
         "",
         1,
         "Yes. Send the slides when you can.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2042.11.23",
+    "t": "16:22",
+    "type": "Messages",
+    "p": "elenarossi",
+    "chat": [
+      [
+        "16:22",
+        0,
+        "We're doing Thanksgiving at ours again. Seven-ish. Bring nothing.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I'll bring wine.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Fine but not six bottles like last time",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "There were twelve people.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Three of them were children Jotaro",
         "en"
       ]
     ]
