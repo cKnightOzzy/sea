@@ -256,6 +256,15 @@
     ]
   },
   {
+    "d": "2036.09.22",
+    "t": "09:14",
+    "type": "Mail",
+    "title": "Maya's contact",
+    "body": "Could you send me Maya's university email? I'd like to ask her about a spatial model for the coastal monitoring project.\nThanks.",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2037.01.29",
     "t": "18:28",
     "type": "Messages",
@@ -291,6 +300,44 @@
         "",
         1,
         "That's a difficult one.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2037.04.19",
+    "t": "12:06",
+    "type": "Messages",
+    "p": "elenarossi",
+    "chat": [
+      [
+        "12:06",
+        0,
+        "Maya's coming in June for our workshop.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Your workshop?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "The spatial ecology one.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Didn't know you were organising that together.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "We've been working on it since October lol",
         "en"
       ]
     ]
@@ -334,6 +381,15 @@
         "en"
       ]
     ]
+  },
+  {
+    "d": "2039.03.28",
+    "t": "08:52",
+    "type": "Mail",
+    "title": "Sent — Elena Rossi, Maya Srinivasan",
+    "body": "Just saw the paper.\nCongratulations to both of you.\nJotaro",
+    "lang": "en",
+    "role": ""
   },
   {
     "d": "2039.10.10",
@@ -549,6 +605,26 @@
         "",
         1,
         "Understood.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2046.02.19",
+    "t": "17:21",
+    "type": "Messages",
+    "p": "elenarossi",
+    "chat": [
+      [
+        "17:21",
+        0,
+        "Found this while clearing out my phone. [Photo: Elena and Nana at an outdoor market] Thought you might want it",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Thanks. I haven't seen that one before.",
         "en"
       ]
     ]
