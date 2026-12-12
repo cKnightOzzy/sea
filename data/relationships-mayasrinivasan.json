@@ -380,6 +380,74 @@
     ]
   },
   {
+    "d": "2033.06.08",
+    "t": "18:24",
+    "type": "Messages",
+    "p": "mayasrinivasan",
+    "chat": [
+      [
+        "18:24",
+        0,
+        "[Photo: Engagement ring]",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Congratulations.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "That's all??",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "What else am I supposed to say?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Tell Nana please. She's going to give me a much better reaction.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "She's at work.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Fine I'll text her myself",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2033.06.19",
+    "t": "12:00",
+    "type": "Mail",
+    "title": "Maya & Priya — Wedding invitation",
+    "body": "Jotaro and Nana,\nWe're keeping the ceremony fairly small. No departmental obligations, no conference acquaintances, just people we actually want there.\nWe'd love for you both to come.\nFormal details are attached.\nMaya",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2033.06.20",
+    "t": "12:00",
+    "type": "Searches",
+    "title": "Wedding",
+    "body": "Indian wedding guest dress code\n gift etiquette Indian American wedding\n direct flights to Chicago September",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2033.08.20",
     "t": "13:02",
     "type": "Messages",
