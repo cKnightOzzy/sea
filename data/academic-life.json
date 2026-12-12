@@ -1866,6 +1866,38 @@
     "role": ""
   },
   {
+    "d": "2028.09.18",
+    "t": "20:24",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "20:24",
+        0,
+        "新しい研究室どう？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "データが多い。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "いいことじゃないの？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "整理されてればな。",
+        "ja"
+      ]
+    ]
+  },
+  {
     "d": "2028.09.20",
     "t": "22:18",
     "type": "Notes",
@@ -1992,6 +2024,15 @@
     "role": ""
   },
   {
+    "d": "2029.02.12",
+    "t": "21:36",
+    "type": "Searches",
+    "title": "Google",
+    "body": "hydrophone cable strain relief saltwater",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2029.02.19",
     "t": "14:00",
     "type": "Calendar",
@@ -1999,6 +2040,38 @@
     "body": "Technician present; record timing drift.",
     "lang": "en",
     "role": ""
+  },
+  {
+    "d": "2029.02.20",
+    "t": "20:24",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "20:24",
+        0,
+        "何時に帰る？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "まだ機材のテスト中。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "ご飯どうする？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "先に食べててくれ。",
+        "ja"
+      ]
+    ]
   },
   {
     "d": "2029.02.20",
@@ -2092,6 +2165,44 @@
   },
   {
     "d": "2029.06.14",
+    "t": "20:24",
+    "type": "Messages",
+    "p": "mom",
+    "chat": [
+      [
+        "20:24",
+        0,
+        "海に出てるの？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "今日はもう戻った。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "日焼け止め塗ってる？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "塗ってる。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "首もよ！",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2029.06.14",
     "t": "22:18",
     "type": "Notes",
     "title": "調査",
@@ -2124,6 +2235,15 @@
     "title": "Field log",
     "body": "時刻同期がずれていた区間は除外。欠測の理由を残す。",
     "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2029.07.20",
+    "t": "21:36",
+    "type": "Searches",
+    "title": "Google",
+    "body": "clock drift correction acoustic recorder validation",
+    "lang": "en",
     "role": ""
   },
   {
@@ -2206,6 +2326,50 @@
     "body": "Research proposal and oral examination.",
     "lang": "en",
     "role": ""
+  },
+  {
+    "d": "2029.10.18",
+    "t": "20:24",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "20:24",
+        1,
+        "終わった。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "どうだった？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "通った。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "よかった！！",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "今日外で食べようよ",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "いいな。",
+        "ja"
+      ]
+    ]
   },
   {
     "d": "2029.10.21",
@@ -2325,6 +2489,50 @@
     "role": ""
   },
   {
+    "d": "2030.04.09",
+    "t": "20:24",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "20:24",
+        0,
+        "今日機嫌悪いね",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "論文の返事が来た。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "だめだったの？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "修正。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "直せばいいんでしょ？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "まあな。",
+        "ja"
+      ]
+    ]
+  },
+  {
     "d": "2030.04.10",
     "t": "00:16",
     "type": "Searches",
@@ -2370,6 +2578,15 @@
     "role": ""
   },
   {
+    "d": "2030.04.18",
+    "t": "21:36",
+    "type": "Searches",
+    "title": "Google",
+    "body": "dyadic mixed model crossed random effects",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2030.04.22",
     "t": "22:18",
     "type": "Notes",
@@ -2386,6 +2603,38 @@
     "body": "The effect remains positive but the interval is wider. In travelling groups the estimate is close to zero. I have removed the general claim from the abstract.",
     "lang": "en",
     "role": ""
+  },
+  {
+    "d": "2030.05.06",
+    "t": "20:24",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "20:24",
+        1,
+        "解析やり直したら結果が変わった。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "悪いこと？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "別に。最初の結果より信用できる。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "じゃあよかったじゃん",
+        "ja"
+      ]
+    ]
   },
   {
     "d": "2030.05.09",
@@ -2415,6 +2664,15 @@
     "role": ""
   },
   {
+    "d": "2030.06.19",
+    "t": "21:36",
+    "type": "Searches",
+    "title": "Google",
+    "body": "response to reviewers line numbering word",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2030.06.22",
     "t": "10:35",
     "type": "Mail",
@@ -2440,6 +2698,38 @@
     "body": "Approved. One typo in the supplementary table, otherwise ready.",
     "lang": "en",
     "role": ""
+  },
+  {
+    "d": "2030.07.14",
+    "t": "20:24",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "20:24",
+        0,
+        "まだ起きてるの",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "あと表一つ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "昨日も表一つって言ってた",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "昨日とは違う表だ。",
+        "ja"
+      ]
+    ]
   },
   {
     "d": "2030.07.15",
@@ -2676,6 +2966,15 @@
     "role": ""
   },
   {
+    "d": "2031.05.10",
+    "t": "21:36",
+    "type": "Searches",
+    "title": "Google",
+    "body": "conference poster tube carry on",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2031.05.18",
     "t": "14:00",
     "type": "Calendar",
@@ -2683,6 +2982,44 @@
     "body": "Acoustic communication and social association.",
     "lang": "en",
     "role": ""
+  },
+  {
+    "d": "2031.05.18",
+    "t": "20:24",
+    "type": "Messages",
+    "p": "mom",
+    "chat": [
+      [
+        "20:24",
+        0,
+        "発表の写真ある？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "誰か撮ってたと思う。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "スーツ着たの？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "着た。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "見たい！",
+        "ja"
+      ]
+    ]
   },
   {
     "d": "2031.05.20",
@@ -2764,6 +3101,44 @@
     "body": "2018年の写真と照合。背びれの傷が増えた。今日の記録は現地チームの確認待ち。",
     "lang": "ja",
     "role": ""
+  },
+  {
+    "d": "2031.07.20",
+    "t": "20:24",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "20:24",
+        1,
+        "[写真]",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "これ前に言ってたイルカ？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "そう。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "まだいるんだね",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "仔もいる。",
+        "ja"
+      ]
+    ]
   },
   {
     "d": "2031.08.23",
@@ -2910,6 +3285,47 @@
     "role": ""
   },
   {
+    "d": "2032.04.25",
+    "t": "21:36",
+    "type": "Searches",
+    "title": "Google",
+    "body": "dissertation defense presentation aspect ratio",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2032.04.28",
+    "t": "20:24",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "20:24",
+        0,
+        "答弁の練習聞こうか？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "専門用語ばっかりだぞ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "私に分かるように説明してみてよ",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "じゃあ後で頼む。",
+        "ja"
+      ]
+    ]
+  },
+  {
     "d": "2032.05.04",
     "t": "14:00",
     "type": "Calendar",
@@ -2949,6 +3365,38 @@
         "",
         0,
         "今日はいいじゃない。おじいちゃんも待ってるわよ。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2032.05.14",
+    "t": "20:24",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "20:24",
+        0,
+        "今日くらい休んだら？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "修正箇所だけ確認してる。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "パソコン閉じて",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "はいはい。",
         "ja"
       ]
     ]
@@ -3170,12 +3618,59 @@
     "role": ""
   },
   {
+    "d": "2033.07.25",
+    "t": "20:24",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "20:24",
+        0,
+        "助成金どうだった？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "落ちた。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "そっか。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "次の締切までに直す。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "今日は美味しいもの食べよう",
+        "ja"
+      ]
+    ]
+  },
+  {
     "d": "2033.07.26",
     "t": "22:18",
     "type": "Notes",
     "title": "不採択",
     "body": "機材の違いを甘く見た。共同研究先と校正手順を作る。次回に出す。",
     "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2033.07.27",
+    "t": "21:36",
+    "type": "Searches",
+    "title": "Google",
+    "body": "grant resubmission reviewer comments cross site calibration",
+    "lang": "en",
     "role": ""
   },
   {
@@ -3267,6 +3762,38 @@
     "body": "We would like to invite you for a two-day visit in January. Please prepare a research talk and a short teaching demonstration.",
     "lang": "en",
     "role": ""
+  },
+  {
+    "d": "2033.12.06",
+    "t": "20:24",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "20:24",
+        1,
+        "1月に面接で二日留守にする。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "何日？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "18と19。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "カレンダー入れといてね",
+        "ja"
+      ]
+    ]
   },
   {
     "d": "2033.12.08",
@@ -3388,6 +3915,47 @@
     "role": ""
   },
   {
+    "d": "2034.03.14",
+    "t": "20:24",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "20:24",
+        0,
+        "まだ返事してないの？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "条件を詰めてる。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "給料？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "それより研究室の人件費。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2034.03.15",
+    "t": "21:36",
+    "type": "Searches",
+    "title": "Google",
+    "body": "faculty startup funds technician salary fringe benefits",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2034.03.19",
     "t": "10:35",
     "type": "Mail",
@@ -3460,6 +4028,47 @@
     "role": ""
   },
   {
+    "d": "2034.08.20",
+    "t": "20:24",
+    "type": "Messages",
+    "p": "mom",
+    "chat": [
+      [
+        "20:24",
+        0,
+        "研究室の写真見せて！",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "[写真]",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "何もないじゃない",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "昨日入ったばかりだ。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2034.08.21",
+    "t": "21:36",
+    "type": "Searches",
+    "title": "Google",
+    "body": "label printer waterproof laboratory equipment",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2034.08.22",
     "t": "22:18",
     "type": "Notes",
@@ -3474,6 +4083,15 @@
     "type": "Mail",
     "title": "SPW Foundation — Research partnership",
     "body": "We can consider support for long-term monitoring and student fellowships through the standard institutional review process. Please route the proposal through your university's sponsored research office.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2034.09.01",
+    "t": "21:36",
+    "type": "Searches",
+    "title": "Google",
+    "body": "marine mammal skeleton teaching specimens",
     "lang": "en",
     "role": ""
   },
@@ -3494,6 +4112,38 @@
     "body": "質問が少なかった。次回は具体例から入る。鯨類の呼吸と潜水。",
     "lang": "ja",
     "role": ""
+  },
+  {
+    "d": "2034.09.04",
+    "t": "20:24",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "20:24",
+        0,
+        "初授業どうだった？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "静かだった。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "怖かったんじゃない？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "……",
+        "ja"
+      ]
+    ]
   },
   {
     "d": "2034.09.12",
@@ -3586,6 +4236,15 @@
     "role": ""
   },
   {
+    "d": "2035.02.12",
+    "t": "21:36",
+    "type": "Searches",
+    "title": "Google",
+    "body": "dolphin dorsal fin healed injury photo identification",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2035.03.10",
     "t": "10:35",
     "type": "Mail",
@@ -3647,6 +4306,38 @@
     "body": "Agreed. Cancel the charter rather than attempting a temporary repair at sea.",
     "lang": "en",
     "role": ""
+  },
+  {
+    "d": "2035.07.19",
+    "t": "20:24",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "20:24",
+        1,
+        "明日の船、中止になった。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "じゃあ明日休み？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "午前中は研究室。午後は空く。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "じゃあランチ行こう",
+        "ja"
+      ]
+    ]
   },
   {
     "d": "2035.09.08",
@@ -3804,6 +4495,15 @@
     "role": ""
   },
   {
+    "d": "2036.11.08",
+    "t": "21:36",
+    "type": "Searches",
+    "title": "Google",
+    "body": "how long do bottlenose dolphins live in the wild",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2037.02.16",
     "t": "10:35",
     "type": "Mail",
@@ -3831,6 +4531,38 @@
     "role": ""
   },
   {
+    "d": "2037.02.20",
+    "t": "20:24",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "20:24",
+        0,
+        "まだ学生と話してる？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "今終わった。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "スーパー寄って牛乳買ってきて",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "了解。",
+        "ja"
+      ]
+    ]
+  },
+  {
     "d": "2037.04.16",
     "t": "14:00",
     "type": "Calendar",
@@ -3854,6 +4586,15 @@
     "type": "Mail",
     "title": "Sent — Annual report",
     "body": "Thank you. Please include the gap in the denominator for effort calculations and avoid interpolating the missing observations.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2037.08.22",
+    "t": "21:36",
+    "type": "Searches",
+    "title": "Google",
+    "body": "hydrophone biofouling maintenance interval",
     "lang": "en",
     "role": ""
   },
@@ -3976,6 +4717,15 @@
     "type": "Mail",
     "title": "Department chair — Review preparation",
     "body": "Please begin collecting teaching and mentoring evidence for the upcoming faculty review. External letters will be solicited independently.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2039.02.14",
+    "t": "21:36",
+    "type": "Searches",
+    "title": "Google",
+    "body": "accessible color palettes scientific figures",
     "lang": "en",
     "role": ""
   },
