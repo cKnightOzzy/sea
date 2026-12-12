@@ -80,6 +80,15 @@
     ]
   },
   {
+    "d": "2028.03.27",
+    "t": "11:06",
+    "type": "Mail",
+    "title": "Introduction to Professor Saeki",
+    "body": "Jotaro,\nThank you for putting us in touch. Shuichi and I had a very productive conversation this morning.\nIt turns out we've both been trying to resolve a similar problem with our historical catalogues.\nWe may arrange a visit next summer. I'll keep you informed.\nTom",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2028.09.14",
     "t": "13:39",
     "type": "Messages",
@@ -580,6 +589,44 @@
     ]
   },
   {
+    "d": "2038.10.12",
+    "t": "19:42",
+    "type": "Messages",
+    "p": "thomasbennett",
+    "chat": [
+      [
+        "19:42",
+        0,
+        "[Photo: Thomas and Saeki at a restaurant] Your Japanese mentor is attempting to kill me with food.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Where did he take you?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "No idea. Somewhere near the station.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "You're probably going to get another three courses.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Good heavens.",
+        "en"
+      ]
+    ]
+  },
+  {
     "d": "2040.04.26",
     "t": "20:42",
     "type": "Messages",
@@ -678,6 +725,24 @@
         "en"
       ]
     ]
+  },
+  {
+    "d": "2043.04.18",
+    "t": "15:32",
+    "type": "Mail",
+    "title": "Shuichi's symposium",
+    "body": "I'm planning to attend.\nMy wife has always wanted to visit Japan, so we'll probably make a holiday of it.\nWould you mind recommending somewhere to stay?\nNothing particularly fancy. Somewhere quiet.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2043.04.19",
+    "t": "21:19",
+    "type": "Searches",
+    "title": "京都",
+    "body": "京都 静かな旅館 洋室\n京都駅 ホテル バリアフリー\n新幹線 大きい荷物 予約",
+    "lang": "ja",
+    "role": ""
   },
   {
     "d": "2044.01.09",
