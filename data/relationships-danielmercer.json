@@ -1095,6 +1095,38 @@
     ]
   },
   {
+    "d": "2046.06.23",
+    "t": "17:18",
+    "p": "danielmercer",
+    "type": "Messages",
+    "chat": [
+      [
+        "17:18",
+        0,
+        "My daughter thinks you're cooler than me",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "She's a perceptive kid.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "I regret introducing you two",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Bit late for that.",
+        "en"
+      ]
+    ]
+  },
+  {
     "d": "2047.01.09",
     "t": "14:33",
     "type": "Messages",
