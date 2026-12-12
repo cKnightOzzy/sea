@@ -1,0 +1,1426 @@
+[
+  {
+    "d": "2024.02.04",
+    "t": "16:42",
+    "type": "Notes",
+    "title": "古い観察ノート",
+    "body": "2015 水族館の裏側を見せてもらった。給餌表の個体名が全部違った。\n2018.08 御蔵島。初めて野生のイルカ。M-047、背びれ後縁に小さな切れ込み。\n2019.08 再訪。写真は佐伯先生のところ。\n2022.07–08 見習い。写真照合、観察票の入力。船上作業は見学のみ。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.02.09",
+    "t": "09:12",
+    "type": "Mail",
+    "title": "佐伯修一 — 進学おめでとう",
+    "body": "合格おめでとう。高校のうちに専門を狭めすぎる必要はありません。統計と基礎生物学はしっかりやっておくといい。御蔵島の写真は整理が済んだら送ります。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.03.03",
+    "t": "21:12",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Tursiops aduncus vs Tursiops truncatus skull morphology",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.03.18",
+    "t": "22:11",
+    "type": "Notes",
+    "title": "読む",
+    "body": "Janik & Sayigh — signature whistles. Introduction は読めた。Methods の音源定位がまだよく分からない。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.04.07",
+    "t": "19:20",
+    "type": "Messages",
+    "p": "mom",
+    "chat": [
+      [
+        "19:20",
+        0,
+        "おじいちゃんがまたイルカの本を送ってきたわよ。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "どの本だ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "英語の大きいの。重い！",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "机に置いといてくれ。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2024.06.12",
+    "t": "11:03",
+    "type": "Mail",
+    "title": "SPW Foundation — Summer placement information",
+    "body": "Joseph asked us to forward the coastal research programme details. The placement is observational; the host team will determine duties and supervision. Please contact Dr. Saeki directly if you wish to attend.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.07.15",
+    "t": "09:00",
+    "type": "Calendar",
+    "title": "佐伯先生と面談",
+    "body": "御蔵島の観察記録、大学で取るべき授業について。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.07.15",
+    "t": "18:20",
+    "type": "Notes",
+    "title": "M-047",
+    "body": "今年の写真。2019年のものと背びれの傷が一致。仔を伴っている可能性あり。確定は現地チームに任せる。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.09.04",
+    "t": "10:00",
+    "type": "Calendar",
+    "title": "Introductory Biology",
+    "body": "Lecture; bring notebook.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.09.05",
+    "t": "13:30",
+    "type": "Calendar",
+    "title": "General Chemistry lab",
+    "body": "Safety orientation; goggles.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.09.12",
+    "t": "23:18",
+    "type": "Searches",
+    "title": "Google",
+    "body": "difference between pseudoreplication and repeated measures",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.09.24",
+    "t": "16:42",
+    "type": "Mail",
+    "title": "Sent — Undergraduate research inquiry",
+    "body": "Dear Professor, I am a first-year biology student interested in cetacean behaviour. I have previously assisted with supervised photo-identification work in Japan. Would there be an opportunity to help with your group's image catalogue this semester? I can send my availability and a brief CV. Best, Jotaro Kujo",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.10.02",
+    "t": "08:31",
+    "type": "Mail",
+    "title": "Research group — Meeting",
+    "body": "Come by Thursday at 3. We can start with the unmatched dorsal-fin photographs. No independent identifications until you've completed the training set.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.10.03",
+    "t": "15:00",
+    "type": "Calendar",
+    "title": "Lab orientation",
+    "body": "Photo-ID catalogue; meet research technician.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.10.17",
+    "t": "20:32",
+    "type": "Notes",
+    "title": "照合",
+    "body": "左側・右側を混同しない。画質が悪いものは unknown。無理に番号を付けない。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.11.06",
+    "t": "22:07",
+    "type": "Searches",
+    "title": "Google",
+    "body": "R import csv preserve leading zeros individual ID",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.11.19",
+    "t": "13:14",
+    "type": "Mail",
+    "title": "Photo-ID quality check",
+    "body": "Please revisit the six matches marked uncertain. Two images are too blurred to assign an individual. Leaving them unassigned is the correct outcome.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2024.12.08",
+    "t": "23:09",
+    "type": "Notes",
+    "title": "冬休み",
+    "body": "統計の復習。佐伯先生に年内に返信。図鑑は実家から持ってくる。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.02.03",
+    "t": "10:10",
+    "type": "Mail",
+    "title": "SPW Foundation — Sarasota summer programme",
+    "body": "Applications are open for the ten-week partner placement. Funding covers travel and accommodation; selection and field supervision remain with the host research team.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.02.04",
+    "t": "20:21",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Sarasota Bay dolphin long term photo identification research",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.02.12",
+    "t": "17:35",
+    "type": "Mail",
+    "title": "Sent — Summer research application",
+    "body": "Attached are my CV, transcript and statement of interest. I am particularly interested in how repeated observations can be used to distinguish stable associations from incidental group membership.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.03.18",
+    "t": "09:04",
+    "type": "Mail",
+    "title": "Summer placement — Offer",
+    "body": "We are pleased to offer you a supervised summer research placement, June 2–August 8. Please complete the safety forms and confirm availability.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.03.18",
+    "t": "20:12",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "20:12",
+        1,
+        "Got the Florida placement.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "！！！",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "congratulations",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "when do you leave",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "June 1. Ten weeks.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "that's long",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Yeah. I'll send you the dates.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.05.22",
+    "t": "14:00",
+    "type": "Calendar",
+    "title": "Field safety training",
+    "body": "First aid, vessel procedures, heat exposure.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.06.01",
+    "t": "08:30",
+    "type": "Calendar",
+    "title": "Flight to Florida",
+    "body": "Field placement; equipment in checked bag.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.06.02",
+    "t": "07:00",
+    "type": "Calendar",
+    "title": "Sarasota field orientation",
+    "body": "Survey protocol; camera settings; data sheets.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.06.05",
+    "t": "18:22",
+    "type": "Notes",
+    "title": "Survey 03",
+    "body": "午前中は目視なし。午後、群れを二度確認。背びれの写真が半分逆光。次回は露出を調整。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.06.09",
+    "t": "21:03",
+    "type": "Searches",
+    "title": "Google",
+    "body": "dolphin photo identification dorsal fin image quality grading",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.06.20",
+    "t": "15:11",
+    "type": "Mail",
+    "title": "Field team — Data correction",
+    "body": "Encounter 18 was split incorrectly. Please retain the original observation times and merge only after checking the vessel log.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.06.20",
+    "t": "22:19",
+    "type": "Notes",
+    "title": "Encounter 18",
+    "body": "自分の判断で群れを分けたのが間違い。元データは残す。修正理由も記録。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.07.02",
+    "t": "21:15",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "21:15",
+        0,
+        "did you see any today",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Eleven. Possibly twelve.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "how do you not know",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "One surfaced too far away to identify.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "かわいい？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "かなり。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.08.08",
+    "t": "11:00",
+    "type": "Calendar",
+    "title": "Summer placement debrief",
+    "body": "Submit cleaned encounter table and field notebook.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.08.12",
+    "t": "10:42",
+    "type": "Mail",
+    "title": "Field supervisor — Reference",
+    "body": "You were careful about uncertain identifications and took corrections well. Happy to serve as a reference for future research applications.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.09.08",
+    "t": "09:00",
+    "type": "Calendar",
+    "title": "Animal Behavior",
+    "body": "Lecture: social systems.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.09.11",
+    "t": "16:00",
+    "type": "Calendar",
+    "title": "Research assistant shift",
+    "body": "8–10 hours/week; catalogue and encounter data.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.10.07",
+    "t": "22:21",
+    "type": "Searches",
+    "title": "Google",
+    "body": "fission fusion dynamics bottlenose dolphin association index",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.10.16",
+    "t": "15:00",
+    "type": "Calendar",
+    "title": "Journal club",
+    "body": "Present paper on dolphin alliance structure.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.10.16",
+    "t": "19:41",
+    "type": "Notes",
+    "title": "Journal club",
+    "body": "一緒にいる頻度＝親密さ、とは限らない。餌場と観察努力を考慮する必要。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.11.12",
+    "t": "23:15",
+    "type": "Searches",
+    "title": "Google",
+    "body": "simple ratio index animal social network permutation test R",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.11.20",
+    "t": "01:02",
+    "type": "Notes",
+    "title": "R",
+    "body": "同じ個体を独立したサンプルとして扱っていた。モデルを組み直す。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2026.02.05",
+    "t": "14:30",
+    "type": "Mail",
+    "title": "Acoustics group — Training",
+    "body": "We have a small set of annotated whistle recordings available for training. Start with contour tracing; do not assign callers without localisation evidence.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.02.07",
+    "t": "22:13",
+    "type": "Searches",
+    "title": "Google",
+    "body": "dolphin signature whistle contour spectrogram Raven Pro",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.02.19",
+    "t": "23:17",
+    "type": "Notes",
+    "title": "Whistles",
+    "body": "録音に入っている個体と発声した個体は別問題。写真だけで発声者を決めない。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2026.04.17",
+    "t": "13:00",
+    "type": "Calendar",
+    "title": "Undergraduate research symposium",
+    "body": "Poster: Preliminary association patterns in a coastal dolphin population.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.04.20",
+    "t": "09:17",
+    "type": "Mail",
+    "title": "Poster feedback",
+    "body": "Good distinction between observation and inference. For the next analysis, control for uneven sighting effort.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.06.08",
+    "t": "06:30",
+    "type": "Calendar",
+    "title": "Summer acoustic survey",
+    "body": "Hydrophone training; synchronise clocks before departure.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.06.11",
+    "t": "20:32",
+    "type": "Searches",
+    "title": "Google",
+    "body": "hydrophone calibration sensitivity dB re 1 micropascal",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.07.03",
+    "t": "18:50",
+    "type": "Notes",
+    "title": "録音",
+    "body": "船のエンジン音で前半ほぼ使えない。海況と録音開始時刻を照合。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2026.08.18",
+    "t": "11:22",
+    "type": "Mail",
+    "title": "Acoustic dataset — Access",
+    "body": "Your access to the matched encounter and audio archive has been extended for the academic year. Raw files remain read-only.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.09",
+    "t": "14:00",
+    "type": "Calendar",
+    "title": "Research planning meeting",
+    "body": "Association strength and whistle exchange.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.11.14",
+    "t": "23:48",
+    "type": "Notes",
+    "title": "仮説",
+    "body": "よく一緒にいる個体同士の whistle exchange が多いように見える。群れの大きさ、活動、場所で説明できるか先に確認。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2026.11.17",
+    "t": "08:30",
+    "type": "Mail",
+    "title": "Sent — 佐伯先生",
+    "body": "先生、個体間の association と発声頻度を対応させた研究を探しています。御蔵島のデータで同様の解析をされたことはありますか。まだ仮説の段階です。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2026.11.20",
+    "t": "19:05",
+    "type": "Mail",
+    "title": "佐伯修一",
+    "body": "面白いですが、同じ場所にいるから録音されやすいという可能性を忘れずに。まず観察条件を揃えて比較してみてください。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2027.01.19",
+    "t": "21:20",
+    "type": "Notes",
+    "title": "Thesis outline",
+    "body": "Question: does association strength predict whistle exchange after accounting for group size and activity?\nNeed caller attribution criteria, sampling effort, mixed-effects model.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2027.02.18",
+    "t": "22:03",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "22:03",
+        0,
+        "今日何してた？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "録音の整理。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "イルカの声？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "そう。誰が鳴いたか分からないやつを除いてる。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "大変そう",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "半分近く使えなくなった。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2027.03.11",
+    "t": "10:05",
+    "type": "Mail",
+    "title": "SPW Foundation — Azores collaboration",
+    "body": "The partner team can host a visiting undergraduate this summer for supervised cetacean surveys. Please send a statement of research interests and proposed dates.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2027.06.14",
+    "t": "08:00",
+    "type": "Calendar",
+    "title": "Azores field programme",
+    "body": "Survey orientation; common dolphins and offshore cetaceans.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2027.06.24",
+    "t": "20:41",
+    "type": "Notes",
+    "title": "Azores",
+    "body": "マイルカの群れ。沿岸のハンドウイルカと同じ観察方法では比較できない。海況も違う。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2027.07.06",
+    "t": "22:12",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Delphinus delphis group size offshore survey detection probability",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2027.08.06",
+    "t": "15:00",
+    "type": "Calendar",
+    "title": "Field programme debrief",
+    "body": "Return equipment; submit survey log.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2027.09.08",
+    "t": "11:45",
+    "type": "Mail",
+    "title": "Honors thesis — Approval",
+    "body": "Your proposed project on social association and acoustic behaviour is approved subject to the data-use agreement. Please submit a methods draft by October 6.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2027.10.06",
+    "t": "23:09",
+    "type": "Notes",
+    "title": "PhD applications",
+    "body": "导师の最近の論文、データへのアクセス、野外調査の予算、学生の進路。大学名だけで決めない。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2027.10.19",
+    "t": "21:15",
+    "type": "Searches",
+    "title": "Google",
+    "body": "marine mammal behavioral ecology PhD funding advisor questions",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2027.11.13",
+    "t": "16:10",
+    "type": "Mail",
+    "title": "Sent — Prospective PhD student",
+    "body": "Dear Professor, I am completing an honors thesis on association patterns and acoustic behaviour in wild bottlenose dolphins. I am interested in your group's long-term monitoring work and would like to ask whether you anticipate recruiting a doctoral student for fall 2028.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2027.12.01",
+    "t": "23:59",
+    "type": "Calendar",
+    "title": "PhD application deadline",
+    "body": "Statement, transcript, references.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2028.02.16",
+    "t": "10:30",
+    "type": "Mail",
+    "title": "Graduate programme — Interview invitation",
+    "body": "We would like to invite you to a research interview. Please prepare a ten-minute overview of your undergraduate project and discuss potential doctoral questions.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2028.03.03",
+    "t": "10:00",
+    "type": "Calendar",
+    "title": "Graduate programme visit",
+    "body": "Meet prospective adviser, graduate students and field team.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2028.03.20",
+    "t": "09:15",
+    "type": "Mail",
+    "title": "Graduate admission — Funded PhD offer",
+    "body": "Admission for fall 2028 with stipend, tuition support and research appointment, subject to the standard programme requirements.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2028.04.19",
+    "t": "14:00",
+    "type": "Calendar",
+    "title": "Honors thesis defense",
+    "body": "Social Association Patterns and Acoustic Behavior in Wild Bottlenose Dolphins.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2028.05.03",
+    "t": "13:25",
+    "type": "Mail",
+    "title": "Manuscript draft — Coauthor review",
+    "body": "Please check the photo-identification methods and encounter table before submission. Your contributions will be listed in the author statement.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2028.05.21",
+    "t": "10:00",
+    "type": "Calendar",
+    "title": "Commencement",
+    "body": "Undergraduate degree.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2028.05.21",
+    "t": "18:45",
+    "type": "Messages",
+    "p": "mom",
+    "chat": [
+      [
+        "18:45",
+        0,
+        "卒業おめでとう！写真送ってね。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "後で送る。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "おじいちゃんもずっと自慢してるわよ。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "まだ学部だぞ。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2028.09.05",
+    "t": "09:00",
+    "type": "Calendar",
+    "title": "Doctoral programme orientation",
+    "body": "Advanced behaviour, quantitative ecology, research ethics.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2028.10.12",
+    "t": "22:47",
+    "type": "Notes",
+    "title": "博士研究",
+    "body": "長期データを使う。発声者が特定できる録音だけで主解析。特定できない録音は別の問いに使えるか検討。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2029.01.23",
+    "t": "23:05",
+    "type": "Searches",
+    "title": "Google",
+    "body": "passive acoustic localization time difference of arrival uncertainty",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2029.03.06",
+    "t": "14:12",
+    "type": "Mail",
+    "title": "Research compliance — Protocol review",
+    "body": "Please clarify vessel approach limits, passive recording procedures and data storage. Fieldwork cannot begin until all applicable authorisations are in place.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2029.05.24",
+    "t": "13:00",
+    "type": "Calendar",
+    "title": "Field readiness review",
+    "body": "Permits, safety, equipment, data-use agreement.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2029.06.10",
+    "t": "06:00",
+    "type": "Calendar",
+    "title": "Doctoral field season",
+    "body": "Lead matched visual/acoustic observation shifts under project protocol.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2029.07.19",
+    "t": "20:50",
+    "type": "Notes",
+    "title": "Field log",
+    "body": "時刻同期がずれていた区間は除外。欠測の理由を残す。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2029.10.18",
+    "t": "10:00",
+    "type": "Calendar",
+    "title": "Qualifying examination",
+    "body": "Research proposal and oral examination.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2029.10.21",
+    "t": "09:15",
+    "type": "Mail",
+    "title": "Graduate programme — Candidacy",
+    "body": "The committee has approved your proposal and qualifying examination. You may proceed to candidacy.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2030.01.12",
+    "t": "23:32",
+    "type": "Notes",
+    "title": "Paper 1",
+    "body": "Social Association Predicts Context-Dependent Whistle Exchange in Bottlenose Dolphins\nCheck model diagnostics; archive analysis code; confirm author order.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2030.01.28",
+    "t": "16:00",
+    "type": "Calendar",
+    "title": "Manuscript submission",
+    "body": "First-author manuscript.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2030.04.09",
+    "t": "07:42",
+    "type": "Mail",
+    "title": "Editorial decision — Major revision",
+    "body": "The reviewers find the question promising but request stronger controls for group size, behavioural context and observation effort. Please provide a point-by-point response.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2030.04.10",
+    "t": "00:16",
+    "type": "Searches",
+    "title": "Google",
+    "body": "mixed effects model dyadic data non independence dolphin social network",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2030.04.12",
+    "t": "22:30",
+    "type": "Notes",
+    "title": "Reviewer 2",
+    "body": "腹は立つが、群れの大きさの指摘は正しい。モデルを変える。結論も弱める。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2030.07.15",
+    "t": "17:00",
+    "type": "Calendar",
+    "title": "Revised manuscript submission",
+    "body": "Response to reviewers; revised figures; reproducible code.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2030.09.23",
+    "t": "08:14",
+    "type": "Mail",
+    "title": "Editorial decision — Accepted",
+    "body": "We are pleased to accept your revised manuscript for publication, pending production checks.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2030.09.23",
+    "t": "18:12",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "18:12",
+        1,
+        "通った。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "論文！？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "うん。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "おめでとう！！今日何食べたい？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "何でもいい。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "じゃあ私が決めるね",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2030.10.08",
+    "t": "12:00",
+    "type": "Mail",
+    "title": "Production — Article online",
+    "body": "Your article is now available online. Please review the final author information and supplementary materials.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2030.10.09",
+    "t": "19:02",
+    "type": "Messages",
+    "p": "mom",
+    "chat": [
+      [
+        "19:02",
+        0,
+        "おじいちゃんが論文のリンクをみんなに送ってるの。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "読めるのか。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "さあ？でもすごく嬉しそうよ。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2031.02.12",
+    "t": "11:00",
+    "type": "Calendar",
+    "title": "Undergraduate mentoring",
+    "body": "Review photo-ID training set.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2031.03.19",
+    "t": "10:10",
+    "type": "Mail",
+    "title": "Conference — Abstract accepted",
+    "body": "Your abstract has been accepted for an oral presentation at the marine mammal research meeting.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2031.04.07",
+    "t": "21:33",
+    "type": "Notes",
+    "title": "Talk",
+    "body": "12 min + questions. association と causation を混同しない。音声例は許可済みのものだけ。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2031.05.18",
+    "t": "14:00",
+    "type": "Calendar",
+    "title": "Conference oral presentation",
+    "body": "Acoustic communication and social association.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2031.05.20",
+    "t": "08:50",
+    "type": "Mail",
+    "title": "Research collaboration inquiry",
+    "body": "I enjoyed your talk. Our coastal dataset includes repeated encounters with identified individuals. Would you be interested in discussing a comparative analysis?",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2031.06.02",
+    "t": "19:12",
+    "type": "Mail",
+    "title": "佐伯修一",
+    "body": "今年の御蔵島の調査日程が決まりました。比較研究の件、現地でゆっくり話しましょう。M-047の記録も更新されています。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2031.07.12",
+    "t": "09:00",
+    "type": "Calendar",
+    "title": "御蔵島 — 共同調査",
+    "body": "現地チームと観察手法のすり合わせ。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2031.07.19",
+    "t": "18:25",
+    "type": "Notes",
+    "title": "M-047",
+    "body": "2018年の写真と照合。背びれの傷が増えた。今日の記録は現地チームの確認待ち。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2031.10.15",
+    "t": "15:00",
+    "type": "Mail",
+    "title": "Postdoctoral fellowship — Call for applications",
+    "body": "The university and SPW Foundation invite proposals for independent marine mammal research. Applications will be reviewed by an external panel; disclose any family or institutional affiliations.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2031.11.06",
+    "t": "22:10",
+    "type": "Notes",
+    "title": "Postdoc proposal",
+    "body": "Cross-population comparison; independent question on acoustic recognition and noise. Separate from dissertation adviser’s funded aims.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2032.02.08",
+    "t": "10:00",
+    "type": "Calendar",
+    "title": "Dissertation committee meeting",
+    "body": "Chapter revisions; defense scheduling.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2032.03.16",
+    "t": "09:30",
+    "type": "Mail",
+    "title": "Postdoctoral fellowship — Award",
+    "body": "Following external review, we are offering a two-year fellowship beginning September 2032. The disclosed family affiliation will be managed under the institution's conflict-of-interest plan.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2032.05.13",
+    "t": "13:00",
+    "type": "Calendar",
+    "title": "PhD dissertation defense",
+    "body": "Acoustic Communication and the Maintenance of Long-Term Social Relationships in Wild Bottlenose Dolphins.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2032.05.16",
+    "t": "11:25",
+    "type": "Mail",
+    "title": "Graduate school — Defense outcome",
+    "body": "Congratulations. The committee has approved your dissertation subject to minor revisions.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2032.06.03",
+    "t": "17:00",
+    "type": "Calendar",
+    "title": "Final dissertation deposit",
+    "body": "Submit corrected manuscript and archived code.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2032.09.01",
+    "t": "09:00",
+    "type": "Calendar",
+    "title": "Postdoctoral appointment begins",
+    "body": "Independent comparative acoustic research.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2032.10.21",
+    "t": "21:05",
+    "type": "Notes",
+    "title": "Noise project",
+    "body": "船舶騒音と発声の変化。観察研究で因果を断定しない。背景雑音の測定条件を揃える。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2033.02.07",
+    "t": "13:18",
+    "type": "Mail",
+    "title": "Collaborative proposal — Budget",
+    "body": "Please confirm technician time, equipment maintenance and field travel. Your institution will submit the proposal with you as project co-lead.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2033.06.12",
+    "t": "10:00",
+    "type": "Calendar",
+    "title": "Research assistant training",
+    "body": "Annotation agreement and blinded quality checks.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2033.09.14",
+    "t": "23:10",
+    "type": "Notes",
+    "title": "Faculty applications",
+    "body": "Research statement: long-term individual histories + acoustics.\nTeaching: animal behaviour, marine biology, quantitative methods.\nStartup: hydrophones, technician, field access.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2033.11.03",
+    "t": "14:10",
+    "type": "Mail",
+    "title": "Faculty search — Interview",
+    "body": "We invite you to a preliminary interview for a tenure-track position in marine biology.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2034.01.18",
+    "t": "11:00",
+    "type": "Calendar",
+    "title": "Faculty job talk",
+    "body": "Social relationships in a changing acoustic ocean.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2034.01.19",
+    "t": "09:30",
+    "type": "Calendar",
+    "title": "Faculty campus visit",
+    "body": "Meet department chair; discuss lab space and teaching.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2034.03.11",
+    "t": "10:02",
+    "type": "Mail",
+    "title": "Faculty appointment — Offer",
+    "body": "We are pleased to offer a tenure-track Assistant Professor appointment beginning August 2034, including startup funding and laboratory space.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2034.03.12",
+    "t": "22:40",
+    "type": "Notes",
+    "title": "Offer",
+    "body": "授業負担、技術員の雇用期間、機材の保管場所、船の利用条件。口頭の約束は書面で確認。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2034.08.19",
+    "t": "09:00",
+    "type": "Calendar",
+    "title": "Kujo Cetacean Research Lab",
+    "body": "Lab opening; inventory and safety review.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2034.08.27",
+    "t": "15:40",
+    "type": "Mail",
+    "title": "SPW Foundation — Research partnership",
+    "body": "We can consider support for long-term monitoring and student fellowships through the standard institutional review process. Please route the proposal through your university's sponsored research office.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2034.09.04",
+    "t": "10:00",
+    "type": "Calendar",
+    "title": "Introduction to Marine Biology",
+    "body": "First lecture: what makes a marine mammal?",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2034.09.04",
+    "t": "17:20",
+    "type": "Notes",
+    "title": "授業",
+    "body": "質問が少なかった。次回は具体例から入る。鯨類の呼吸と潜水。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2034.10.11",
+    "t": "16:42",
+    "type": "Mail",
+    "title": "Sent — Student office hours",
+    "body": "You are welcome to come by again on Tuesday. The distinction between correlation and causation takes practice. Bring the figure you were working on; we can go through it together.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2035.02.03",
+    "t": "14:00",
+    "type": "Calendar",
+    "title": "Lab meeting",
+    "body": "First graduate student project; data management.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2035.05.19",
+    "t": "09:12",
+    "type": "Mail",
+    "title": "Sponsored research — Award notice",
+    "body": "The long-term acoustic monitoring proposal has been approved. Funding includes equipment maintenance and student support; annual reporting is required.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2035.09.08",
+    "t": "22:15",
+    "type": "Notes",
+    "title": "研究室",
+    "body": "学生の作業時間を確認。夜間の録音処理は翌日でいい。締切は余裕を持って設定する。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2035.12.07",
+    "t": "22:04",
+    "type": "Searches",
+    "title": "Google",
+    "body": "why do dolphins look so funny from the front",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2036.03.12",
+    "t": "13:00",
+    "type": "Calendar",
+    "title": "Marine Bioacoustics seminar",
+    "body": "Signature whistles and individual recognition.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2036.06.02",
+    "t": "10:18",
+    "type": "Mail",
+    "title": "SPW Foundation — Scientific advisory request",
+    "body": "We would appreciate your independent assessment of a proposed cetacean conservation monitoring programme, particularly its sampling design and long-term data stewardship.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2036.06.06",
+    "t": "18:20",
+    "type": "Mail",
+    "title": "Sent — Scientific advisory response",
+    "body": "The proposed equipment is adequate, but the monitoring period is too short to support claims about population-level change. I recommend revising the objectives before committing funds.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2037.04.16",
+    "t": "14:00",
+    "type": "Calendar",
+    "title": "Graduate research review",
+    "body": "Discuss preliminary results; distinguish exploratory analyses from confirmatory tests.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2037.09.21",
+    "t": "08:30",
+    "type": "Mail",
+    "title": "Journal — Review invitation",
+    "body": "Invitation to review a manuscript on cetacean acoustic behaviour. Please decline if a conflict of interest exists.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2038.02.09",
+    "t": "20:45",
+    "type": "Notes",
+    "title": "Fellowship",
+    "body": "SPW若手研究者支援案。所属や人脈に左右されない審査。現地調査費と生活費を含める。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2038.07.18",
+    "t": "19:10",
+    "type": "Mail",
+    "title": "佐伯修一 — 御蔵島",
+    "body": "M-047の新しい観察記録を添付します。以前の写真も見返しました。ずいぶん長い付き合いになりましたね。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2039.03.22",
+    "t": "11:00",
+    "type": "Calendar",
+    "title": "Doctoral committee",
+    "body": "Dissertation proposal review.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2039.10.03",
+    "t": "23:12",
+    "type": "Notes",
+    "title": "Tenure dossier",
+    "body": "Publications, teaching evaluations, mentoring record, grants, external letters. Verify contribution statements.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2040.09.14",
+    "t": "10:00",
+    "type": "Calendar",
+    "title": "Faculty review dossier deadline",
+    "body": "Submit materials; department review follows institutional schedule.",
+    "lang": "en",
+    "role": ""
+  }
+]
