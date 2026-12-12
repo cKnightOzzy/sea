@@ -160,6 +160,68 @@
     ]
   },
   {
+    "d": "2029.08.27",
+    "t": "21:18",
+    "type": "Messages",
+    "p": "lucasferreira",
+    "chat": [
+      [
+        "21:18",
+        0,
+        "Did you book your flight for December yet?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Not yet.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Flights to Recife are insane this year. Haven't seen my parents in almost two years.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "You're not going back this Christmas?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Probably not. My mother thinks I'm too busy. I haven't told her it's the money.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Does she know how much your stipend is?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "No lol. Financially I'm borrowing my sister's Netflix account.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "That's a pretty bad system.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "The Netflix arrangement is excellent actually",
+        "en"
+      ]
+    ]
+  },
+  {
     "d": "2029.11.07",
     "t": "17:31",
     "type": "Messages",
