@@ -140,6 +140,44 @@
     ]
   },
   {
+    "d": "2037.07.23",
+    "t": "09:15",
+    "type": "Messages",
+    "p": "noahpark",
+    "chat": [
+      [
+        "09:15",
+        0,
+        "Do you know what kind of tea Tanaka-san drinks?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Why?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "I'd like to get her something before I leave. She's helped me a lot.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Sencha. Don't get anything too expensive.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Thank you!",
+        "en"
+      ]
+    ]
+  },
+  {
     "d": "2037.08.13",
     "t": "11:26",
     "type": "Messages",
@@ -438,6 +476,15 @@
         "en"
       ]
     ]
+  },
+  {
+    "d": "2047.03.12",
+    "t": "14:08",
+    "type": "Mail",
+    "title": "Noah — Japan visit",
+    "body": "Hi Jotaro,\nI'll be in Japan with two of my students this summer. I've already contacted Professor Saeki's former group about a short visit.\nTanaka-san said she'd be happy to meet us for lunch, although she insists she won't be doing any work.\nI'm looking forward to seeing her again.\nNoah",
+    "lang": "en",
+    "role": ""
   },
   {
     "d": "2047.04.19",
