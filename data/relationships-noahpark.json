@@ -440,6 +440,62 @@
     ]
   },
   {
+    "d": "2047.04.19",
+    "t": "20:41",
+    "type": "Messages",
+    "p": "noahpark",
+    "chat": [
+      [
+        "20:41",
+        0,
+        "Do you ever regret becoming a professor?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "What happened?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Nothing specific. Just spent an entire week doing things that have absolutely nothing to do with why I studied biology.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "That happens.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "I haven't been on a boat in eight months.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Then put it on your calendar.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "It's not that simple anymore.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I know. It won't get simpler if you keep waiting.",
+        "en"
+      ]
+    ]
+  },
+  {
     "d": "2048.04.26",
     "t": "20:42",
     "type": "Messages",
