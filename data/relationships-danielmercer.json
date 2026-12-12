@@ -500,6 +500,118 @@
     ]
   },
   {
+    "d": "2031.11.18",
+    "t": "22:14",
+    "type": "Messages",
+    "p": "danielmercer",
+    "chat": [
+      [
+        "22:14",
+        0,
+        "Are you awake?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Yeah.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Can I send you something",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Sure.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "[Attachment: Offer_letter.pdf]",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "That's a good offer.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "I know. I don't think I want it though.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Because of Emily?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Partly. My parents are getting older too. I spent six years trying to become someone who could get this job and now I don't even want to live there.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "You wanted to be a researcher. You didn't necessarily want this job.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Would you turn it down?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I don't have your circumstances. But I wouldn't take it just to prove I could get it.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2031.11.24",
+    "t": "12:43",
+    "type": "Messages",
+    "p": "danielmercer",
+    "chat": [
+      [
+        "12:43",
+        0,
+        "Turned it down this morning.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "How do you feel?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Weirdly hungry",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Go eat.",
+        "en"
+      ]
+    ]
+  },
+  {
     "d": "2032.05.15",
     "t": "20:33",
     "type": "Messages",
