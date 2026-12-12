@@ -1,0 +1,502 @@
+[
+  {
+    "d": "2025.09.22",
+    "t": "10:00",
+    "type": "Messages",
+    "p": "mayasrinivasan",
+    "chat": [
+      [
+        "10:00",
+        0,
+        "Your rows aren't independent observations.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "They're separate encounters.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.10.01",
+    "t": "11:13",
+    "type": "Messages",
+    "p": "mayasrinivasan",
+    "chat": [
+      [
+        "11:13",
+        0,
+        "Try grouping by individual before resampling.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I'll test it.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.11.13",
+    "t": "12:26",
+    "type": "Messages",
+    "p": "mayasrinivasan",
+    "chat": [
+      [
+        "12:26",
+        0,
+        "I need coffee before we look at this again.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Same.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2026.02.09",
+    "t": "13:39",
+    "type": "Messages",
+    "p": "mayasrinivasan",
+    "chat": [
+      [
+        "13:39",
+        0,
+        "The confidence interval is not a prediction interval.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Right. I'll change the caption.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2026.04.15",
+    "t": "14:52",
+    "type": "Messages",
+    "p": "mayasrinivasan",
+    "chat": [
+      [
+        "14:52",
+        0,
+        "The axis labels are microscopic.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I'll enlarge them.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2026.11.02",
+    "t": "15:05",
+    "type": "Messages",
+    "p": "mayasrinivasan",
+    "chat": [
+      [
+        "15:05",
+        0,
+        "Did you understand the last proof?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Not the middle part.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2027.03.06",
+    "t": "16:18",
+    "type": "Messages",
+    "p": "mayasrinivasan",
+    "chat": [
+      [
+        "16:18",
+        0,
+        "I'm thinking of quantitative ecology programmes.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "That suits you.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2027.09.22",
+    "t": "17:31",
+    "type": "Messages",
+    "p": "mayasrinivasan",
+    "chat": [
+      [
+        "17:31",
+        0,
+        "Don't fit all six interactions just because you can.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I'm dropping three.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2028.05.18",
+    "t": "18:44",
+    "type": "Messages",
+    "p": "mayasrinivasan",
+    "chat": [
+      [
+        "18:44",
+        0,
+        "Nana coming to the ceremony?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Yes.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2029.02.12",
+    "t": "19:57",
+    "type": "Messages",
+    "p": "mayasrinivasan",
+    "chat": [
+      [
+        "19:57",
+        0,
+        "Send me a simulated dataset, not the restricted archive.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Good idea.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2030.04.18",
+    "t": "20:10",
+    "type": "Messages",
+    "p": "mayasrinivasan",
+    "chat": [
+      [
+        "20:10",
+        0,
+        "Group size could explain the whole thing.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I'm checking.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2030.05.02",
+    "t": "10:23",
+    "type": "Messages",
+    "p": "mayasrinivasan",
+    "chat": [
+      [
+        "10:23",
+        0,
+        "The effect is smaller but the model behaves better.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Agreed.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2031.08.14",
+    "t": "11:36",
+    "type": "Messages",
+    "p": "mayasrinivasan",
+    "chat": [
+      [
+        "11:36",
+        0,
+        "Dinner with Nana if she's here?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "She's arriving tomorrow.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2032.09.07",
+    "t": "12:49",
+    "type": "Messages",
+    "p": "mayasrinivasan",
+    "chat": [
+      [
+        "12:49",
+        0,
+        "My new office is freezing.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Mine has no thermostat.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2033.08.20",
+    "t": "13:02",
+    "type": "Messages",
+    "p": "mayasrinivasan",
+    "chat": [
+      [
+        "13:02",
+        0,
+        "I still think the interaction is interpretable.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Not outside the validated range.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2033.09.12",
+    "t": "14:15",
+    "type": "Messages",
+    "p": "mayasrinivasan",
+    "chat": [
+      [
+        "14:15",
+        0,
+        "Fine. Separate the exploratory result.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "That works.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2034.11.03",
+    "t": "15:28",
+    "type": "Messages",
+    "p": "mayasrinivasan",
+    "chat": [
+      [
+        "15:28",
+        0,
+        "I'll read the methods section, not the whole proposal.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "That's what I need.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2035.07.12",
+    "t": "16:41",
+    "type": "Messages",
+    "p": "mayasrinivasan",
+    "chat": [
+      [
+        "16:41",
+        0,
+        "Nana promised to teach me that tart.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Ask her what ingredients to bring.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2036.03.07",
+    "t": "17:54",
+    "type": "Messages",
+    "p": "mayasrinivasan",
+    "chat": [
+      [
+        "17:54",
+        0,
+        "We need a reproducible supplement.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I'll clean the repository.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2037.01.28",
+    "t": "18:07",
+    "type": "Messages",
+    "p": "mayasrinivasan",
+    "chat": [
+      [
+        "18:07",
+        0,
+        "Your wife has ruined hotel desserts for me.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Tell her.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2038.09.19",
+    "t": "19:20",
+    "type": "Messages",
+    "p": "mayasrinivasan",
+    "chat": [
+      [
+        "19:20",
+        0,
+        "Got tenure.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Congratulations.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2040.03.11",
+    "t": "20:33",
+    "type": "Messages",
+    "p": "mayasrinivasan",
+    "chat": [
+      [
+        "20:33",
+        0,
+        "The reviewer is right about the prior.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Unfortunately.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2042.06.05",
+    "t": "10:46",
+    "type": "Messages",
+    "p": "mayasrinivasan",
+    "chat": [
+      [
+        "10:46",
+        0,
+        "I'm in town Thursday. Are you free?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "After six.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2046.10.17",
+    "t": "11:59",
+    "type": "Messages",
+    "p": "mayasrinivasan",
+    "chat": [
+      [
+        "11:59",
+        0,
+        "Your former student gave a very good talk.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I'll tell him.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2052.04.08",
+    "t": "12:12",
+    "type": "Messages",
+    "p": "mayasrinivasan",
+    "chat": [
+      [
+        "12:12",
+        0,
+        "No laptops at dinner this time.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Fine.",
+        "en"
+      ]
+    ]
+  }
+]
