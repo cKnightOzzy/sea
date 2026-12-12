@@ -700,6 +700,24 @@
     ]
   },
   {
+    "d": "2044.05.03",
+    "t": "12:00",
+    "type": "Mail",
+    "title": "Retirement symposium — Invitation",
+    "body": "Dear Jotaro,\nWe're putting together a small symposium in honour of Tom's retirement. His former students are each being invited to give a short presentation. It doesn't have to be about your current research. We'd particularly welcome something about your time in his group. Please let us know if you can attend.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2044.05.18",
+    "t": "12:00",
+    "type": "Notes",
+    "title": "Bennett — 退職記念講演",
+    "body": "最初の論文の査読コメント\n金曜日の面談\n研究室のデータを使わせてもらったこと\n自分が学生を持ってから分かったこと\n研究成果の話は短くていい。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
     "d": "2044.06.14",
     "t": "10:46",
     "type": "Messages",
@@ -715,6 +733,44 @@
         "",
         1,
         "Of course I did.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2044.06.15",
+    "t": "11:34",
+    "type": "Messages",
+    "p": "thomasbennett",
+    "chat": [
+      [
+        "11:34",
+        0,
+        "My wife wants a copy of that photograph from yesterday.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "[Photo]",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Good Lord. When did we all get so old?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "You looked old when I met you.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Thank you, Jotaro.",
         "en"
       ]
     ]
