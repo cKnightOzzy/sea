@@ -1,0 +1,502 @@
+[
+  {
+    "d": "2027.11.15",
+    "t": "10:00",
+    "type": "Messages",
+    "p": "thomasbennett",
+    "chat": [
+      [
+        "10:00",
+        0,
+        "Your field experience is unusually relevant. Can we arrange a call?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Tuesday afternoon works.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2027.12.04",
+    "t": "11:13",
+    "type": "Messages",
+    "p": "thomasbennett",
+    "chat": [
+      [
+        "11:13",
+        0,
+        "Read the archive paper before our next meeting.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I have two questions about sampling.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2028.02.16",
+    "t": "12:26",
+    "type": "Messages",
+    "p": "thomasbennett",
+    "chat": [
+      [
+        "12:26",
+        0,
+        "Speak with the students without me present.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I will.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2028.09.14",
+    "t": "13:39",
+    "type": "Messages",
+    "p": "thomasbennett",
+    "chat": [
+      [
+        "13:39",
+        0,
+        "Let's keep Fridays for supervision.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I'll bring a short summary.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2028.11.21",
+    "t": "14:52",
+    "type": "Messages",
+    "p": "thomasbennett",
+    "chat": [
+      [
+        "14:52",
+        0,
+        "You're both welcome at our house on Thursday.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Thank you. I'll ask Nana.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2029.02.08",
+    "t": "15:05",
+    "type": "Messages",
+    "p": "thomasbennett",
+    "chat": [
+      [
+        "15:05",
+        0,
+        "We can fund the technician for the additional days.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "That solves the scheduling issue.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2029.04.12",
+    "t": "16:18",
+    "type": "Messages",
+    "p": "thomasbennett",
+    "chat": [
+      [
+        "16:18",
+        0,
+        "The third aim is too broad.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I'll narrow it.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2029.10.19",
+    "t": "17:31",
+    "type": "Messages",
+    "p": "thomasbennett",
+    "chat": [
+      [
+        "17:31",
+        0,
+        "Well done. Take the afternoon off.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Thank you.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2030.04.10",
+    "t": "18:44",
+    "type": "Messages",
+    "p": "thomasbennett",
+    "chat": [
+      [
+        "18:44",
+        0,
+        "Come in tomorrow. We'll work through the reviews.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I'll bring the original model.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2030.07.15",
+    "t": "19:57",
+    "type": "Messages",
+    "p": "thomasbennett",
+    "chat": [
+      [
+        "19:57",
+        0,
+        "The response is ready. Stop editing it.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Submitting now.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2030.09.23",
+    "t": "20:10",
+    "type": "Messages",
+    "p": "thomasbennett",
+    "chat": [
+      [
+        "20:10",
+        0,
+        "Congratulations. This is your paper.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Thank you for the help.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2031.01.14",
+    "t": "10:23",
+    "type": "Messages",
+    "p": "thomasbennett",
+    "chat": [
+      [
+        "10:23",
+        0,
+        "Your example about classmates worked well.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I'll use it again.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2031.11.19",
+    "t": "11:36",
+    "type": "Messages",
+    "p": "thomasbennett",
+    "chat": [
+      [
+        "11:36",
+        0,
+        "Send me the chapters separately.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "First one on Friday.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2032.05.13",
+    "t": "12:49",
+    "type": "Messages",
+    "p": "thomasbennett",
+    "chat": [
+      [
+        "12:49",
+        0,
+        "You handled the questions well.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Thank you.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2032.08.05",
+    "t": "13:02",
+    "type": "Messages",
+    "p": "thomasbennett",
+    "chat": [
+      [
+        "13:02",
+        0,
+        "Leave your office key with the administrator.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Will do.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2033.04.18",
+    "t": "14:15",
+    "type": "Messages",
+    "p": "thomasbennett",
+    "chat": [
+      [
+        "14:15",
+        0,
+        "How are you finding the new group?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Different pace. Good people.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2034.03.12",
+    "t": "15:28",
+    "type": "Messages",
+    "p": "thomasbennett",
+    "chat": [
+      [
+        "15:28",
+        0,
+        "Ask for technician support in writing.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I'll revise the request.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2035.09.06",
+    "t": "16:41",
+    "type": "Messages",
+    "p": "thomasbennett",
+    "chat": [
+      [
+        "16:41",
+        0,
+        "How's your first graduate student settling in?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Well. Still nervous.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2036.12.10",
+    "t": "17:54",
+    "type": "Messages",
+    "p": "thomasbennett",
+    "chat": [
+      [
+        "17:54",
+        0,
+        "Our usual December dinner is on the 19th.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I'll be there.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2038.05.23",
+    "t": "18:07",
+    "type": "Messages",
+    "p": "thomasbennett",
+    "chat": [
+      [
+        "18:07",
+        0,
+        "Your lab's protocol is now better than ours.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "We started with yours.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2040.09.08",
+    "t": "19:20",
+    "type": "Messages",
+    "p": "thomasbennett",
+    "chat": [
+      [
+        "19:20",
+        0,
+        "Happy to read the research statement if useful.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I'd appreciate that.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2043.03.19",
+    "t": "20:33",
+    "type": "Messages",
+    "p": "thomasbennett",
+    "chat": [
+      [
+        "20:33",
+        0,
+        "I'm retiring at the end of next year.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Are you planning a symposium?",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2044.06.14",
+    "t": "10:46",
+    "type": "Messages",
+    "p": "thomasbennett",
+    "chat": [
+      [
+        "10:46",
+        0,
+        "You really didn't need to fly out for this.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Of course I did.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2047.12.18",
+    "t": "11:59",
+    "type": "Messages",
+    "p": "thomasbennett",
+    "chat": [
+      [
+        "11:59",
+        0,
+        "Still keeping busy?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Too busy.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2051.05.09",
+    "t": "12:12",
+    "type": "Messages",
+    "p": "thomasbennett",
+    "chat": [
+      [
+        "12:12",
+        0,
+        "Come for lunch if you're in town.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I'll be there Sunday.",
+        "en"
+      ]
+    ]
+  }
+]
