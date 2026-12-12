@@ -68,6 +68,50 @@
     ]
   },
   {
+    "d": "2024.06.10",
+    "t": "09:13",
+    "type": "Messages",
+    "p": "joseph",
+    "chat": [
+      [
+        "09:13",
+        0,
+        "Remember the fellow I introduced you to in Japan?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Saeki?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "That's the one! I asked the Foundation to send you the summer programme.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I'll read it.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "And tell me if you need anything else.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Thanks, Grandpa.",
+        "en"
+      ]
+    ]
+  },
+  {
     "d": "2024.06.12",
     "t": "11:03",
     "type": "Mail",
@@ -203,6 +247,38 @@
     "role": ""
   },
   {
+    "d": "2025.02.06",
+    "t": "18:32",
+    "type": "Messages",
+    "p": "joseph",
+    "chat": [
+      [
+        "18:32",
+        0,
+        "Florida! Not a bad place to spend a summer, eh?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Haven't applied yet.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Well, get on with it!",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I'm working on the application.",
+        "en"
+      ]
+    ]
+  },
+  {
     "d": "2025.02.12",
     "t": "17:35",
     "type": "Mail",
@@ -332,6 +408,44 @@
     "body": "自分の判断で群れを分けたのが間違い。元データは残す。修正理由も記録。",
     "lang": "ja",
     "role": ""
+  },
+  {
+    "d": "2025.06.28",
+    "t": "19:11",
+    "type": "Messages",
+    "p": "joseph",
+    "chat": [
+      [
+        "19:11",
+        0,
+        "How many dolphins have you seen?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "We count encounters, not just dolphins.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "How many encounters then?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Thirty-four this month.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "THIRTY-FOUR!",
+        "en"
+      ]
+    ]
   },
   {
     "d": "2025.07.02",
@@ -495,6 +609,44 @@
     "role": ""
   },
   {
+    "d": "2026.04.17",
+    "t": "18:45",
+    "type": "Messages",
+    "p": "mom",
+    "chat": [
+      [
+        "18:45",
+        0,
+        "発表どうだった？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "普通。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "写真ないの？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "ポスターならある。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "それ送って！",
+        "ja"
+      ]
+    ]
+  },
+  {
     "d": "2026.04.20",
     "t": "09:17",
     "type": "Mail",
@@ -638,6 +790,38 @@
     "role": ""
   },
   {
+    "d": "2027.03.12",
+    "t": "20:10",
+    "type": "Messages",
+    "p": "joseph",
+    "chat": [
+      [
+        "20:10",
+        0,
+        "Did you get the Azores information?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Yeah. Who's running the survey?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "I'll have them send you the contact details.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Thanks. I want to ask about the actual work before I commit.",
+        "en"
+      ]
+    ]
+  },
+  {
     "d": "2027.06.14",
     "t": "08:00",
     "type": "Calendar",
@@ -744,6 +928,50 @@
     "body": "Admission for fall 2028 with stipend, tuition support and research appointment, subject to the standard programme requirements.",
     "lang": "en",
     "role": ""
+  },
+  {
+    "d": "2028.03.20",
+    "t": "20:10",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "20:10",
+        1,
+        "博士課程、受かった。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "え！！",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "一番行きたかったところ？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "うん。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "電話していい？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "いいよ。",
+        "ja"
+      ]
+    ]
   },
   {
     "d": "2028.04.19",
@@ -1002,6 +1230,44 @@
     "role": ""
   },
   {
+    "d": "2030.10.08",
+    "t": "16:31",
+    "type": "Messages",
+    "p": "joseph",
+    "chat": [
+      [
+        "16:31",
+        0,
+        "SEND ME THE LINK AGAIN",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "It's in the email I sent you.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Can I send it to my friends?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "It's public.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Excellent!",
+        "en"
+      ]
+    ]
+  },
+  {
     "d": "2030.10.09",
     "t": "19:02",
     "type": "Messages",
@@ -1145,6 +1411,32 @@
     "role": ""
   },
   {
+    "d": "2032.05.13",
+    "t": "17:48",
+    "type": "Messages",
+    "p": "mom",
+    "chat": [
+      [
+        "17:48",
+        0,
+        "お疲れさま、先生！",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "まだ修正が残ってる。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "今日はいいじゃない。おじいちゃんも待ってるわよ。",
+        "ja"
+      ]
+    ]
+  },
+  {
     "d": "2032.05.16",
     "t": "11:25",
     "type": "Mail",
@@ -1242,6 +1534,44 @@
     "body": "We are pleased to offer a tenure-track Assistant Professor appointment beginning August 2034, including startup funding and laboratory space.",
     "lang": "en",
     "role": ""
+  },
+  {
+    "d": "2034.03.11",
+    "t": "20:05",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "20:05",
+        1,
+        "正式なオファーが来た。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "条件は？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "悪くない。研究室も使える。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "じゃあ今度ちゃんと街を見に行こうよ。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "そうしよう。",
+        "ja"
+      ]
+    ]
   },
   {
     "d": "2034.03.12",
@@ -1361,6 +1691,44 @@
     "role": ""
   },
   {
+    "d": "2036.06.07",
+    "t": "10:12",
+    "type": "Messages",
+    "p": "joseph",
+    "chat": [
+      [
+        "10:12",
+        0,
+        "They tell me you want them to redo the whole proposal.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "The sampling period is too short.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Is it really that bad?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "They can buy the equipment. They can't buy five years of observations.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "All right, all right. I'll tell them to listen to you.",
+        "en"
+      ]
+    ]
+  },
+  {
     "d": "2037.04.16",
     "t": "14:00",
     "type": "Calendar",
@@ -1395,6 +1763,38 @@
     "body": "M-047の新しい観察記録を添付します。以前の写真も見返しました。ずいぶん長い付き合いになりましたね。",
     "lang": "ja",
     "role": ""
+  },
+  {
+    "d": "2038.07.18",
+    "t": "21:08",
+    "type": "Messages",
+    "p": "saeki",
+    "chat": [
+      [
+        "21:08",
+        1,
+        "写真ありがとうございます。M-047、まだ元気そうですね。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "ええ。最初に見た時のことを覚えていますか。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "覚えてます。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "あの時は君もずいぶん小さかった。",
+        "ja"
+      ]
+    ]
   },
   {
     "d": "2039.03.22",
