@@ -1762,6 +1762,33 @@
     "role": ""
   },
   {
+    "d": "2028.04.03",
+    "t": "08:13",
+    "type": "Mail",
+    "title": "Prospective adviser — Before arrival",
+    "body": "Your undergraduate experience should let us move beyond basic photo-ID training fairly quickly. I would still like you to complete the lab's reliability assessment. We can discuss an existing dataset rather than requiring you to establish a new field site.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2028.04.05",
+    "t": "09:20",
+    "type": "Mail",
+    "title": "Sent — Re: Before arrival",
+    "body": "That would be helpful. Could I read the existing sampling protocol before September? I would like to understand which observations were collected consistently across years.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2028.04.09",
+    "t": "10:27",
+    "type": "Mail",
+    "title": "Re: Before arrival",
+    "body": "Attached are the published protocol and two papers from the group. The unpublished archive will require a separate agreement after you arrive. Enjoy the rest of your senior year.",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2028.04.12",
     "t": "17:05",
     "type": "Mail",
@@ -1830,11 +1857,83 @@
     ]
   },
   {
+    "d": "2028.05.28",
+    "t": "22:16",
+    "type": "Notes",
+    "title": "博士課程まで",
+    "body": "論文2本。Rのコード整理。夏のうちに音響の基礎を復習。引っ越し。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2028.06.12",
+    "t": "12:41",
+    "type": "Mail",
+    "title": "Graduate programme — Prior coursework",
+    "body": "The programme director can review your undergraduate quantitative coursework for placement into the advanced methods sequence. This does not waive the doctoral research or examination requirements.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2028.06.14",
+    "t": "13:48",
+    "type": "Mail",
+    "title": "Sent — Coursework review",
+    "body": "Attached are the syllabi and final projects from biostatistics and scientific computing. I would prefer the advanced sequence if the instructors consider my preparation sufficient.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2028.07.02",
+    "t": "14:55",
+    "type": "Mail",
+    "title": "Graduate programme — Placement",
+    "body": "The instructors have approved your placement into advanced quantitative ecology. You will still need to complete the required ethics and seminar courses.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2028.08.03",
+    "t": "22:16",
+    "type": "Notes",
+    "title": "生活費",
+    "body": "stipendは生活費に。家賃の差額は家からの援助で足りる。学期中に別の仕事を入れる必要はなさそう。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2028.08.21",
+    "t": "22:16",
+    "type": "Searches",
+    "title": "Google",
+    "body": "external monitor color accuracy spectrogram analysis",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2028.09.05",
     "t": "09:00",
     "type": "Calendar",
     "title": "Doctoral programme orientation",
     "body": "Advanced behaviour, quantitative ecology, research ethics.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2028.09.07",
+    "t": "10:00",
+    "type": "Calendar",
+    "title": "Adviser meeting",
+    "body": "Weekly Friday meeting; bring questions and one-page progress summary.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2028.09.10",
+    "t": "09:23",
+    "type": "Mail",
+    "title": "Lab technician — Training assessment",
+    "body": "You passed the image matching assessment. For acoustic annotation, we will use a separate blinded test next week.",
     "lang": "en",
     "role": ""
   },
@@ -1898,6 +1997,15 @@
     ]
   },
   {
+    "d": "2028.09.19",
+    "t": "10:30",
+    "type": "Mail",
+    "title": "Acoustic annotation assessment",
+    "body": "Your contour agreement is high, but you are excluding more faint signals than the reference annotators. Let's review the borderline clips together.",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2028.09.20",
     "t": "22:18",
     "type": "Notes",
@@ -1907,11 +2015,47 @@
     "role": ""
   },
   {
+    "d": "2028.09.21",
+    "t": "10:00",
+    "type": "Calendar",
+    "title": "Annotation review",
+    "body": "Technician; compare 25 borderline clips.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2028.09.28",
+    "t": "12:44",
+    "type": "Mail",
+    "title": "Adviser — Workload",
+    "body": "Your coursework is going well. I suggest keeping the first semester free of optional teaching assignments so you can establish the archive workflow. Your research appointment covers the stipend.",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2028.10.03",
     "t": "14:00",
     "type": "Calendar",
     "title": "Data steward meeting",
     "body": "Review permissions and archive structure.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2028.10.05",
+    "t": "22:16",
+    "type": "Notes",
+    "title": "金曜",
+    "body": "先生が自分のコードを一行ずつ見てくれた。欠測値の処理が雑だった。次回までに直す。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2028.10.09",
+    "t": "22:16",
+    "type": "Searches",
+    "title": "Google",
+    "body": "R renv reproducible research package versions",
     "lang": "en",
     "role": ""
   },
@@ -1952,6 +2096,42 @@
     "role": ""
   },
   {
+    "d": "2028.10.26",
+    "t": "15:05",
+    "type": "Mail",
+    "title": "Sent — Archive summary",
+    "body": "Of the twelve years reviewed, seven have sufficiently comparable encounter metadata. Three also have synchronised audio suitable for the initial caller-attribution analysis.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2028.10.29",
+    "t": "16:12",
+    "type": "Mail",
+    "title": "Adviser — Archive summary",
+    "body": "Excellent. This is why I wanted you to begin with the archive. A new student would ordinarily spend much longer establishing this coverage. Let's plan the first chapter around those three years.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2028.11.02",
+    "t": "10:00",
+    "type": "Calendar",
+    "title": "Quantitative ecology office hours",
+    "body": "Discuss repeated dyads and model identifiability.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2028.11.05",
+    "t": "22:16",
+    "type": "Notes",
+    "title": "統計",
+    "body": "モデルが複雑なら正しいわけではない。推定できない項目を増やしていた。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
     "d": "2028.11.08",
     "t": "22:18",
     "type": "Searches",
@@ -1970,11 +2150,65 @@
     "role": ""
   },
   {
+    "d": "2028.11.27",
+    "t": "10:33",
+    "type": "Mail",
+    "title": "Adviser — Draft figure",
+    "body": "The figure is clear, but the apparent association may be driven by a few frequently observed animals. Try a leave-one-individual-out sensitivity check.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2028.12.03",
+    "t": "11:40",
+    "type": "Mail",
+    "title": "Sent — Sensitivity check",
+    "body": "Two individuals account for much of the estimated effect. I have attached the revised plot. I think the sampling criteria need tightening before we proceed.",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2028.12.04",
     "t": "10:35",
     "type": "Mail",
     "title": "Committee membership",
     "body": "The quantitative ecology faculty member has agreed to join. Please send a two-page overview before the January meeting.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2028.12.07",
+    "t": "10:00",
+    "type": "Calendar",
+    "title": "Semester progress review",
+    "body": "Coursework complete for term; agree spring priorities.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2028.12.10",
+    "t": "22:16",
+    "type": "Notes",
+    "title": "冬休み",
+    "body": "解析は一旦止める。帰国中は文献だけ。先生にもそう言われた。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2029.01.08",
+    "t": "14:01",
+    "type": "Mail",
+    "title": "SPW Foundation — Equipment access",
+    "body": "The Japanese partner laboratory has a spare calibrated recorder available for institutional loan. If your adviser is interested, we can put the two equipment managers in contact.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2029.01.10",
+    "t": "15:08",
+    "type": "Mail",
+    "title": "Sent — Equipment loan",
+    "body": "Thank you. I have copied our lab manager. Please arrange the loan through the institutions; we will need the calibration history and insurance terms.",
     "lang": "en",
     "role": ""
   },
@@ -1997,11 +2231,38 @@
     "role": ""
   },
   {
+    "d": "2029.01.16",
+    "t": "16:15",
+    "type": "Mail",
+    "title": "Lab manager — Loan terms",
+    "body": "The loan would save approximately one procurement cycle. We still need to verify compatibility and arrange shipping through the university.",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2029.01.23",
     "t": "23:05",
     "type": "Searches",
     "title": "Google",
     "body": "passive acoustic localization time difference of arrival uncertainty",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2029.01.29",
+    "t": "10:00",
+    "type": "Calendar",
+    "title": "Equipment managers call",
+    "body": "Loan agreement; calibration; customs documentation.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2029.02.01",
+    "t": "09:29",
+    "type": "Mail",
+    "title": "Adviser — Field budget",
+    "body": "With the loan recorder available, we can retain the funds originally allocated for purchase and request approval to use them for technician time and additional survey days.",
     "lang": "en",
     "role": ""
   },
@@ -2021,6 +2282,15 @@
     "title": "Re: Equipment quotation",
     "body": "The clocks drift independently. We recommend a common timing reference and a bench test before deployment.",
     "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2029.02.11",
+    "t": "22:16",
+    "type": "Notes",
+    "title": "予算",
+    "body": "機材が借りられるのは大きい。技術員の時間が増えれば自分だけで試行錯誤する必要がない。",
+    "lang": "ja",
     "role": ""
   },
   {
@@ -2083,6 +2353,24 @@
     "role": ""
   },
   {
+    "d": "2029.02.25",
+    "t": "11:43",
+    "type": "Mail",
+    "title": "Technician — Timing test",
+    "body": "The shared timing reference performed well on the bench. Repeat the test after transport; connectors can loosen in transit.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2029.03.04",
+    "t": "10:00",
+    "type": "Calendar",
+    "title": "Proposal writing session",
+    "body": "Adviser reserved two hours to review aims and feasibility.",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2029.03.06",
     "t": "14:12",
     "type": "Mail",
@@ -2097,6 +2385,24 @@
     "type": "Mail",
     "title": "Sent — Protocol amendment",
     "body": "The revised protocol specifies passive recording, approach limits and stopping criteria. No playback is included in this field season.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2029.03.12",
+    "t": "13:57",
+    "type": "Mail",
+    "title": "Adviser — Proposal draft",
+    "body": "Your first aim is ready. The second depends on field validation. Keep the third as a comparative chapter using existing data so that a failed field season does not jeopardise the dissertation.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2029.03.14",
+    "t": "14:04",
+    "type": "Mail",
+    "title": "Sent — Chapter plan",
+    "body": "I agree. I have separated the minimum dissertation dataset from the additional observations we hope to collect.",
     "lang": "en",
     "role": ""
   },
@@ -2119,12 +2425,57 @@
     "role": ""
   },
   {
+    "d": "2029.04.08",
+    "t": "15:11",
+    "type": "Mail",
+    "title": "Field partner — Housing",
+    "body": "The research station has a room available for your first rotation. The second rotation overlaps with another group; we can suggest nearby accommodation.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2029.04.10",
+    "t": "16:18",
+    "type": "Mail",
+    "title": "Sent — Housing",
+    "body": "Please send the dates of the overlap. I can arrange private accommodation for that period if the station is full.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2029.04.17",
+    "t": "22:16",
+    "type": "Searches",
+    "title": "Google",
+    "body": "short term furnished apartment near marine research station",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2029.04.25",
     "t": "10:35",
     "type": "Mail",
     "title": "Research compliance — Clearance",
     "body": "The institutional review is complete. Field activities remain conditional on the local authorisations and approved protocol.",
     "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2029.05.02",
+    "t": "09:32",
+    "type": "Mail",
+    "title": "Adviser — Summer support",
+    "body": "Our existing project grant covers the vessel and staff time for the scheduled surveys. Your dissertation work will be embedded in that effort rather than requiring a separate charter programme.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2029.05.07",
+    "t": "22:16",
+    "type": "Notes",
+    "title": "調査計画",
+    "body": "既存の調査に入れる。船を一から手配しなくていい。ただし自分の都合で調査ルートを変えない。",
+    "lang": "ja",
     "role": ""
   },
   {
@@ -2160,6 +2511,15 @@
     "type": "Calendar",
     "title": "Doctoral field season",
     "body": "Lead matched visual/acoustic observation shifts under project protocol.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2029.06.11",
+    "t": "10:00",
+    "type": "Calendar",
+    "title": "Field training check",
+    "body": "Observer agreement and emergency drill.",
     "lang": "en",
     "role": ""
   },
@@ -2211,6 +2571,24 @@
     "role": ""
   },
   {
+    "d": "2029.06.18",
+    "t": "22:16",
+    "type": "Notes",
+    "title": "観察",
+    "body": "行動分類で意見が割れた。現場では両方の記録を残す。帰ってから映像を確認。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2029.06.21",
+    "t": "13:00",
+    "type": "Mail",
+    "title": "Technician — Observer agreement",
+    "body": "Your travelling/resting classifications agree well with the experienced observer. For milling, use the narrower definition in the protocol.",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2029.06.27",
     "t": "10:35",
     "type": "Mail",
@@ -2226,6 +2604,24 @@
     "title": "Sent — Survey logs",
     "body": "Two recovered. The third is missing in both logs; I have marked it missing rather than estimating it.",
     "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2029.07.02",
+    "t": "14:07",
+    "type": "Mail",
+    "title": "Adviser — Weekly check-in",
+    "body": "The first three weeks look productive. Do not add extra survey hours just because the weather is favourable. Fatigue affects both safety and observation quality.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2029.07.09",
+    "t": "22:16",
+    "type": "Notes",
+    "title": "休み",
+    "body": "洗濯。靴を乾かす。午後は寝た。",
+    "lang": "ja",
     "role": ""
   },
   {
@@ -2274,6 +2670,24 @@
     "role": ""
   },
   {
+    "d": "2029.08.19",
+    "t": "16:21",
+    "type": "Mail",
+    "title": "Sent — Field summary",
+    "body": "The season produced 46 usable matched encounters under the prespecified criteria. The remaining recordings will be retained for other analyses. I have attached the exclusion log.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2029.08.22",
+    "t": "08:28",
+    "type": "Mail",
+    "title": "Adviser — Field summary",
+    "body": "This is sufficient to validate the archive workflow. We do not need to repeat the entire season next year unless the validation reveals a specific gap.",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2029.09.06",
     "t": "10:35",
     "type": "Mail",
@@ -2288,6 +2702,33 @@
     "type": "Searches",
     "title": "Google",
     "body": "individual recognition comparative animal cognition experimental design",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2029.09.12",
+    "t": "10:00",
+    "type": "Calendar",
+    "title": "Qualifying exam practice",
+    "body": "Two senior doctoral students; mock questions.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2029.09.13",
+    "t": "22:16",
+    "type": "Notes",
+    "title": "模擬試験",
+    "body": "音響以外の動物の個体認識について聞かれて答えが浅かった。鳥類の論文を読む。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2029.09.19",
+    "t": "22:16",
+    "type": "Searches",
+    "title": "Google",
+    "body": "individual vocal recognition corvids pinnipeds comparative cognition",
     "lang": "en",
     "role": ""
   },
@@ -2381,6 +2822,15 @@
     "role": ""
   },
   {
+    "d": "2029.10.23",
+    "t": "12:56",
+    "type": "Mail",
+    "title": "Adviser — After candidacy",
+    "body": "You are ahead of the usual schedule because the first chapter is already well developed. Let's keep the four-year plan as a possibility, not a deadline. We will reassess after the first manuscript review.",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2029.11.05",
     "t": "10:35",
     "type": "Mail",
@@ -2399,6 +2849,24 @@
     "role": ""
   },
   {
+    "d": "2029.11.19",
+    "t": "10:00",
+    "type": "Calendar",
+    "title": "Statistics collaborator meeting",
+    "body": "Review dyadic model and permutation design.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2029.11.22",
+    "t": "14:10",
+    "type": "Mail",
+    "title": "Quantitative collaborator — Code review",
+    "body": "The model is now appropriate for the question. I have suggested two diagnostic plots. Please run them yourself so you can explain the assumptions in the defense.",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2029.12.03",
     "t": "10:35",
     "type": "Mail",
@@ -2413,6 +2881,15 @@
     "type": "Notes",
     "title": "図4",
     "body": "色を減らす。予測値と区間。凡例が長い。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2029.12.12",
+    "t": "22:16",
+    "type": "Notes",
+    "title": "論文",
+    "body": "Introductionを書き直す。面白い結果から始めるのではなく、何が分かっていないか。",
     "lang": "ja",
     "role": ""
   },
@@ -2440,6 +2917,24 @@
     "type": "Notes",
     "title": "Paper 1",
     "body": "Social Association Predicts Context-Dependent Whistle Exchange in Bottlenose Dolphins\nCheck model diagnostics; archive analysis code; confirm author order.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2030.01.16",
+    "t": "16:24",
+    "type": "Mail",
+    "title": "Adviser — Manuscript meeting",
+    "body": "I have made extensive comments on the introduction. The analysis is strong, but the framing needs to be accessible to readers outside marine mammalogy.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2030.01.20",
+    "t": "08:31",
+    "type": "Mail",
+    "title": "Sent — Introduction revision",
+    "body": "I have shortened the species-specific background and introduced the broader problem of maintaining social relationships before discussing whistles.",
     "lang": "en",
     "role": ""
   },
@@ -2476,6 +2971,42 @@
     "type": "Mail",
     "title": "Editorial office — Under review",
     "body": "Your manuscript has passed the initial checks and is now with external reviewers.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2030.02.24",
+    "t": "10:00",
+    "type": "Calendar",
+    "title": "Dissertation chapter 2 planning",
+    "body": "Work on validation chapter while manuscript is under review.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2030.03.05",
+    "t": "22:16",
+    "type": "Notes",
+    "title": "第二章",
+    "body": "第一章の返事を待っていても仕方ない。音源定位の誤差を先にまとめる。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2030.03.19",
+    "t": "11:52",
+    "type": "Mail",
+    "title": "Technician — Validation files",
+    "body": "The calibration recordings are uploaded. The reference positions are in a separate file so you can evaluate the estimates blind.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2030.04.07",
+    "t": "12:59",
+    "type": "Mail",
+    "title": "Sent — Validation results",
+    "body": "The median error is acceptable under calm conditions but increases substantially in rougher water. I propose restricting caller attribution to the validated conditions.",
     "lang": "en",
     "role": ""
   },
@@ -2569,6 +3100,15 @@
     "role": ""
   },
   {
+    "d": "2030.04.14",
+    "t": "13:06",
+    "type": "Mail",
+    "title": "Adviser — Revision support",
+    "body": "Let's divide the revision work. You lead the analysis and response; I will help with the conceptual framing. Our statistics collaborator has offered a meeting next week.",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2030.04.16",
     "t": "14:00",
     "type": "Calendar",
@@ -2583,6 +3123,15 @@
     "type": "Searches",
     "title": "Google",
     "body": "dyadic mixed model crossed random effects",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2030.04.20",
+    "t": "10:00",
+    "type": "Calendar",
+    "title": "Revision statistics meeting",
+    "body": "Review group size controls; alternative model.",
     "lang": "en",
     "role": ""
   },
@@ -2646,6 +3195,15 @@
     "role": ""
   },
   {
+    "d": "2030.05.15",
+    "t": "15:20",
+    "type": "Mail",
+    "title": "Adviser — Progress",
+    "body": "The revised results are less dramatic but stronger scientifically. This is a normal part of publishing. You have not lost a semester by doing the analysis properly.",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2030.05.27",
     "t": "10:35",
     "type": "Mail",
@@ -2655,11 +3213,38 @@
     "role": ""
   },
   {
+    "d": "2030.06.01",
+    "t": "16:27",
+    "type": "Mail",
+    "title": "SPW partner — Summer access",
+    "body": "The partner team can provide a short validation visit in July rather than a full field season. Existing staff will be present for the scheduled surveys.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2030.06.04",
+    "t": "08:34",
+    "type": "Mail",
+    "title": "Sent — Validation visit",
+    "body": "Three weeks should be sufficient. I will send a list of the specific conditions we need to test rather than expanding the sampling objectives.",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2030.06.08",
     "t": "22:18",
     "type": "Notes",
     "title": "返答書",
     "body": "Reviewer 1の質問3とReviewer 2の質問5は同じ解析で回答できる。ページ番号は最後に入れる。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2030.06.11",
+    "t": "22:16",
+    "type": "Notes",
+    "title": "夏",
+    "body": "追加調査は必要な条件だけ。論文の修正と重なるので日程を詰めすぎない。",
     "lang": "ja",
     "role": ""
   },
@@ -2741,6 +3326,24 @@
     "role": ""
   },
   {
+    "d": "2030.07.20",
+    "t": "10:00",
+    "type": "Calendar",
+    "title": "Validation visit begins",
+    "body": "Three-week targeted survey; existing project infrastructure.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2030.08.12",
+    "t": "11:55",
+    "type": "Mail",
+    "title": "Sent — Validation report",
+    "body": "The additional observations support the revised attribution threshold. No further deployment is needed for this chapter.",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2030.08.19",
     "t": "10:35",
     "type": "Mail",
@@ -2810,6 +3413,15 @@
         "ja"
       ]
     ]
+  },
+  {
+    "d": "2030.09.25",
+    "t": "12:02",
+    "type": "Mail",
+    "title": "Adviser — Congratulations",
+    "body": "Well done. The paper is a substantial piece of work. Take the weekend off; on Friday we can discuss how the remaining chapters fit together.",
+    "lang": "en",
+    "role": ""
   },
   {
     "d": "2030.10.02",
@@ -2903,12 +3515,102 @@
     ]
   },
   {
+    "d": "2030.10.16",
+    "t": "10:00",
+    "type": "Calendar",
+    "title": "Annual committee review",
+    "body": "First paper accepted; validation chapter draft; comparative chapter feasibility.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2030.10.19",
+    "t": "14:16",
+    "type": "Mail",
+    "title": "Committee — Progress report",
+    "body": "The committee considers a spring 2032 defense feasible provided the remaining chapters are completed to the required standard. No change to degree requirements is proposed.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2030.11.04",
+    "t": "22:16",
+    "type": "Notes",
+    "title": "残り",
+    "body": "第二章は方法の論文。第三章は長期の関係。比較研究は無理に一本の結論にまとめない。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2030.11.18",
+    "t": "16:30",
+    "type": "Mail",
+    "title": "Adviser — Teaching",
+    "body": "You have fulfilled the programme's teaching requirement through this semester's discussion sections. If you want more teaching experience, we can arrange a guest lecture without adding a full appointment.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2030.12.02",
+    "t": "10:00",
+    "type": "Calendar",
+    "title": "Guest lecture",
+    "body": "Animal communication; undergraduate course.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2030.12.03",
+    "t": "22:16",
+    "type": "Notes",
+    "title": "授業",
+    "body": "学生がsignature whistleを名前そのものだと思っていた。次は例え方を変える。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2031.01.07",
+    "t": "10:51",
+    "type": "Mail",
+    "title": "Adviser — Comparative chapter",
+    "body": "Saeki's group has the long-term individual histories we lack. Ask whether a restricted comparison is possible. Do not assume access simply because you know the team.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2031.01.11",
+    "t": "11:58",
+    "type": "Mail",
+    "title": "Sent — 佐伯先生",
+    "body": "長期の個体記録を使った比較研究についてご相談したいです。利用可能な項目と共同研究の条件を先に確認させてください。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
     "d": "2031.01.15",
     "t": "10:35",
     "type": "Mail",
     "title": "Conference abstract — Adviser comments",
     "body": "The abstract is too close to the published paper. Emphasise the new longitudinal analysis if it is ready.",
     "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2031.01.15",
+    "t": "12:05",
+    "type": "Mail",
+    "title": "佐伯修一",
+    "body": "まず研究計画を送ってください。現地の共同研究者にも確認します。長い付き合いですが、データの扱いは他の研究者と同じ手続きでお願いします。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2031.01.18",
+    "t": "22:16",
+    "type": "Notes",
+    "title": "比較",
+    "body": "先生の言う通り。昔から知っていることと、データを自由に使えることは違う。",
+    "lang": "ja",
     "role": ""
   },
   {
@@ -2921,11 +3623,38 @@
     "role": ""
   },
   {
+    "d": "2031.02.09",
+    "t": "14:19",
+    "type": "Mail",
+    "title": "Sent — Validation manuscript",
+    "body": "The methods chapter is ready for internal review. I have included the failed calibration conditions as well as the successful ones.",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2031.02.12",
     "t": "11:00",
     "type": "Calendar",
     "title": "Undergraduate mentoring",
     "body": "Review photo-ID training set.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2031.02.15",
+    "t": "15:26",
+    "type": "Mail",
+    "title": "Adviser — Validation manuscript",
+    "body": "Good. The negative results make this useful to other groups. I suggest submitting it as a methods paper rather than folding everything into the dissertation.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2031.03.08",
+    "t": "10:00",
+    "type": "Calendar",
+    "title": "Methods manuscript submission",
+    "body": "Coauthor approval and supplementary files.",
     "lang": "en",
     "role": ""
   },
@@ -2948,6 +3677,24 @@
     "role": ""
   },
   {
+    "d": "2031.04.12",
+    "t": "08:40",
+    "type": "Mail",
+    "title": "Editorial decision — Revision",
+    "body": "The reviewers request additional detail on the reference-position uncertainty and the conditions under which the method should not be used.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2031.04.15",
+    "t": "09:47",
+    "type": "Mail",
+    "title": "Sent — Revision plan",
+    "body": "We can address both requests using the existing calibration files. I do not think another field season is necessary.",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2031.04.29",
     "t": "14:00",
     "type": "Calendar",
@@ -2963,6 +3710,15 @@
     "title": "発表練習",
     "body": "14分。2分削る。音声の例は一つで十分。",
     "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2031.05.06",
+    "t": "10:00",
+    "type": "Calendar",
+    "title": "Methods paper revision submission",
+    "body": "Updated uncertainty analysis and limitations.",
+    "lang": "en",
     "role": ""
   },
   {
@@ -3076,6 +3832,15 @@
     "role": ""
   },
   {
+    "d": "2031.06.18",
+    "t": "11:01",
+    "type": "Mail",
+    "title": "Editorial decision — Accepted",
+    "body": "The revised methods manuscript has been accepted.",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2031.07.12",
     "t": "09:00",
     "type": "Calendar",
@@ -3141,12 +3906,75 @@
     ]
   },
   {
+    "d": "2031.08.12",
+    "t": "12:08",
+    "type": "Mail",
+    "title": "Comparative project — Data agreement",
+    "body": "The approved derived dataset is ready. Please retain the site-specific identifiers and do not attempt to link them to public sighting photographs.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2031.08.16",
+    "t": "22:16",
+    "type": "Notes",
+    "title": "第三章",
+    "body": "変数名を揃えるだけで比較できるわけではない。観察方法の差を表にする。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
     "d": "2031.08.23",
     "t": "10:35",
     "type": "Mail",
     "title": "Comparative project — Next steps",
     "body": "We can share derived encounter summaries under a new agreement. Raw photographs will remain with each project.",
     "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2031.09.03",
+    "t": "10:00",
+    "type": "Calendar",
+    "title": "Comparative analysis meeting",
+    "body": "Japanese and US collaborators; review common definitions.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2031.09.20",
+    "t": "15:29",
+    "type": "Mail",
+    "title": "Sent — Preliminary comparison",
+    "body": "The direction of the association is similar across sites, but the estimates are not directly comparable. I propose presenting them separately.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2031.09.24",
+    "t": "16:36",
+    "type": "Mail",
+    "title": "Adviser — Preliminary comparison",
+    "body": "Agreed. A careful comparison is sufficient for the chapter. There is no requirement that every chapter be published before the defense.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2031.10.04",
+    "t": "10:00",
+    "type": "Calendar",
+    "title": "Committee progress review",
+    "body": "Confirm remaining milestones and spring defense feasibility.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2031.10.06",
+    "t": "22:16",
+    "type": "Notes",
+    "title": "四年",
+    "body": "予定通りなら春に終わる。データが最初からあったこと、先生が毎週時間を取ってくれたことが大きい。",
+    "lang": "ja",
     "role": ""
   },
   {
@@ -3195,6 +4023,15 @@
     "role": ""
   },
   {
+    "d": "2031.11.12",
+    "t": "10:57",
+    "type": "Mail",
+    "title": "Adviser — Writing schedule",
+    "body": "Send one chapter at a time. I have blocked Friday mornings through February for dissertation feedback. Please leave at least three weeks for committee review.",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2031.11.19",
     "t": "10:35",
     "type": "Mail",
@@ -3213,11 +4050,38 @@
     "role": ""
   },
   {
+    "d": "2031.12.03",
+    "t": "11:04",
+    "type": "Mail",
+    "title": "Sent — Chapter 1",
+    "body": "The published chapter has been adapted to the dissertation format. I have added the broader context and clarified the relationship to chapter 2.",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2031.12.08",
     "t": "14:00",
     "type": "Calendar",
     "title": "Fellowship application deadline",
     "body": "Submit proposal, budget and disclosure.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2031.12.17",
+    "t": "12:11",
+    "type": "Mail",
+    "title": "Adviser — Chapter 1 feedback",
+    "body": "The transition is better. Avoid repeating the entire published introduction in the general introduction.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2032.01.07",
+    "t": "10:00",
+    "type": "Calendar",
+    "title": "Dissertation writing meeting",
+    "body": "General introduction and synthesis outline.",
     "lang": "en",
     "role": ""
   },
@@ -3240,6 +4104,24 @@
     "role": ""
   },
   {
+    "d": "2032.01.28",
+    "t": "14:25",
+    "type": "Mail",
+    "title": "Sent — Synthesis draft",
+    "body": "The synthesis distinguishes evidence for association-dependent communication from evidence for recognition. The latter remains an open question.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2032.02.02",
+    "t": "15:32",
+    "type": "Mail",
+    "title": "Adviser — Synthesis",
+    "body": "This is the right distinction. You do not need to solve every question raised by the dissertation. That is what the next stage of your career is for.",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2032.02.08",
     "t": "10:00",
     "type": "Calendar",
@@ -3254,6 +4136,15 @@
     "type": "Mail",
     "title": "Committee — Defense scheduling",
     "body": "May 13 works for all members. Please distribute the full dissertation at least three weeks beforehand.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2032.02.18",
+    "t": "16:39",
+    "type": "Mail",
+    "title": "Graduate programme — Degree audit",
+    "body": "All required coursework, teaching, research ethics training and candidacy milestones are complete. The remaining requirements are the defense and approved dissertation deposit.",
     "lang": "en",
     "role": ""
   },
@@ -3276,11 +4167,38 @@
     "role": ""
   },
   {
+    "d": "2032.03.28",
+    "t": "22:16",
+    "type": "Notes",
+    "title": "謝辞",
+    "body": "先生、技術員、現地チーム、共同研究者。家族。財団の支援は正式名称と助成番号を確認。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2032.04.06",
+    "t": "09:53",
+    "type": "Mail",
+    "title": "Adviser — Full draft",
+    "body": "I have read the full draft. The science is ready for committee review after the remaining editorial corrections. Four years is unusually efficient; the existing archive and your preparation made a considerable difference.",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2032.04.19",
     "t": "10:35",
     "type": "Mail",
     "title": "Sent — Dissertation to committee",
     "body": "Attached is the dissertation and supplementary methods. Thank you for your time.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2032.04.25",
+    "t": "10:00",
+    "type": "Calendar",
+    "title": "Defense rehearsal",
+    "body": "Adviser and lab members; 45-minute talk and questions.",
     "lang": "en",
     "role": ""
   },
@@ -3332,6 +4250,15 @@
     "title": "Mock defense",
     "body": "Practice questions with graduate students.",
     "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2032.05.05",
+    "t": "22:16",
+    "type": "Notes",
+    "title": "練習",
+    "body": "質問に答える前に少し考える。知らないことを推測で埋めない。",
+    "lang": "ja",
     "role": ""
   },
   {
@@ -3416,6 +4343,24 @@
     "type": "Mail",
     "title": "Graduate school — Defense outcome",
     "body": "Congratulations. The committee has approved your dissertation subject to minor revisions.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2032.05.18",
+    "t": "12:14",
+    "type": "Mail",
+    "title": "Sent — Thank you",
+    "body": "Thank you for the time you have given me over the last four years, particularly the weekly meetings and the manuscript revisions. I could not have completed the work on this schedule without your guidance.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2032.05.19",
+    "t": "13:21",
+    "type": "Mail",
+    "title": "Adviser — Re: Thank you",
+    "body": "You did the work. Remember that good research also depends on the people who make the work possible. Give your own students the time they need when you have a group of your own.",
     "lang": "en",
     "role": ""
   },
