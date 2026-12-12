@@ -522,6 +522,50 @@
     ]
   },
   {
+    "d": "2037.01.26",
+    "t": "11:42",
+    "type": "Messages",
+    "p": "lucasferreira",
+    "chat": [
+      [
+        "11:42",
+        0,
+        "Daniel's a good guy",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Yeah.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "We're thinking of going to a match together in June",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Already?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "You can come too if you want",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "How generous.",
+        "en"
+      ]
+    ]
+  },
+  {
     "d": "2037.01.27",
     "t": "17:54",
     "type": "Messages",
@@ -657,6 +701,86 @@
         "",
         1,
         "Come by.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2042.03.17",
+    "t": "21:08",
+    "type": "Messages",
+    "p": "lucasferreira",
+    "chat": [
+      [
+        "21:08",
+        0,
+        "My nephew wants to do a PhD",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "In what?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Engineering. My sister keeps asking me if it's a good investment",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Depends what he wants to do.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "That's what I said. Funny though. When I was younger everyone thought getting a doctorate would solve all my problems.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Did it?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "It solved some and gave me several new ones",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Sounds about right.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Would you do it again?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Yes.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Even knowing how much of your life you'd spend writing grant applications?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Unfortunately.",
         "en"
       ]
     ]
