@@ -1,0 +1,502 @@
+[
+  {
+    "d": "2028.09.18",
+    "t": "10:00",
+    "type": "Messages",
+    "p": "lucasferreira",
+    "chat": [
+      [
+        "10:00",
+        0,
+        "Don't pull the cable by the connector.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Got it.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2028.10.06",
+    "t": "11:13",
+    "type": "Messages",
+    "p": "lucasferreira",
+    "chat": [
+      [
+        "11:13",
+        0,
+        "There's a Brazilian place near campus.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Let's go.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2028.11.16",
+    "t": "12:26",
+    "type": "Messages",
+    "p": "lucasferreira",
+    "chat": [
+      [
+        "12:26",
+        0,
+        "The recorder failed the pressure test.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Can we isolate the leak?",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2029.01.30",
+    "t": "13:39",
+    "type": "Messages",
+    "p": "lucasferreira",
+    "chat": [
+      [
+        "13:39",
+        0,
+        "That spare unit could save us months.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Let's test it first.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2029.06.16",
+    "t": "14:52",
+    "type": "Messages",
+    "p": "lucasferreira",
+    "chat": [
+      [
+        "14:52",
+        0,
+        "You look green.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I'm fine.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2029.07.13",
+    "t": "15:05",
+    "type": "Messages",
+    "p": "lucasferreira",
+    "chat": [
+      [
+        "15:05",
+        0,
+        "We're watching the match at mine.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "What time?",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2029.08.23",
+    "t": "16:18",
+    "type": "Messages",
+    "p": "lucasferreira",
+    "chat": [
+      [
+        "16:18",
+        0,
+        "Both drives verified.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Good. I'll return the spare.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2029.11.07",
+    "t": "17:31",
+    "type": "Messages",
+    "p": "lucasferreira",
+    "chat": [
+      [
+        "17:31",
+        0,
+        "My field extension got denied.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "What happens to the last survey?",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2030.02.18",
+    "t": "18:44",
+    "type": "Messages",
+    "p": "lucasferreira",
+    "chat": [
+      [
+        "18:44",
+        0,
+        "Found the replacement seal.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I'll bring the housing.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2030.05.09",
+    "t": "19:57",
+    "type": "Messages",
+    "p": "lucasferreira",
+    "chat": [
+      [
+        "19:57",
+        0,
+        "Nana's coming too, right?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Yes.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2030.10.23",
+    "t": "20:10",
+    "type": "Messages",
+    "p": "lucasferreira",
+    "chat": [
+      [
+        "20:10",
+        0,
+        "I'm looking at monitoring jobs instead of faculty posts.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Makes sense.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2031.03.12",
+    "t": "10:23",
+    "type": "Messages",
+    "p": "lucasferreira",
+    "chat": [
+      [
+        "10:23",
+        0,
+        "Passed. Finally.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Congratulations.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2031.08.07",
+    "t": "11:36",
+    "type": "Messages",
+    "p": "lucasferreira",
+    "chat": [
+      [
+        "11:36",
+        0,
+        "Can you help with the bookshelf?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Saturday morning.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2032.06.20",
+    "t": "12:49",
+    "type": "Messages",
+    "p": "lucasferreira",
+    "chat": [
+      [
+        "12:49",
+        0,
+        "Listen to this ridiculous clip.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "That's a boat.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2033.03.14",
+    "t": "13:02",
+    "type": "Messages",
+    "p": "lucasferreira",
+    "chat": [
+      [
+        "13:02",
+        0,
+        "We have a new array going in.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Send the layout.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2034.10.05",
+    "t": "14:15",
+    "type": "Messages",
+    "p": "lucasferreira",
+    "chat": [
+      [
+        "14:15",
+        0,
+        "Need help choosing a recorder?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Yes. Call tomorrow.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2035.06.21",
+    "t": "15:28",
+    "type": "Messages",
+    "p": "lucasferreira",
+    "chat": [
+      [
+        "15:28",
+        0,
+        "I'm bringing pão de queijo.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Nana says bring the recipe too.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2036.08.17",
+    "t": "16:41",
+    "type": "Messages",
+    "p": "lucasferreira",
+    "chat": [
+      [
+        "16:41",
+        0,
+        "Your student is good with the equipment.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Glad to hear it.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2037.01.27",
+    "t": "17:54",
+    "type": "Messages",
+    "p": "lucasferreira",
+    "chat": [
+      [
+        "17:54",
+        0,
+        "Still recovering from the party.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "You danced for four hours.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2038.04.15",
+    "t": "18:07",
+    "type": "Messages",
+    "p": "lucasferreira",
+    "chat": [
+      [
+        "18:07",
+        0,
+        "The winter recordings are finally processed.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Let's discuss next week.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2039.11.22",
+    "t": "19:20",
+    "type": "Messages",
+    "p": "lucasferreira",
+    "chat": [
+      [
+        "19:20",
+        0,
+        "You watching the game?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Not until the second half.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2041.07.03",
+    "t": "20:33",
+    "type": "Messages",
+    "p": "lucasferreira",
+    "chat": [
+      [
+        "20:33",
+        0,
+        "I'm passing through town. Coffee?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Come by.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2044.08.16",
+    "t": "10:46",
+    "type": "Messages",
+    "p": "lucasferreira",
+    "chat": [
+      [
+        "10:46",
+        0,
+        "They discontinued our favourite connector.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Of course they did.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2048.06.10",
+    "t": "11:59",
+    "type": "Messages",
+    "p": "lucasferreira",
+    "chat": [
+      [
+        "11:59",
+        0,
+        "Brazil next winter? I'll show you the coast.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Send me the dates.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2053.09.22",
+    "t": "12:12",
+    "type": "Messages",
+    "p": "lucasferreira",
+    "chat": [
+      [
+        "12:12",
+        0,
+        "Thirty years and you still think every strange noise is a boat.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Usually is.",
+        "en"
+      ]
+    ]
+  }
+]
