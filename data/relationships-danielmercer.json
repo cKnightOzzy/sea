@@ -1,0 +1,642 @@
+[
+  {
+    "d": "2024.09.12",
+    "t": "10:00",
+    "type": "Messages",
+    "p": "danielmercer",
+    "chat": [
+      [
+        "10:00",
+        0,
+        "Did you get the same count for slide B?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "No. Let's check it again.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2024.09.19",
+    "t": "11:13",
+    "type": "Messages",
+    "p": "danielmercer",
+    "chat": [
+      [
+        "11:13",
+        0,
+        "Dining hall after lab?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Give me ten minutes.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2024.10.03",
+    "t": "12:26",
+    "type": "Messages",
+    "p": "danielmercer",
+    "chat": [
+      [
+        "12:26",
+        0,
+        "Those are ring-billed gulls, not herring gulls.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "How can you tell from here?",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2024.10.17",
+    "t": "13:39",
+    "type": "Messages",
+    "p": "danielmercer",
+    "chat": [
+      [
+        "13:39",
+        0,
+        "Want to go over the practice questions?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Library at seven.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2024.11.09",
+    "t": "14:52",
+    "type": "Messages",
+    "p": "danielmercer",
+    "chat": [
+      [
+        "14:52",
+        0,
+        "Bring binoculars if you have them.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I've got a pair.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2024.12.12",
+    "t": "15:05",
+    "type": "Messages",
+    "p": "danielmercer",
+    "chat": [
+      [
+        "15:05",
+        0,
+        "You flying home tomorrow?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Saturday.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.02.08",
+    "t": "16:18",
+    "type": "Messages",
+    "p": "danielmercer",
+    "chat": [
+      [
+        "16:18",
+        0,
+        "Your boots are completely useless.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "They were fine yesterday.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.03.21",
+    "t": "17:31",
+    "type": "Messages",
+    "p": "danielmercer",
+    "chat": [
+      [
+        "17:31",
+        0,
+        "How was the trip with Nana?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Good. How was yours?",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.05.12",
+    "t": "18:44",
+    "type": "Messages",
+    "p": "danielmercer",
+    "chat": [
+      [
+        "18:44",
+        0,
+        "Send me a dolphin picture if you get a good one.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "If I'm allowed to share it.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.07.19",
+    "t": "19:57",
+    "type": "Messages",
+    "p": "danielmercer",
+    "chat": [
+      [
+        "19:57",
+        0,
+        "Got bitten by about fifty mosquitoes today.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Better than seasickness.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.10.04",
+    "t": "20:10",
+    "type": "Messages",
+    "p": "danielmercer",
+    "chat": [
+      [
+        "20:10",
+        0,
+        "There's a migration count at dawn.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Send the location.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2026.02.14",
+    "t": "10:23",
+    "type": "Messages",
+    "p": "danielmercer",
+    "chat": [
+      [
+        "10:23",
+        0,
+        "You busy tonight? Actually stupid question.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Tomorrow works.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2026.04.24",
+    "t": "11:36",
+    "type": "Messages",
+    "p": "danielmercer",
+    "chat": [
+      [
+        "11:36",
+        0,
+        "Your poster has approximately nine thousand words.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "It's already printed.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2026.09.05",
+    "t": "12:49",
+    "type": "Messages",
+    "p": "danielmercer",
+    "chat": [
+      [
+        "12:49",
+        0,
+        "My new roommate plays drums.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "At what time?",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2027.03.12",
+    "t": "13:02",
+    "type": "Messages",
+    "p": "danielmercer",
+    "chat": [
+      [
+        "13:02",
+        0,
+        "How's Nana liking France?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "She's busy. Seems happy.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2027.10.21",
+    "t": "14:15",
+    "type": "Messages",
+    "p": "danielmercer",
+    "chat": [
+      [
+        "14:15",
+        0,
+        "I'm applying to three ecology programmes.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Which ones?",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2028.05.20",
+    "t": "15:28",
+    "type": "Messages",
+    "p": "danielmercer",
+    "chat": [
+      [
+        "15:28",
+        0,
+        "Your family want a photo of us?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "My mother does.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2028.08.26",
+    "t": "16:41",
+    "type": "Messages",
+    "p": "danielmercer",
+    "chat": [
+      [
+        "16:41",
+        0,
+        "Found the mug you left in my car.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Keep it.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2029.11.23",
+    "t": "17:54",
+    "type": "Messages",
+    "p": "danielmercer",
+    "chat": [
+      [
+        "17:54",
+        0,
+        "My parents said you're welcome if you're around.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Thanks. I'm staying here this year.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2030.09.24",
+    "t": "18:07",
+    "type": "Messages",
+    "p": "danielmercer",
+    "chat": [
+      [
+        "18:07",
+        0,
+        "Saw your paper got accepted. About time.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Tell me about it.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2031.06.04",
+    "t": "19:20",
+    "type": "Messages",
+    "p": "danielmercer",
+    "chat": [
+      [
+        "19:20",
+        0,
+        "Three days in Maine in August?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Send me the dates.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2032.05.15",
+    "t": "20:33",
+    "type": "Messages",
+    "p": "danielmercer",
+    "chat": [
+      [
+        "20:33",
+        0,
+        "Dr Kujo sounds ridiculous.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Don't start.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2033.10.07",
+    "t": "10:46",
+    "type": "Messages",
+    "p": "danielmercer",
+    "chat": [
+      [
+        "10:46",
+        0,
+        "I got the position in Oregon.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Congratulations. When do you move?",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2034.08.25",
+    "t": "11:59",
+    "type": "Messages",
+    "p": "danielmercer",
+    "chat": [
+      [
+        "11:59",
+        0,
+        "Do you have an office with a window?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Yes. It overlooks a parking lot.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2035.06.14",
+    "t": "12:12",
+    "type": "Messages",
+    "p": "danielmercer",
+    "chat": [
+      [
+        "12:12",
+        0,
+        "We're coming east in July. Dinner?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Come to ours.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2036.02.02",
+    "t": "13:25",
+    "type": "Messages",
+    "p": "danielmercer",
+    "chat": [
+      [
+        "13:25",
+        0,
+        "Nana told us. Congratulations, man.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Thanks.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2037.01.26",
+    "t": "14:38",
+    "type": "Messages",
+    "p": "danielmercer",
+    "chat": [
+      [
+        "14:38",
+        0,
+        "Made it home. Tell Nana the cake was incredible.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Will do.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2038.06.08",
+    "t": "15:51",
+    "type": "Messages",
+    "p": "danielmercer",
+    "chat": [
+      [
+        "15:51",
+        0,
+        "She's finally sleeping through the night.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "How long did that take?",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2039.09.14",
+    "t": "16:04",
+    "type": "Messages",
+    "p": "danielmercer",
+    "chat": [
+      [
+        "16:04",
+        0,
+        "Cabin is available in October.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I'll check my teaching schedule.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2041.08.11",
+    "t": "17:17",
+    "type": "Messages",
+    "p": "danielmercer",
+    "chat": [
+      [
+        "17:17",
+        0,
+        "Same cabin next month? No pressure.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Send me the dates.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2045.05.17",
+    "t": "18:30",
+    "type": "Messages",
+    "p": "danielmercer",
+    "chat": [
+      [
+        "18:30",
+        0,
+        "My daughter wants to see your lab.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Bring her on Friday.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2050.10.06",
+    "t": "19:43",
+    "type": "Messages",
+    "p": "danielmercer",
+    "chat": [
+      [
+        "19:43",
+        0,
+        "Found our freshman lab photo.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Delete it.",
+        "en"
+      ]
+    ]
+  }
+]
