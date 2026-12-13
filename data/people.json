@@ -233,10 +233,10 @@
     "en",
     "博士生"
   ],
-  "nana_mom": [
-    "奈奈妈妈",
-    "Family",
-    "zh",
-    "奈奈的母亲"
+  "unknown_hospital": [
+    "Unknown Number",
+    "Other",
+    "en",
+    ""
   ]
 }

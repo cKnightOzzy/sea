@@ -38,7 +38,7 @@ form.addEventListener('submit',async e=>{
     if(r.id!==repoId||r.owner.id!==ownerId||!r.permissions?.push)throw Error('这个令牌没有 sea 仓库写入权限。');
     head=await getHead();
     status.textContent='正在读取最新的档案…';
-    const {main}=await import('../archive.js?v=call-archive-1');
+    const {main}=await import('../archive.js?v=message-calls-1');
     await main({read,mount});
     login.hidden=true;$('#stage').hidden=false;
   }catch(e){credential='';status.textContent=e.message;submit.disabled=false}
@@ -152,7 +152,7 @@ function mount(ctx){
     const isNew=!r,now=current(),d=openDialog(isNew?'新增档案记录':'编辑记录 · '+r.d),base=r||{d:now.view==='Day'?now.date:config.start.replace(/-/g,'.'),t:'12:00',type:now.view==='Index'||now.view==='Day'?'Notes':now.view,lang:'en'};
     const date=d.field('日期',base.d.replace(/\./g,'-'),'date');date.required=true;date.min=config.start;date.max=config.end;
     const time=d.field('记录时间',base.t,'time');time.required=true;
-    const type=d.field('类别',base.type,'select',['Messages','Calls','Mail','Searches','Notes','Calendar'].map(v=>[v,v]));type.disabled=!isNew;
+    const type=d.field('类别',base.type,'select',['Messages','Mail','Searches','Notes','Calendar'].map(v=>[v,v]));type.disabled=!isNew;
     const contact=d.field('联系人',base.p||Object.keys(people)[0],'select',Object.entries(people).map(([k,p])=>[k,p[0]]));
     const title=d.field('标题 / 来源',base.title||'');
     const role=d.field('备注 / 身份',base.role||'');

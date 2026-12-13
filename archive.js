@@ -7,7 +7,7 @@ const read=editor?editor.read:json;
 const [config,people,manifest]=await Promise.all(['timeline-config.json','data/people.json','data/manifest.json'].map(read));
 const files=await Promise.all(manifest.map(read));
 const records=files.flat();
-const tabs=['Index','Messages','Calls','Mail','Searches','Notes','Calendar'],categories=['All','Personal','Family','Friends','Colleagues','Academic','Students','Other'];
+const tabs=['Index','Messages','Mail','Searches','Notes','Calendar'],categories=['All','Personal','Family','Friends','Colleagues','Academic','Students','Other'];
 let view='Index',category='All',person='All',expanded=null,query='',day=0,order='asc';
 const timeline=initTimeline(config,showDay,records);
 function esc(v){return String(v??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
@@ -22,7 +22,7 @@ return '<div class="record"'+(editor?' data-edit-record="'+records.indexOf(r)+'"
 function compareRecords(a,b){return (order==='desc'?-1:1)*(a.d.localeCompare(b.d)||String(a.t??'').localeCompare(String(b.t??'')))}
 function sortControl(){return '<div role="group" aria-label="Chronological order" style="display:flex;align-items:center;gap:12px;font-size:clamp(10px,.8cqw,13px);white-space:nowrap"><span style="color:var(--muted)">Order</span>'+[['asc','Oldest first ↑'],['desc','Newest first ↓']].map(([key,label])=>'<button data-order="'+key+'" aria-pressed="'+(order===key)+'" style="padding:3px 0;'+(order===key?'border-bottom:1px solid var(--ink);':'color:var(--muted);border-bottom:1px solid transparent;')+'">'+label+'</button>').join('')+'</div>'}
 function sortBar(count=true){return '<div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:12px">'+(count?'<div class="meta" id="count" style="margin:0"></div>':'<span></span>')+'<div id="sort-control">'+sortControl()+'</div></div>'}
-function columns(v){let label={Messages:'CORRESPONDENT',Calls:'CALLER',Mail:'SENDER',Searches:'SOURCE',Notes:'TITLE',Calendar:'EVENT',Day:'SOURCE'}[v]||'SOURCE';return '<div class="cols"><span>'+(v==='Day'?'TIME':'DATE')+'</span><span>'+label+'</span><span>RECORD</span></div>'}
+function columns(v){let label={Messages:'CORRESPONDENT',Mail:'SENDER',Searches:'SOURCE',Notes:'TITLE',Calendar:'EVENT',Day:'SOURCE'}[v]||'SOURCE';return '<div class="cols"><span>'+(v==='Day'?'TIME':'DATE')+'</span><span>'+label+'</span><span>RECORD</span></div>'}
 function directory(){
 let host=$('#cats');if(!host)return;
 host.innerHTML=categories.map(c=>'<div class="cat '+(category===c?'on':'')+'" data-group="'+c+'"><button data-cat="'+c+'">'+c+'</button>'+(c==='All'?'':'<button class="arrow" data-expand="'+c+'" aria-label="Expand '+c+'" aria-expanded="'+(expanded===c)+'">'+(expanded===c?'⌃':'⌄')+'</button>')+'</div>').join('');
@@ -47,7 +47,7 @@ page.innerHTML='<button data-view="Index" style="font-size:8px;opacity:.7">← I
 function show(v){
 timeline.select(-1);view=v;category='All';person='All';expanded=null;query='';navigation();
 if(v==='Index'){page.hidden=true;timeline.show();return}timeline.hide();page.hidden=false;
-let titles={Messages:'Correspondence',Calls:'Call history',Mail:'Mail',Searches:'Search history',Notes:'Notes',Calendar:'Calendar'};
+let titles={Messages:'Correspondence',Mail:'Mail',Searches:'Search history',Notes:'Notes',Calendar:'Calendar'};
 page.innerHTML='<div class="head"><div class="heading">'+titles[v]+'</div><label class="search"><svg width="9" height="9" viewBox="0 0 16 16" fill="none" stroke="#a6b0cf"><circle cx="6" cy="6" r="4"/><path d="M9 9l5 5"/></svg><input id="q" type="search" placeholder="Find in archive..." aria-label="Find in archive"></label></div>'+(v==='Messages'?'<div class="cats" id="cats"></div><div class="selection" id="selection"></div>':'') +sortBar()+columns(v)+'<div id="list"></div>';
 $('#q').oninput=e=>{query=e.target.value;expanded=null;list()};list();page.scrollTop=0;
 }
