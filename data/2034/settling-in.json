@@ -1,0 +1,259 @@
+[
+  {
+    "d": "2034.04.06",
+    "t": "21:16",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Boston area residential neighborhoods commute university hospital hotel districts",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2034.04.06",
+    "t": "21:19",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Massachusetts buyer home inspection older houses",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2034.04.13",
+    "t": "17:21",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "17:21",
+        0,
+        "周六那两套房子我都约了。",
+        "zh"
+      ],
+      [
+        "",
+        1,
+        "地址发我。",
+        "zh"
+      ],
+      [
+        "",
+        0,
+        "第一套离我上班的地方比较近，你去学校要多十分钟。",
+        "zh"
+      ],
+      [
+        "",
+        1,
+        "十分钟没什么。",
+        "zh"
+      ],
+      [
+        "",
+        0,
+        "那先看那套？",
+        "zh"
+      ],
+      [
+        "",
+        1,
+        "うん。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2034.04.15",
+    "t": "22:24",
+    "type": "Notes",
+    "title": "家",
+    "body": "通勤：二人とも無理のない距離。\nなな：厨房と収納。\n書斎は一室あれば十分。\n窓・屋根・暖房は購入前に確認。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2034.05.04",
+    "t": "11:00",
+    "type": "Calendar",
+    "title": "House viewing",
+    "body": "Meet agent; check natural light, kitchen layout and commute.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2034.05.25",
+    "t": "18:42",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "18:42",
+        0,
+        "ホテルから連絡来た！",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "どうだった？",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "採用だって。8月から。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "おめでとう。帰りに何か買っていくか。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "今晚出去吃饭吧！！",
+        "zh"
+      ],
+      [
+        "",
+        1,
+        "いいよ。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2034.06.11",
+    "t": "10:12",
+    "type": "Mail",
+    "title": "Real estate agent — Offer accepted",
+    "body": "The seller has accepted your offer. The proposed closing is July 26. Please confirm availability for the inspection.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2034.06.18",
+    "t": "09:00",
+    "type": "Calendar",
+    "title": "Home inspection",
+    "body": "Meet inspector and agent; both attend if work permits.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2034.06.20",
+    "t": "21:30",
+    "type": "Notes",
+    "title": "内見後",
+    "body": "暖房の点検記録を確認。\n台所の作業台はそのまま使える。\n寝室のカーテンは引っ越してから決める。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2034.07.19",
+    "t": "11:42",
+    "type": "Mail",
+    "title": "Closing — Final confirmation",
+    "body": "Your closing appointment is confirmed for July 26. The final settlement statement is available through the secure portal. Please bring identification.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2034.07.26",
+    "t": "10:00",
+    "type": "Calendar",
+    "title": "Home closing",
+    "body": "Both buyers; deed and final paperwork; collect keys.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2034.07.26",
+    "t": "16:08",
+    "type": "Messages",
+    "p": "mom",
+    "chat": [
+      [
+        "16:08",
+        1,
+        "今日、家の引き渡しが終わった。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "おめでとう！！ななちゃんも喜んでる？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "ああ。さっきから台所の寸法を測ってる。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "今度写真送ってね！",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "片付いたら。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2034.07.29",
+    "t": "08:00",
+    "type": "Calendar",
+    "title": "Moving day",
+    "body": "Movers; kitchen boxes first; utilities and internet.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2034.07.30",
+    "t": "15:16",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "15:16",
+        0,
+        "你回来的时候帮我买两个插线板",
+        "zh"
+      ],
+      [
+        "",
+        1,
+        "两米的够吗？",
+        "zh"
+      ],
+      [
+        "",
+        0,
+        "够了，厨房那个还差一个",
+        "zh"
+      ],
+      [
+        "",
+        1,
+        "知道了。",
+        "zh"
+      ]
+    ]
+  },
+  {
+    "d": "2034.08.04",
+    "t": "20:22",
+    "type": "Notes",
+    "title": "家",
+    "body": "段ボールはあと書斎の二箱。\nななの勤務時間に合わせて朝の出発時間を確認。\n玄関の予備の鍵。",
+    "lang": "ja",
+    "role": ""
+  }
+]

@@ -412,56 +412,6 @@
     ]
   },
   {
-    "d": "2033.06.08",
-    "t": "18:24",
-    "type": "Messages",
-    "p": "mayasrinivasan",
-    "chat": [
-      [
-        "18:24",
-        0,
-        "[Photo: Engagement ring]",
-        "en"
-      ],
-      [
-        "",
-        1,
-        "Congratulations! When did it happen?",
-        "en"
-      ],
-      [
-        "",
-        0,
-        "That's all??",
-        "en"
-      ],
-      [
-        "",
-        1,
-        "I'm happy for you both.",
-        "en"
-      ],
-      [
-        "",
-        0,
-        "Tell Nana please. She's going to give me a much better reaction.",
-        "en"
-      ],
-      [
-        "",
-        1,
-        "She's at work, but she'll be thrilled.",
-        "en"
-      ],
-      [
-        "",
-        0,
-        "Fine I'll text her myself",
-        "en"
-      ]
-    ]
-  },
-  {
     "d": "2033.06.19",
     "t": "12:00",
     "type": "Mail",
@@ -619,6 +569,56 @@
     ]
   },
   {
+    "d": "2035.02.06",
+    "t": "18:24",
+    "type": "Messages",
+    "p": "mayasrinivasan",
+    "chat": [
+      [
+        "18:24",
+        0,
+        "[Photo: Engagement ring]",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Congratulations! When did it happen?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "That's all??",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I'm happy for you both.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Tell Nana please. She's going to give me a much better reaction.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "She's at work, but she'll be thrilled.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Fine I'll text her myself",
+        "en"
+      ]
+    ]
+  },
+  {
     "d": "2035.07.12",
     "t": "16:41",
     "type": "Messages",
@@ -654,6 +654,26 @@
         "",
         1,
         "Sometimes. I can afford to be wrong in ways other people can't.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2036.01.28",
+    "t": "18:07",
+    "type": "Messages",
+    "p": "mayasrinivasan",
+    "chat": [
+      [
+        "18:07",
+        0,
+        "Your wife has ruined hotel desserts for me.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Tell her.",
         "en"
       ]
     ]
@@ -709,26 +729,6 @@
         "",
         0,
         "Good. Priya bought way too much food",
-        "en"
-      ]
-    ]
-  },
-  {
-    "d": "2037.01.28",
-    "t": "18:07",
-    "type": "Messages",
-    "p": "mayasrinivasan",
-    "chat": [
-      [
-        "18:07",
-        0,
-        "Your wife has ruined hotel desserts for me.",
-        "en"
-      ],
-      [
-        "",
-        1,
-        "Tell her.",
         "en"
       ]
     ]
@@ -842,7 +842,7 @@
       [
         "20:42",
         0,
-        "Can I stay with you two for the conference? Hotels are absurd.",
+        "Can I stay at your place for the conference? Hotels are absurd.",
         "en"
       ],
       [
