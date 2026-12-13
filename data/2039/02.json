@@ -1,14 +1,5 @@
 [
   {
-    "d": "2039.02.13",
-    "t": "11:18",
-    "type": "Mail",
-    "title": "Order confirmation",
-    "body": "Your order has been confirmed. Gift wrapping requested. Estimated delivery: February 27.",
-    "lang": "en",
-    "role": ""
-  },
-  {
     "d": "2039.02.18",
     "t": "13:22",
     "type": "Mail",
@@ -28,11 +19,29 @@
   },
   {
     "d": "2039.02.22",
+    "t": "11:18",
+    "type": "Mail",
+    "title": "Order confirmation",
+    "body": "Your order has been confirmed. Gift wrapping requested. Estimated delivery: February 27.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2039.02.22",
     "t": "21:06",
     "type": "Notes",
     "title": "28日",
     "body": "16:30 ケーキ受け取り。19:00 予約済み。",
     "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2039.02.23",
+    "t": "17:46",
+    "type": "Mail",
+    "title": "Shipping confirmation",
+    "body": "Your gift order has been dispatched.\nEstimated delivery: February 27.",
+    "lang": "en",
     "role": ""
   },
   {
@@ -565,15 +574,6 @@
         "en"
       ]
     ]
-  },
-  {
-    "d": "2039.02.25",
-    "t": "17:46",
-    "type": "Mail",
-    "title": "Shipping confirmation",
-    "body": "Your gift order has been dispatched.\nEstimated delivery: February 27.",
-    "lang": "en",
-    "role": ""
   },
   {
     "d": "2039.02.25",
