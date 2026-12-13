@@ -383,16 +383,7 @@
     ]
   },
   {
-    "d": "2039.03.28",
-    "t": "08:52",
-    "type": "Mail",
-    "title": "Sent — Elena Rossi, Maya Srinivasan",
-    "body": "Just saw the paper.\nCongratulations to both of you.\nJotaro",
-    "lang": "en",
-    "role": ""
-  },
-  {
-    "d": "2039.05.21",
+    "d": "2038.05.22",
     "t": "20:17",
     "type": "Messages",
     "p": "elenarossi",
@@ -410,6 +401,15 @@
         "en"
       ]
     ]
+  },
+  {
+    "d": "2039.03.28",
+    "t": "08:52",
+    "type": "Mail",
+    "title": "Sent — Elena Rossi, Maya Srinivasan",
+    "body": "Just saw the paper.\nCongratulations to both of you.\nJotaro",
+    "lang": "en",
+    "role": ""
   },
   {
     "d": "2039.10.10",

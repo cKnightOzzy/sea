@@ -8,7 +8,7 @@ Static site. GitHub Pages: main / root. No build dependencies.
 - archive.js: day and category views.
 - data/people.json: contact id -> [name, category, language, Chinese role]. Optional fifth element: chronological role changes [{ "from":"2030.01.01","role":"妻子"}] (example only, not canon).
 - data/manifest.json: list of monthly JSON files; add new file paths here.
-- data/YYYY/MM.json: records, date in YYYY.MM.DD format, 24-hour time. Chat records use type Messages, p (contact id), t (first message time), chat rows [time, speaker, text, language]. speaker 1=Jotaro, 0=other. Other records use type Mail/Searches/Notes/Calendar, title, role, body, lang.
+- data/YYYY/MM.json: records, date in YYYY.MM.DD format, 24-hour time. Chat records use type Messages, p (contact id), t (first message time), chat rows [time, speaker, text, language]. speaker 1=Jotaro, 0=other. Other records use type Mail/Searches/Notes/Calendar/Calls, title, role, body, lang. Calls use the body for call disposition (e.g. Missed call or Incoming call · duration).
 
 Unspecified story details are provisional; the following timeline is canon for date continuity:
 
@@ -17,6 +17,6 @@ Unspecified story details are provisional; the following timeline is canon for d
 - 2034: the couple buys a home and settles in the Boston area (closing July 26, move July 29); Jotaro begins his tenure-track Assistant Professor appointment in August, and Nana starts her hotel pastry position that August.
 - 2035-01-25: proposal (eleventh anniversary).
 - 2036-01-25: wedding (twelfth anniversary); honeymoon follows.
-- 2039: Nana dies in an accident after three years of marriage. Exact date and circumstances remain undecided. The latest existing direct conversation with Nana is October 18; do not add living interactions after 2039, and do not write the accident or its date until approved. The published record archive currently ends in 2039; leave later years empty until new material is approved.
+- 2039-02-24: Nana dies that evening after a traffic accident, three years into their marriage and four days before her 33rd birthday. Jotaro misses the first hospital call while teaching, then cancels his work schedule and stops responding. Family and friends learn through Nana's mother and Holly, not from Jotaro. The exact hospital and time of death are unspecified. The latest existing direct conversation with Nana is February 23; do not add interactions implying she is alive after February 24. The archive currently ends in 2039; leave later years empty until new material is approved.
 
  One record appears in both the day view and relevant archive. No private data or tokens should be placed in this public repository. No editing UI is included yet; change JSON in GitHub or through a connected assistant.
