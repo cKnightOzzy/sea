@@ -624,45 +624,5 @@
         "en"
       ]
     ]
-  },
-  {
-    "d": "2039.07.18",
-    "t": "11:51",
-    "type": "Messages",
-    "p": "lucasferreira",
-    "chat": [
-      [
-        "11:51",
-        0,
-        "My mother is visiting. Come eat on Sunday.",
-        "en"
-      ],
-      [
-        "",
-        1,
-        "What should I bring?",
-        "en"
-      ]
-    ]
-  },
-  {
-    "d": "2039.11.22",
-    "t": "19:20",
-    "type": "Messages",
-    "p": "lucasferreira",
-    "chat": [
-      [
-        "19:20",
-        0,
-        "You watching the game?",
-        "en"
-      ],
-      [
-        "",
-        1,
-        "Not until the second half.",
-        "en"
-      ]
-    ]
   }
 ]

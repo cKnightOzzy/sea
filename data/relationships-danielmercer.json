@@ -906,25 +906,5 @@
         "en"
       ]
     ]
-  },
-  {
-    "d": "2039.09.14",
-    "t": "16:04",
-    "type": "Messages",
-    "p": "danielmercer",
-    "chat": [
-      [
-        "16:04",
-        0,
-        "Cabin is available in October.",
-        "en"
-      ],
-      [
-        "",
-        1,
-        "I'll check my teaching schedule.",
-        "en"
-      ]
-    ]
   }
 ]

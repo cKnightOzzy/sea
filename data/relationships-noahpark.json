@@ -294,45 +294,5 @@
         "en"
       ]
     ]
-  },
-  {
-    "d": "2039.05.10",
-    "t": "18:28",
-    "type": "Messages",
-    "p": "noahpark",
-    "chat": [
-      [
-        "18:28",
-        0,
-        "Thank you for everything, Professor.",
-        "en"
-      ],
-      [
-        "",
-        1,
-        "You earned it.",
-        "en"
-      ]
-    ]
-  },
-  {
-    "d": "2039.08.22",
-    "t": "19:39",
-    "type": "Messages",
-    "p": "noahpark",
-    "chat": [
-      [
-        "19:39",
-        0,
-        "My new office finally has a desk.",
-        "en"
-      ],
-      [
-        "",
-        1,
-        "That's a start.",
-        "en"
-      ]
-    ]
   }
 ]

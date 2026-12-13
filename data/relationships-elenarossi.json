@@ -401,54 +401,5 @@
         "en"
       ]
     ]
-  },
-  {
-    "d": "2039.03.28",
-    "t": "08:52",
-    "type": "Mail",
-    "title": "Sent — Elena Rossi, Maya Srinivasan",
-    "body": "Just saw the paper.\nCongratulations to both of you.\nJotaro",
-    "lang": "en",
-    "role": ""
-  },
-  {
-    "d": "2039.10.10",
-    "t": "17:00",
-    "type": "Messages",
-    "p": "elenarossi",
-    "chat": [
-      [
-        "17:00",
-        0,
-        "I don't want to be the person whose career always comes second.",
-        "en"
-      ],
-      [
-        "",
-        1,
-        "Have you told them that?",
-        "en"
-      ]
-    ]
-  },
-  {
-    "d": "2039.10.19",
-    "t": "11:01",
-    "type": "Messages",
-    "p": "elenarossi",
-    "chat": [
-      [
-        "11:01",
-        0,
-        "My parents are visiting. Any good seafood places?",
-        "en"
-      ],
-      [
-        "",
-        1,
-        "I'll send two.",
-        "en"
-      ]
-    ]
   }
 ]
