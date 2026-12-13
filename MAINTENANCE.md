@@ -17,6 +17,6 @@ Unspecified story details are provisional; the following timeline is canon for d
 - 2034: the couple buys a home and settles in the Boston area (closing July 26, move July 29); Jotaro begins his tenure-track Assistant Professor appointment in August, and Nana starts her hotel pastry position that August.
 - 2035-01-25: proposal (eleventh anniversary).
 - 2036-01-25: wedding (twelfth anniversary); honeymoon follows.
-- 2039: Nana dies in an accident after three years of marriage. Exact date and circumstances remain undecided. The latest existing direct conversation with Nana is October 18; do not add living interactions after 2039, and do not write the accident or its date until approved.
+- 2039: Nana dies in an accident after three years of marriage. Exact date and circumstances remain undecided. The latest existing direct conversation with Nana is October 18; do not add living interactions after 2039, and do not write the accident or its date until approved. The published record archive currently ends in 2039; leave later years empty until new material is approved.
 
  One record appears in both the day view and relevant archive. No private data or tokens should be placed in this public repository. No editing UI is included yet; change JSON in GitHub or through a connected assistant.
