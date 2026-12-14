@@ -308,7 +308,7 @@
       [
         "13:02",
         0,
-        "How's Nana liking France?",
+        "How's Nana liking Tokyo?",
         "en"
       ],
       [
@@ -767,36 +767,6 @@
         "",
         1,
         "Where are you two?",
-        "en"
-      ],
-      [
-        "",
-        0,
-        "Hotel bar",
-        "en"
-      ],
-      [
-        "",
-        1,
-        "Why have you never introduced us before",
-        "en"
-      ],
-      [
-        "",
-        0,
-        "You live on opposite sides of the country.",
-        "en"
-      ],
-      [
-        "",
-        1,
-        "He's showing me pictures of your PhD haircut",
-        "en"
-      ],
-      [
-        "",
-        0,
-        "Tell him to stop.",
         "en"
       ]
     ]

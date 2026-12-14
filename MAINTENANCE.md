@@ -7,16 +7,18 @@ Static site. GitHub Pages: main / root. No build dependencies.
 - timeline.js: interaction, drag, date preview.
 - archive.js: day and category views.
 - data/people.json: contact id -> [name, category, language, Chinese role]. Optional fifth element: chronological role changes [{ "from":"2030.01.01","role":"妻子"}] (example only, not canon).
-- data/manifest.json: list of monthly JSON files; add new file paths here.
+- data/manifest.json: list of data JSON files, including monthly and cross-year topic files; add new file paths here.
 - data/YYYY/MM.json: records, date in YYYY.MM.DD format, 24-hour time. Chat records use type Messages, p (contact id), t (first message time), chat rows [time, speaker, text, language]. speaker 1=Jotaro, 0=other. Other records use type Mail/Searches/Notes/Calendar, title, role, body, lang. Phone calls are recorded as Messages with the relevant contact, using 【未接来电】 or 【通话时长 …】 as a message; there is no separate Calls category.
 
 Unspecified story details are provisional; the following timeline is canon for date continuity:
 
-- 2024-01-25: Nana and Jotaro begin dating.
+- 2024-01-25: Jotaro's birthday and the day Nana and Jotaro begin dating; the dates coincide. Nana's birthday is February 28.
+- 2024-05-17: Jotaro's high-school graduation ceremony. 2024-06-01: Nana's high-school graduation ceremony at a different school.
+- 2027-02 to 2028-01: Nana lives alone in Tokyo for a one-year yōgashi course. She does not live with Jotaro's family, though they occasionally have meals together. She returns to Boston in January 2028.
 - 2032-05-13: Jotaro defends his PhD.
 - 2034: the couple buys a home and settles in the Boston area (closing July 26, move July 29); Jotaro begins his tenure-track Assistant Professor appointment in August, and Nana starts her hotel pastry position that August.
 - 2035-01-25: proposal (eleventh anniversary).
 - 2036-01-25: wedding (twelfth anniversary); honeymoon follows.
 - 2039-02-24: Nana dies that evening after a traffic accident, three years into their marriage and four days before her 33rd birthday. Jotaro misses the first hospital call while teaching, then cancels his work schedule and stops responding. Nana's mother privately contacts Holly, who then informs family and friends. Nana's mother is not a direct correspondent in Jotaro's phone archive. Holly assumes Jotaro already knows what happened and does not spell it out. Holly is not Nana's hospital emergency contact. The exact hospital and time of death are unspecified. The latest existing direct conversation with Nana is February 23; do not add interactions implying she is alive after February 24. The archive currently ends on 2039-02-28 inclusive. Leave all dates from 2039-03-01 onward empty until new material is approved.
 
- One record appears in both the day view and relevant archive. No private data or tokens should be placed in this public repository. No editing UI is included yet; change JSON in GitHub or through a connected assistant.
+ One record appears in both the day view and relevant archive. No private data or tokens should be placed in this public repository. An admin editor exists at admin/, but its token must never be written into this public repository; prefer changing JSON through a connected assistant.

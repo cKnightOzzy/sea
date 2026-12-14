@@ -4,7 +4,7 @@
     "t": "20:12",
     "type": "Searches",
     "title": "Google",
-    "body": "France type E plug US adapter",
+    "body": "Japan type A plug US adapter",
     "lang": "en",
     "role": ""
   },
@@ -13,7 +13,7 @@
     "t": "20:19",
     "type": "Searches",
     "title": "Google",
-    "body": "France 230V US kitchen appliances voltage",
+    "body": "Japan 100V US kitchen appliances voltage",
     "lang": "en",
     "role": ""
   },
@@ -31,7 +31,7 @@
     "t": "12:17",
     "type": "Searches",
     "title": "Google",
-    "body": "Boston Paris baggage allowance",
+    "body": "Boston Tokyo baggage allowance",
     "lang": "en",
     "role": ""
   },
@@ -58,7 +58,7 @@
     "t": "21:12",
     "type": "Searches",
     "title": "Google",
-    "body": "Ferrandi intensive French pastry internship schedule",
+    "body": "Tokyo pastry school one-year yogashi course schedule",
     "lang": "en",
     "role": ""
   },
@@ -203,7 +203,7 @@
     "t": "15:12",
     "type": "Searches",
     "title": "Google",
-    "body": "Paris florist delivery international card",
+    "body": "Tokyo florist delivery international card",
     "lang": "en",
     "role": ""
   },
@@ -212,7 +212,7 @@
     "t": "15:19",
     "type": "Searches",
     "title": "Google",
-    "body": "Boston Paris time difference January",
+    "body": "Boston Tokyo time difference January",
     "lang": "en",
     "role": ""
   },
@@ -237,29 +237,29 @@
       [
         "",
         0,
-        "夜電話できる？",
+        "明日電話できる？",
         "ja"
       ],
       [
         "",
         1,
-        "こっちの昼なら空いてる。",
+        "こっちの夜なら空いてる。",
         "ja"
       ],
       [
         "",
         0,
-        "じゃあ19時にかけるね",
+        "じゃあ明日の10時にかけるね",
         "ja"
       ]
     ]
   },
   {
     "d": "2027.01.25",
-    "t": "13:00",
+    "t": "20:00",
     "type": "Calendar",
     "title": "なな — call",
-    "body": "Paris 19:00",
+    "body": "Tokyo Jan 26, 10:00",
     "lang": "en",
     "role": ""
   },
@@ -337,13 +337,13 @@
       [
         "07:16",
         0,
-        "初日終わったら写真送るね",
+        "初日終わった。写真送るね",
         "ja"
       ],
       [
         "",
         1,
-        "無理しなくていい。頑張れ。",
+        "無理しなくていい。お疲れ。",
         "ja"
       ]
     ]
@@ -493,7 +493,7 @@
     "t": "13:10",
     "type": "Searches",
     "title": "Google",
-    "body": "Paris chocolate shop gift delivery",
+    "body": "Tokyo chocolate shop gift delivery",
     "lang": "en",
     "role": ""
   },
@@ -502,7 +502,7 @@
     "t": "13:17",
     "type": "Searches",
     "title": "Google",
-    "body": "French address apartment floor delivery instructions",
+    "body": "Japanese address apartment building delivery instructions",
     "lang": "en",
     "role": ""
   },
@@ -517,12 +517,12 @@
   },
   {
     "d": "2027.02.14",
-    "t": "09:16",
+    "t": "08:16",
     "type": "Messages",
     "p": "nana",
     "chat": [
       [
-        "09:16",
+        "08:16",
         0,
         "届いた！ありがとう",
         "ja"
@@ -676,7 +676,7 @@
     "t": "20:12",
     "type": "Searches",
     "title": "Google",
-    "body": "Paris bookstore gift card English books",
+    "body": "Tokyo bookstore gift card English books",
     "lang": "en",
     "role": ""
   },
@@ -685,7 +685,7 @@
     "t": "20:19",
     "type": "Searches",
     "title": "Google",
-    "body": "international parcel France customs gift",
+    "body": "international parcel Japan customs gift",
     "lang": "en",
     "role": ""
   },
@@ -740,7 +740,7 @@
       [
         "",
         1,
-        "起きたら電話して。",
+        "夜電話しよう。",
         "ja"
       ],
       [
@@ -752,17 +752,17 @@
       [
         "",
         0,
-        "今から朝ごはん食べる",
+        "今から昼ごはん食べる",
         "ja"
       ]
     ]
   },
   {
     "d": "2027.02.28",
-    "t": "10:00",
+    "t": "07:00",
     "type": "Calendar",
     "title": "なな — birthday call",
-    "body": "",
+    "body": "Tokyo 21:00",
     "lang": "en",
     "role": ""
   },
@@ -771,7 +771,7 @@
     "t": "09:16",
     "type": "Searches",
     "title": "Google",
-    "body": "Boston Paris round trip March spring break",
+    "body": "Boston Tokyo round trip March spring break",
     "lang": "en",
     "role": ""
   },
@@ -780,7 +780,7 @@
     "t": "09:23",
     "type": "Searches",
     "title": "Google",
-    "body": "Paris natural history museum gallery evolution tickets",
+    "body": "National Museum of Nature and Science Tokyo tickets",
     "lang": "en",
     "role": ""
   },
@@ -789,7 +789,7 @@
     "t": "20:16",
     "type": "Searches",
     "title": "Google",
-    "body": "Charles de Gaulle RER B Paris",
+    "body": "Haneda Airport Tokyo Monorail Hamamatsucho",
     "lang": "en",
     "role": ""
   },
@@ -798,7 +798,7 @@
     "t": "20:23",
     "type": "Searches",
     "title": "Google",
-    "body": "Paris museum aquarium tropical Palais Porte Dorée",
+    "body": "Kasai Rinkai Aquarium tickets opening hours",
     "lang": "en",
     "role": ""
   },
@@ -806,8 +806,8 @@
     "d": "2027.03.03",
     "t": "13:42",
     "type": "Mail",
-    "title": "Flight itinerary — Boston to Paris",
-    "body": "Outbound March 12, overnight flight. Return March 19. Check passport and travel documentation before departure.",
+    "title": "Flight itinerary — Boston to Tokyo",
+    "body": "Outbound March 12, arrive Tokyo March 13. Return March 19. Check passport and travel documentation before departure.",
     "lang": "en",
     "role": ""
   },
@@ -861,7 +861,7 @@
     "t": "11:16",
     "type": "Searches",
     "title": "Google",
-    "body": "Paris Boston daylight saving March time difference",
+    "body": "Tokyo Boston daylight saving March time difference",
     "lang": "en",
     "role": ""
   },
@@ -874,7 +874,7 @@
       [
         "17:42",
         1,
-        "金曜の便、土曜の朝着く。",
+        "金曜の便、土曜の午後に着く。",
         "ja"
       ],
       [
@@ -902,7 +902,7 @@
     "t": "19:12",
     "type": "Searches",
     "title": "Google",
-    "body": "France travel eSIM data plan",
+    "body": "Japan travel eSIM data plan",
     "lang": "en",
     "role": ""
   },
@@ -911,7 +911,7 @@
     "t": "19:19",
     "type": "Searches",
     "title": "Google",
-    "body": "Paris contactless transit ticket airport",
+    "body": "Tokyo Suica transit card airport",
     "lang": "en",
     "role": ""
   },
@@ -920,7 +920,7 @@
     "t": "21:16",
     "type": "Notes",
     "title": "荷物",
-    "body": "パスポート\n充電器\n変換プラグ\nノートPC\nななの本",
+    "body": "パスポート\n充電器\nモバイルバッテリー\nノートPC\nななの本",
     "lang": "ja",
     "role": ""
   },
@@ -937,7 +937,7 @@
     "d": "2027.03.12",
     "t": "18:00",
     "type": "Calendar",
-    "title": "Flight to Paris",
+    "title": "Flight to Tokyo",
     "body": "",
     "lang": "en",
     "role": ""
@@ -947,7 +947,7 @@
     "t": "10:16",
     "type": "Searches",
     "title": "Google",
-    "body": "CDG RER B service status",
+    "body": "Haneda Airport monorail service status",
     "lang": "en",
     "role": ""
   },
@@ -981,8 +981,8 @@
     "d": "2027.03.15",
     "t": "08:12",
     "type": "Mail",
-    "title": "Muséum national d’Histoire naturelle — ticket",
-    "body": "Grande Galerie de l’Évolution. One adult admission.",
+    "title": "National Museum of Nature and Science — ticket",
+    "body": "Permanent exhibition. One adult admission.",
     "lang": "en",
     "role": ""
   },
@@ -991,7 +991,7 @@
     "t": "14:12",
     "type": "Searches",
     "title": "Google",
-    "body": "coelacanth specimen Paris natural history museum",
+    "body": "coelacanth specimen National Museum of Nature and Science Tokyo",
     "lang": "en",
     "role": ""
   },
@@ -1009,7 +1009,7 @@
     "t": "10:12",
     "type": "Searches",
     "title": "Google",
-    "body": "Paris marine biology research Sorbonne University",
+    "body": "Tokyo University of Marine Science and Technology marine biology research",
     "lang": "en",
     "role": ""
   },
@@ -1018,7 +1018,7 @@
     "t": "10:19",
     "type": "Searches",
     "title": "Google",
-    "body": "Station biologique de Roscoff research",
+    "body": "JAMSTEC marine biology research institute",
     "lang": "en",
     "role": ""
   },
@@ -1037,7 +1037,7 @@
       [
         "",
         1,
-        "わかった。近くの本屋にいる。",
+        "わかった。神保町で本見てる。",
         "ja"
       ],
       [
@@ -1053,7 +1053,7 @@
     "t": "11:16",
     "type": "Searches",
     "title": "Google",
-    "body": "Paris English bookshop marine natural history books",
+    "body": "Jimbocho used bookshops marine natural history books",
     "lang": "en",
     "role": ""
   },
@@ -1090,13 +1090,13 @@
       [
         "",
         0,
-        "お疲れ様！寝てね",
+        "お疲れ様。こっちは朝",
         "ja"
       ],
       [
         "",
         1,
-        "そっちも。",
+        "寝る。そっちは学校頑張れ。",
         "ja"
       ]
     ]
@@ -1642,12 +1642,12 @@
   },
   {
     "d": "2027.05.06",
-    "t": "17:16",
+    "t": "07:16",
     "type": "Messages",
     "p": "nana",
     "chat": [
       [
-        "17:16",
+        "07:16",
         0,
         "今日初めて全部一人でできた！！",
         "ja"
@@ -1662,12 +1662,12 @@
   },
   {
     "d": "2027.05.06",
-    "t": "22:16",
+    "t": "12:16",
     "type": "Messages",
     "p": "nana",
     "chat": [
       [
-        "22:16",
+        "12:16",
         1,
         "今見た。すごいな。何作った？",
         "ja"
@@ -1688,12 +1688,12 @@
   },
   {
     "d": "2027.05.07",
-    "t": "07:16",
+    "t": "20:16",
     "type": "Messages",
     "p": "nana",
     "chat": [
       [
-        "07:16",
+        "20:16",
         0,
         "昨日はその時に話したかっただけ",
         "ja"
@@ -1707,13 +1707,13 @@
       [
         "",
         0,
-        "今日なら夜空いてる",
+        "明日の夜なら空いてる",
         "ja"
       ],
       [
         "",
         1,
-        "昼休みに電話する。",
+        "こっちの朝に電話する。",
         "ja"
       ]
     ]
@@ -1886,13 +1886,13 @@
     "role": ""
   },
   {
-    "d": "2027.05.27",
-    "t": "12:16",
+    "d": "2027.05.26",
+    "t": "07:16",
     "type": "Messages",
     "p": "nana",
     "chat": [
       [
-        "12:16",
+        "07:16",
         0,
         "夏の予定決まった？",
         "ja"
@@ -1906,13 +1906,13 @@
       [
         "",
         0,
-        "私も実習のことまだわかんない",
+        "私も夏の実習先、そろそろ決まる",
         "ja"
       ],
       [
         "",
         1,
-        "決まってから考えよう。",
+        "決まったら教えて。",
         "ja"
       ]
     ]

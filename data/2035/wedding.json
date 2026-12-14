@@ -758,7 +758,7 @@
     "t": "22:46",
     "type": "Mail",
     "title": "A private inquiry regarding our wedding — Chef",
-    "body": "Dear Chef,\n\nMy name is Jotaro Kujo. You taught Nana during her time at Ferrandi in 2027. I believe we met briefly when I visited Paris that spring.\n\nNana and I are getting married on January 25 next year. She has often spoken of you and the influence you've had on her work. Would you consider creating the wedding cake and dessert selection for our reception?\n\nWe would cover your professional fees, travel, accommodation and any additional arrangements you require. I would appreciate it if you could keep this inquiry between us for now.\n\nKind regards,\nJotaro Kujo",
+    "body": "Dear Chef,\n\nMy name is Jotaro Kujo. You taught Nana during her one-year yōgashi course in Tokyo in 2027. I believe we met briefly when I visited Tokyo that spring.\n\nNana and I are getting married on January 25 next year. She has often spoken of you and the influence you've had on her work. Would you consider creating the wedding cake and dessert selection for our reception?\n\nWe would cover your professional fees, travel, accommodation and any additional arrangements you require. I would appreciate it if you could keep this inquiry between us for now.\n\nKind regards,\nJotaro Kujo",
     "lang": "en",
     "role": "Sent"
   },
@@ -776,7 +776,7 @@
     "t": "20:10",
     "type": "Searches",
     "title": "Google",
-    "body": "French pastry chef US private event work authorization",
+    "body": "Japanese pastry chef US private event work authorization",
     "lang": "en",
     "role": ""
   },
@@ -821,7 +821,7 @@
     "t": "21:10",
     "type": "Searches",
     "title": "Google",
-    "body": "Paris Boston business class January flexible fare",
+    "body": "Tokyo Boston business class January flexible fare",
     "lang": "en",
     "role": ""
   },
@@ -866,16 +866,16 @@
     "t": "07:45",
     "type": "Mail",
     "title": "Re: Preliminary requirements",
-    "body": "The proposed fee is acceptable. Please include your assistant's full professional fee and any preparation time in Paris. I will arrange travel separately once the legal requirements are confirmed.\n\nJotaro",
+    "body": "The proposed fee is acceptable. Please include your assistant's full professional fee and any preparation time in Tokyo. I will arrange travel separately once the legal requirements are confirmed.\n\nJotaro",
     "lang": "en",
     "role": "Sent"
   },
   {
     "d": "2035.06.22",
-    "t": "09:00",
+    "t": "20:00",
     "type": "Calendar",
     "title": "Call — pastry team and venue",
-    "body": "Paris 15:00; kitchen equipment and access",
+    "body": "Tokyo 09:00 next day; kitchen equipment and access",
     "lang": "en",
     "role": ""
   },
@@ -1222,7 +1222,7 @@
     "t": "22:12",
     "type": "Searches",
     "title": "Google",
-    "body": "international postage invitation Japan France China",
+    "body": "international postage invitation Japan China",
     "lang": "en",
     "role": ""
   },
@@ -1249,7 +1249,7 @@
     "t": "21:18",
     "type": "Notes",
     "title": "発送",
-    "body": "国内分 先に投函。\n日本・中国・フランス分は郵便局。\n住所不明：高校の先生、Ethan。\n返信期限 11/30。",
+    "body": "国内分 先に投函。\n日本・中国分は郵便局。\n住所不明：高校の先生、Ethan。\n返信期限 11/30。",
     "lang": "ja",
     "role": ""
   },
@@ -1592,7 +1592,7 @@
     "t": "12:10",
     "type": "Mail",
     "title": "Chef — dessert proposal",
-    "body": "Nana and I have agreed on the main entremets and a selection of petits fours. I will send the final ingredient list after testing. We would prefer to source fresh dairy locally.",
+    "body": "Nana and I have agreed on the main cake and a selection of small pastries. I will send the final ingredient list after testing. We would prefer to source fresh dairy locally.",
     "lang": "en",
     "role": ""
   },
@@ -1619,7 +1619,7 @@
     "t": "21:05",
     "type": "Notes",
     "title": "返信未確認",
-    "body": "Daniel — 仕事の予定待ち\nClaire — 同伴者確認\n先生 — 宿泊不要\nフランス組 — 到着日確認\n会場に人数を送る前に再確認。",
+    "body": "Daniel — 仕事の予定待ち\nClaire — 同伴者確認\n先生 — 宿泊不要\n日本組 — 到着日確認\n会場に人数を送る前に再確認。",
     "lang": "ja",
     "role": ""
   },

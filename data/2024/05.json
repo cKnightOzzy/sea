@@ -603,6 +603,15 @@
   },
   {
     "d": "2024.05.17",
+    "t": "09:30",
+    "type": "Calendar",
+    "title": "卒業式",
+    "body": "承太郎の卒業式",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2024.05.17",
     "t": "11:46",
     "type": "Messages",
     "p": "nana",
@@ -610,13 +619,13 @@
       [
         "11:46",
         0,
-        "醒了吗",
+        "回来了吗",
         "zh"
       ],
       [
         "12:03",
         1,
-        "今起きた",
+        "今帰った",
         "ja"
       ],
       [
@@ -628,13 +637,13 @@
       [
         "12:04",
         0,
-        "好幸福",
+        "好累",
         "zh"
       ],
       [
         "12:06",
         1,
-        "今日何すんの",
+        "この後どうする",
         "ja"
       ],
       [
@@ -932,8 +941,8 @@
     "d": "2024.05.23",
     "t": "09:12",
     "type": "Mail",
-    "title": "High School Student Affairs",
-    "body": "Graduation Ceremony — Final Instructions\n\nDear graduating students,\n\nThe graduation ceremony will take place on June 1. Students should arrive no later than 8:45 AM and report to the designated assembly area in their graduation attire.\n\nPlease remember to bring your student ID. Family members will be admitted separately.\n\nCongratulations, and we look forward to celebrating with you.\n\nStudent Affairs Office",
+    "title": "Nana's School — Graduation Ceremony",
+    "body": "Graduation Ceremony — Final Instructions\n\nDear family members,\n\nNana's graduation ceremony will take place on June 1. Students should arrive no later than 8:45 AM and report to the designated assembly area in their graduation attire.\n\nFamily members will be admitted separately. Please bring identification.\n\nStudent Affairs Office",
     "lang": "en",
     "role": ""
   },
@@ -1234,13 +1243,13 @@
       [
         "22:16",
         0,
-        "卒業式いつだっけ",
+        "卒業式どうだった",
         "ja"
       ],
       [
         "22:25",
         1,
-        "来週",
+        "先週終わった。ななのは来週",
         "ja"
       ],
       [
@@ -1264,13 +1273,13 @@
       [
         "22:31",
         1,
-        "うちもそうなるだろうな",
+        "うちもそうだった",
         "ja"
       ],
       [
         "22:32",
         0,
-        "ホリィさん泣きそう",
+        "ホリィさん泣いた？",
         "ja"
       ],
       [
@@ -1297,8 +1306,8 @@
     "d": "2024.05.29",
     "t": "16:00",
     "type": "Calendar",
-    "title": "卒業式リハーサル",
-    "body": "卒業式リハーサル",
+    "title": "なな 卒業式リハーサル",
+    "body": "なな 卒業式リハーサル",
     "lang": "ja",
     "role": ""
   },
@@ -1307,7 +1316,7 @@
     "t": "22:11",
     "type": "Searches",
     "title": "Google",
-    "body": "卒業式 ネクタイ 結び方",
+    "body": "ななの卒業式 ネクタイ 結び方",
     "lang": "ja",
     "role": ""
   },
@@ -1392,8 +1401,8 @@
     "d": "2024.05.31",
     "t": "18:30",
     "type": "Calendar",
-    "title": "Graduation dinner",
-    "body": "Graduation dinner",
+    "title": "ななの卒業祝い",
+    "body": "ななの卒業祝い",
     "lang": "en",
     "role": "個人"
   }
