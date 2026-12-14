@@ -14,6 +14,7 @@ Unspecified story details are provisional; the following timeline is canon for d
 
 - 2024-01-25: Jotaro's birthday and the day Nana and Jotaro begin dating; the dates coincide. Nana's birthday is February 28.
 - 2024-05-17: Jotaro's high-school graduation ceremony. 2024-06-01: Nana's high-school graduation ceremony at a different school.
+- Speech arc: in high school and early university Jotaro speaks casually and roughly in Japanese with intimates, including Nana when teasing or embarrassed; from his junior year his Japanese becomes increasingly standard and complete, and as an adult it is standard by default, with only occasional unruly phrasing around Nana, Kakyoin, or his mother.
 - 2027-02 to 2028-01: Nana lives alone in Tokyo for a one-year yōgashi course. She does not live with Jotaro's family, though they occasionally have meals together. She returns to Boston in January 2028.
 - 2032-05-13: Jotaro defends his PhD.
 - 2034: the couple buys a home and settles in the Boston area (closing July 26, move July 29); Jotaro begins his tenure-track Assistant Professor appointment in August, and Nana starts her hotel pastry position that August.
