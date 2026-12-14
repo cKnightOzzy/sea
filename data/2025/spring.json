@@ -8910,7 +8910,7 @@
     ]
   },
   {
-    "d": "2025.07.08",
+    "d": "2026.07.08",
     "t": "10:42",
     "type": "Messages",
     "p": "ethan2025",
@@ -8978,34 +8978,34 @@
     ]
   },
   {
-    "d": "2025.07.08",
+    "d": "2026.07.08",
     "t": "13:26",
     "type": "Notes",
-    "title": "7/3 調査データ",
+    "title": "7/2 調査データ",
     "body": "採集時刻の記録なし。潮位との対応が取れない。\n推定値は入力しない。\n元の記録は別ファイルに保存。",
     "lang": "ja",
     "role": ""
   },
   {
-    "d": "2025.07.08",
+    "d": "2026.07.08",
     "t": "15:48",
     "type": "Mail",
     "title": "Jotaro Kujo → Dr. Morgan",
-    "body": "Subject: Missing sampling times — July 3\n\nHi Dr. Morgan,\n\nWhile reviewing Thursday's field data, I noticed that the sampling times were missing for several quadrats. I've checked with Ethan, but we haven't been able to establish the exact times.\n\nSince tidal conditions changed considerably that morning, I don't think we should assign estimated times to these observations.\n\nI've marked the affected entries in the spreadsheet and retained the original records.\n\nBest,\nJotaro",
+    "body": "Subject: Missing sampling times — July 2\n\nHi Dr. Morgan,\n\nWhile reviewing Thursday's field data, I noticed that the sampling times were missing for several quadrats. I've checked with Ethan, but we haven't been able to establish the exact times.\n\nSince tidal conditions changed considerably that morning, I don't think we should assign estimated times to these observations.\n\nI've marked the affected entries in the spreadsheet and retained the original records.\n\nBest,\nJotaro",
     "lang": "en",
     "role": ""
   },
   {
-    "d": "2025.07.09",
+    "d": "2026.07.09",
     "t": "08:17",
     "type": "Mail",
     "title": "Dr. Morgan",
-    "body": "Subject: Re: Missing sampling times — July 3\n\nHi Jotaro,\n\nThanks for catching this. Could you check whether the timestamps on the original photographs might help reconstruct the sampling sequence?\n\nWe should avoid discarding observations unnecessarily if the timing can be independently verified.\n\nBest,\nDr. Morgan",
+    "body": "Subject: Re: Missing sampling times — July 2\n\nHi Jotaro,\n\nThanks for catching this. Could you check whether the timestamps on the original photographs might help reconstruct the sampling sequence?\n\nWe should avoid discarding observations unnecessarily if the timing can be independently verified.\n\nBest,\nDr. Morgan",
     "lang": "en",
     "role": ""
   },
   {
-    "d": "2025.07.09",
+    "d": "2026.07.09",
     "t": "09:23",
     "type": "Searches",
     "title": "Google",
@@ -9014,7 +9014,7 @@
     "role": ""
   },
   {
-    "d": "2025.07.09",
+    "d": "2026.07.09",
     "t": "09:32",
     "type": "Searches",
     "title": "Google",
@@ -9023,7 +9023,7 @@
     "role": ""
   },
   {
-    "d": "2025.07.09",
+    "d": "2026.07.09",
     "t": "09:41",
     "type": "Searches",
     "title": "Google",
@@ -9032,7 +9032,7 @@
     "role": ""
   },
   {
-    "d": "2025.07.09",
+    "d": "2026.07.09",
     "t": "11:36",
     "type": "Messages",
     "p": "ethan2025",
@@ -9100,7 +9100,7 @@
     ]
   },
   {
-    "d": "2025.07.10",
+    "d": "2026.07.10",
     "t": "17:32",
     "type": "Messages",
     "p": "claire2025",
@@ -9180,16 +9180,16 @@
     ]
   },
   {
-    "d": "2025.07.10",
+    "d": "2026.07.10",
     "t": "18:04",
     "type": "Mail",
     "title": "Jotaro Kujo → Dr. Morgan",
-    "body": "Subject: July 3 — revised dataset\n\nHi Dr. Morgan,\n\nI've recovered the sampling times for 18 of the 24 affected entries using the original image metadata. The remaining six cannot be reliably reconstructed.\n\nThe revised spreadsheet and a brief record of the corrections are attached.\n\nEthan provided the original photographs this morning.\n\nBest,\nJotaro\n\nAttachments: July03_revised.xlsx; July03_correction_log.pdf",
+    "body": "Subject: July 2 — revised dataset\n\nHi Dr. Morgan,\n\nI've recovered the sampling times for 18 of the 24 affected entries using the original image metadata. The remaining six cannot be reliably reconstructed.\n\nThe revised spreadsheet and a brief record of the corrections are attached.\n\nEthan provided the original photographs this morning.\n\nBest,\nJotaro\n\nAttachments: July02_revised.xlsx; July02_correction_log.pdf",
     "lang": "en",
     "role": ""
   },
   {
-    "d": "2025.07.10",
+    "d": "2026.07.10",
     "t": "21:14",
     "type": "Messages",
     "p": "nana",
@@ -9473,16 +9473,16 @@
     ]
   },
   {
-    "d": "2025.07.11",
+    "d": "2026.07.11",
     "t": "09:06",
     "type": "Mail",
     "title": "Dr. Morgan",
-    "body": "Subject: Re: July 3 — revised dataset\n\nHi Jotaro,\n\nI've reviewed the corrections. This is very thorough work, particularly the documentation of how each timestamp was recovered.\n\nLet's exclude the remaining six entries from the tide-dependent analysis. Please keep them in the master dataset with the appropriate flags.\n\nI'd also like you to walk the other assistants through your correction log at our next meeting.\n\nThank you for taking the time to do this properly.\n\nBest,\nDr. Morgan",
+    "body": "Subject: Re: July 2 — revised dataset\n\nHi Jotaro,\n\nI've reviewed the corrections. This is very thorough work, particularly the documentation of how each timestamp was recovered.\n\nLet's exclude the remaining six entries from the tide-dependent analysis. Please keep them in the master dataset with the appropriate flags.\n\nI'd also like you to walk the other assistants through your correction log at our next meeting.\n\nThank you for taking the time to do this properly.\n\nBest,\nDr. Morgan",
     "lang": "en",
     "role": ""
   },
   {
-    "d": "2025.07.11",
+    "d": "2026.07.11",
     "t": "22:36",
     "type": "Notes",
     "title": "月曜",
@@ -9491,7 +9491,7 @@
     "role": ""
   },
   {
-    "d": "2025.07.14",
+    "d": "2026.07.14",
     "t": "10:00",
     "type": "Calendar",
     "title": "Weekly research meeting",
