@@ -31,17 +31,17 @@ s+='<line x1="'+x+'" x2="'+(x+8)+'" y1="'+sagAt(x)+'" y2="'+sagAt(x+8)+'" stroke
 nodes=[];const labels=[];let firstVisible=null,first=Math.max(0,Math.floor((offset-14-50)/step));
 for(let i=first;i<=Math.min(end,first+Math.ceil(1100/step));i++){
 let x=xFor(i)-offset;if(x< -50||x>1000)continue;if(x>=0&&firstVisible===null)firstVisible=i;
-let y=A+heightFor(i),direction=y<A?-1:1,d=dt(i).getUTCDate(),m=dt(i).getUTCMonth();
+let amp=heightFor(i),baseY=A+20*Math.exp(-Math.pow(x-deathX,2)/(2*55*55)),y=baseY+amp,direction=amp<0?-1:1,d=dt(i).getUTCDate(),m=dt(i).getUTCMonth();
 const fadeT=i<=deathIndex?0:Math.min(1,(i-deathIndex)/45),stemOpacity=.82+(.18-.82)*fadeT;
-if(d===1||i===0)s+='<g style="pointer-events:none"><line x1="'+x+'" x2="'+x+'" y1="'+(A-6)+'" y2="'+(A+7)+'" stroke="#eeeae0" opacity="'+(.65*stemOpacity/.82)+'" stroke-width=".7"/><text x="'+(x+5)+'" y="'+(A-direction*16)+'" font-size="10" fill="#eeeae0" opacity="'+(.85*stemOpacity/.82)+'" font-style="italic">'+months[m]+(m===0&&d===1?' '+dt(i).getUTCFullYear():'')+'</text></g>';
+if(d===1||i===0)s+='<g style="pointer-events:none"><line x1="'+x+'" x2="'+x+'" y1="'+(baseY-6)+'" y2="'+(baseY+7)+'" stroke="#eeeae0" opacity="'+(.65*stemOpacity/.82)+'" stroke-width=".7"/><text x="'+(x+5)+'" y="'+(baseY-direction*16)+'" font-size="10" fill="#eeeae0" opacity="'+(.85*stemOpacity/.82)+'" font-style="italic">'+months[m]+(m===0&&d===1?' '+dt(i).getUTCFullYear():'')+'</text></g>';
 if(!counts.get(fmt(i)))continue;
 const ly=y+(y<A?-7:12),fs=c.labelSize*.8;
 const box={left:x-fs,right:x+fs,top:ly-fs,bottom:ly+2};
 const isDeathDay=fmt(i)==='2039.02.24';
-const showLabel=isDeathDay||(d===1||d%5===0)&&Math.abs(y-A)>20&&!labels.some(b=>box.left<b.right&&box.right>b.left&&box.top<b.bottom&&box.bottom>b.top);
+const showLabel=isDeathDay||(d===1||d%5===0)&&Math.abs(amp)>20&&!labels.some(b=>box.left<b.right&&box.right>b.left&&box.top<b.bottom&&box.bottom>b.top);
 if(showLabel)labels.push(box);
 nodes.push({i,x,y,ly,showLabel});
-s+='<g class="node" data-i="'+i+'"><line x1="'+x+'" x2="'+x+'" y1="'+A+'" y2="'+y+'" stroke="#6372a3" opacity="'+stemOpacity+'" stroke-width="'+c.lineWidth+'"/><circle cx="'+x+'" cy="'+y+'" r="1.05" fill="#eeeae0" opacity="'+stemOpacity+'"/><text x="'+x+'" y="'+ly+'" text-anchor="middle" font-size="'+fs+'" fill="#eeeae0" opacity="'+(showLabel?.88*stemOpacity/.82:0)+'" pointer-events="none">'+String(d).padStart(2,'0')+'</text><rect x="'+(x-step/2)+'" y="'+(y-8)+'" width="'+step+'" height="16" fill="transparent"/></g>';
+s+='<g class="node" data-i="'+i+'"><line x1="'+x+'" x2="'+x+'" y1="'+baseY+'" y2="'+y+'" stroke="#6372a3" opacity="'+stemOpacity+'" stroke-width="'+c.lineWidth+'"/><circle cx="'+x+'" cy="'+y+'" r="1.05" fill="#eeeae0" opacity="'+stemOpacity+'"/><text x="'+x+'" y="'+ly+'" text-anchor="middle" font-size="'+fs+'" fill="#eeeae0" opacity="'+(showLabel?.88*stemOpacity/.82:0)+'" pointer-events="none">'+String(d).padStart(2,'0')+'</text><rect x="'+(x-step/2)+'" y="'+(y-8)+'" width="'+step+'" height="16" fill="transparent"/></g>';
 }
 axis.innerHTML=s;if(firstVisible!==null)year.textContent=dt(firstVisible).getUTCFullYear();
 }
