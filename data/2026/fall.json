@@ -1,0 +1,1468 @@
+[
+  {
+    "d": "2026.09.07",
+    "t": "09:12",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "09:12",
+        0,
+        "今学期の時間割送ったよ",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "あと、カフェのシフトも決まった！",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "週に何回入るんだ？",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "火、木、金。だいたい午後から",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "明日はtrainingだけ",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "授業と重なってないならいいな。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "木曜日は一緒にお昼食べられそう",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "12時半なら空いてる。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "好！",
+        "zh"
+      ]
+    ]
+  },
+  {
+    "d": "2026.09.07",
+    "t": "10:34",
+    "type": "Calendar",
+    "title": "Fall 2026 — Weekly Schedule",
+    "body": "Monday / Wednesday — Marine Ecology\nTuesday / Thursday — Biostatistics\nTuesday — Lab meeting\nThursday — Marine Ecology / GIS\nWednesday / Friday — Research hours\nThursday — Lunch with なな, 12:30",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.07",
+    "t": "11:08",
+    "type": "Notes",
+    "title": "今学期",
+    "body": "統計解析をもう少しまともにできるようにする。\n夏の音響・遭遇データを整理する。\n佐伯先生に送る資料。\n研究テーマを絞る。広げすぎないこと。\nR",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2026.09.07",
+    "t": "13:26",
+    "type": "Messages",
+    "p": "danielmercer",
+    "chat": [
+      [
+        "13:26",
+        0,
+        "Back on campus?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Since Saturday.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "And you didn't tell me?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Didn't realize I had to report my whereabouts.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Missed you too man",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Lunch sometime this week?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Wednesday?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Works",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2026.09.07",
+    "t": "16:42",
+    "type": "Searches",
+    "title": "Google",
+    "body": "university recreation center fall hours 2026",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.07",
+    "t": "16:42",
+    "type": "Searches",
+    "title": "Google",
+    "body": "swimming pool lap swim schedule",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.07",
+    "t": "16:42",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Marine Community Ecology and Conservation used textbook",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.07",
+    "t": "22:17",
+    "type": "Searches",
+    "title": "Google",
+    "body": "why do octopuses punch fish",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.07",
+    "t": "22:17",
+    "type": "Searches",
+    "title": "Google",
+    "body": "octopus cooperative hunting different fish species",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.08",
+    "t": "08:43",
+    "type": "Mail",
+    "title": "Research Lab",
+    "body": "Subject: Fall Research Schedule\n\nHi Jotaro,\n\nWelcome back. I'd like to spend part of today's meeting discussing how we should approach the acoustic and encounter data collected over the summer.\n\nYou've worked with the dataset long enough that I think you could take on more responsibility for the analysis this semester. Give some thought to which questions you'd like to pursue independently.\n\nSee you this afternoon.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.08",
+    "t": "09:16",
+    "type": "Mail",
+    "title": "Research Lab",
+    "body": "Subject: Re: Fall Research Schedule\n\nGood morning,\n\nI'd be interested in looking more closely at how environmental conditions and observation effort affect the association and whistle-exchange patterns. There were a few patterns in last semester's data that I don't think we've adequately accounted for.\n\nI'll bring my notes to the meeting this afternoon.\n\nBest,\nJotaro",
+    "lang": "en",
+    "role": "Sent"
+  },
+  {
+    "d": "2026.09.08",
+    "t": "13:00",
+    "type": "Calendar",
+    "title": "Lab Meeting",
+    "body": "13:00–14:30\n\nSummer data review\nFall research assignments\nIndividual research proposals",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.08",
+    "t": "16:38",
+    "type": "Searches",
+    "title": "Google",
+    "body": "temporal variation in dolphin association patterns",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.08",
+    "t": "16:38",
+    "type": "Searches",
+    "title": "Google",
+    "body": "sampling bias marine acoustic surveys",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.08",
+    "t": "16:38",
+    "type": "Searches",
+    "title": "Google",
+    "body": "R mixed effects models repeated observations",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.08",
+    "t": "17:46",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "17:46",
+        0,
+        "終わった！！！",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "お疲れ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "メニュー多すぎる",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "誰がこんなにシロップの種類を考えたの",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "お前も普段いろいろ入れてるだろ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "飲むのと作るのは違うんだよ",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "でも楽しかった！エスプレッソマシン使うの好きかも",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "そのうち飲ませてもらうか。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "お金払ってね",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "はいはい。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2026.09.08",
+    "t": "21:35",
+    "type": "Notes",
+    "title": "Lab — 9/8",
+    "body": "Before interpreting association or whistle exchange as a social preference:\n\nDifferences in sampling effort?\nSeasonal changes in detectability.\nDepth and time of observation.\nCheck whether the same pattern exists across sites.\n\nA pattern isn't necessarily an explanation.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.09",
+    "t": "09:24",
+    "type": "Messages",
+    "p": "mayasrinivasan",
+    "chat": [
+      [
+        "09:24",
+        0,
+        "Did you read the paper from yesterday?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Most of it.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "What did you think of their environmental argument?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I'm not convinced.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "They sampled different sites at different times of day. I'd want to know how much that affected what they actually observed.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "That's exactly what bothered me",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Can we bring it up next meeting?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Sure. I'll look at the supplementary material first.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2026.09.09",
+    "t": "12:03",
+    "type": "Messages",
+    "p": "danielmercer",
+    "chat": [
+      [
+        "12:03",
+        0,
+        "Outside the dining hall",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Five minutes.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "You're late",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "It's 12:03. We said 12:10.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Emotionally you're late",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Get a hobby.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2026.09.09",
+    "t": "15:37",
+    "type": "Searches",
+    "title": "Google",
+    "body": "campus coffee shop opening hours",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.09",
+    "t": "15:37",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Boston independent cinemas September 2026",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.09",
+    "t": "15:37",
+    "type": "Searches",
+    "title": "Google",
+    "body": "35mm film screenings Cambridge",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.09",
+    "t": "19:42",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "19:42",
+        0,
+        "I wrote something last night",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Can you read it when you're free?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Not for editing. I just want to know how it makes you feel.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "untitled.pdf",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I'll read it after dinner.",
+        "en"
+      ],
+      [
+        "20:56",
+        1,
+        "The part about the kitchen light is my favorite.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Really? Why?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "You spend most of the poem describing someone who's gone, but you never actually describe the person.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Just the things they left behind.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "I didn't consciously do that",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "I was thinking more about how a place can feel different even when nothing physically changes.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I think that comes through.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "I've been thinking about doing a poetry collection for my thesis.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Not sure if I'm good enough yet though",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "You have two years. You don't have to be good enough today.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "それはそうだね",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "ありがとう",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2026.09.09",
+    "t": "23:04",
+    "type": "Searches",
+    "title": "Google",
+    "body": "John Coltrane Ballads full album",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.09",
+    "t": "23:04",
+    "type": "Searches",
+    "title": "Google",
+    "body": "jazz recordings Rudy Van Gelder studio",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.10",
+    "t": "08:15",
+    "type": "Mail",
+    "title": "University Library",
+    "body": "Subject: Your requested item is available\n\nDear Jotaro Kujo,\n\nThe item you requested is now available for pickup at the library circulation desk.\n\nMarine Community Ecology and Conservation\n\nPlease collect your item within seven days.\n\nUniversity Library Services",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.10",
+    "t": "10:28",
+    "type": "Messages",
+    "p": "saeki",
+    "chat": [
+      [
+        "10:28",
+        0,
+        "空条君、そろそろ新学期が始まった頃かな。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "今年はどんな研究をする予定ですか？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "お久しぶりです。今学期は夏に集めた音響・遭遇データの解析を中心に進める予定です。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "環境条件や観察条件が、個体間のassociationとwhistle exchangeにどう影響するか調べたいと思っています。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "いいですね。観察条件の違いにも気をつけてください。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "必要な資料があれば遠慮なく連絡してくださいね。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "ありがとうございます。また進展がありましたらご報告します。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2026.09.10",
+    "t": "14:21",
+    "type": "Messages",
+    "p": "mom",
+    "chat": [
+      [
+        "14:21",
+        0,
+        "承太郎、新学期はどう？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "まだ始まったばかりだよ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "もう3年生なのね。早いわねえ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "ちゃんとご飯食べてる？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "食べてるよ。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "親父は今どこにいるんだ？",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "今はドイツよ。来週はオランダだったかしら。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "どうしたの？珍しいわね。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "いや、なんとなく。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "お父さんに直接聞いてみたら喜ぶと思うわよ。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "忙しいんだろ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "電話くらいできるわよ。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "そのうちな。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2026.09.10",
+    "t": "14:39",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Sadao Kujo European jazz tour 2026",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.10",
+    "t": "14:39",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Sadao Kujo September concert dates",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.10",
+    "t": "14:39",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Amsterdam jazz concert September 2026",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.10",
+    "t": "16:30",
+    "type": "Calendar",
+    "title": "Haircut",
+    "body": "Haircut",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.10",
+    "t": "19:18",
+    "type": "Messages",
+    "p": "nathanmiller",
+    "chat": [
+      [
+        "19:18",
+        0,
+        "You still swimming this semester?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Planning to.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "7 tomorrow morning?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "You said that last semester and showed up at eight.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "I've changed as a person",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "In three months?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Have some faith in me",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Seven. I'm not waiting.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2026.09.11",
+    "t": "07:09",
+    "type": "Messages",
+    "p": "nathanmiller",
+    "chat": [
+      [
+        "07:09",
+        0,
+        "Just woke up",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Remarkable transformation.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Shut up I'm coming",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2026.09.11",
+    "t": "11:42",
+    "type": "Mail",
+    "title": "Department Seminar Series",
+    "body": "Subject: Upcoming Seminar — Changing Oceans\n\nThe department invites students and faculty to attend an upcoming seminar on the effects of environmental change on marine ecosystems.\n\nWednesday, September 23\n16:00–17:00\n\nDiscussion and refreshments will follow the presentation.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.11",
+    "t": "11:46",
+    "type": "Calendar",
+    "title": "September 23 — Marine Ecology Seminar",
+    "body": "16:00–17:00",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.11",
+    "t": "14:08",
+    "type": "Messages",
+    "p": "danielmercer",
+    "chat": [
+      [
+        "14:08",
+        0,
+        "A few of us are getting dinner tonight",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "You in?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Who's going?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Nathan, Maya, Sarah. Maybe Maya Patel",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Can't tonight. Tomorrow?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Sunday lunch?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "That works.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2026.09.11",
+    "t": "17:51",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "17:51",
+        0,
+        "足が痛い😭",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "もう外でご飯食べたくない",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "你想吃什么？",
+        "zh"
+      ],
+      [
+        "",
+        0,
+        "哇",
+        "zh"
+      ],
+      [
+        "",
+        0,
+        "中文越来越好了",
+        "zh"
+      ],
+      [
+        "",
+        1,
+        "先に答えてくれ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "うどん食べたい",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "買っていく。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "天ぷらも！",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "知道了。",
+        "zh"
+      ],
+      [
+        "",
+        0,
+        "你真好",
+        "zh"
+      ]
+    ]
+  },
+  {
+    "d": "2026.09.11",
+    "t": "18:02",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Japanese udon takeout near campus",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.11",
+    "t": "18:02",
+    "type": "Searches",
+    "title": "Google",
+    "body": "shrimp tempura udon",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.11",
+    "t": "23:28",
+    "type": "Searches",
+    "title": "Google",
+    "body": "how often should swimming goggles be replaced",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.11",
+    "t": "23:28",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Speedo prescription swimming goggles",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.12",
+    "t": "10:17",
+    "type": "Notes",
+    "title": "買い物",
+    "body": "卵\n牛乳\nバター（無塩）\nサーモン\nほうれん草\nレモン\n米\nコーヒーフィルター\n洗剤\nゴミ袋\n生クリーム\n\nなな：バターは2個。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2026.09.12",
+    "t": "11:53",
+    "type": "Searches",
+    "title": "Google",
+    "body": "how long can fresh salmon stay refrigerated",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.12",
+    "t": "11:53",
+    "type": "Searches",
+    "title": "Google",
+    "body": "salmon pin bones removal",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.12",
+    "t": "11:53",
+    "type": "Searches",
+    "title": "Google",
+    "body": "can you freeze fresh salmon after purchase",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.12",
+    "t": "14:36",
+    "type": "Searches",
+    "title": "Google",
+    "body": "comfortable shoes for baristas standing all day",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.12",
+    "t": "14:36",
+    "type": "Searches",
+    "title": "Google",
+    "body": "slip resistant shoes for long shifts",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.12",
+    "t": "14:36",
+    "type": "Searches",
+    "title": "Google",
+    "body": "New Balance walking shoes women’s",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.12",
+    "t": "16:24",
+    "type": "Messages",
+    "p": "danielmercer",
+    "chat": [
+      [
+        "16:24",
+        0,
+        "[Video shared]",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "This fish looks exactly like you",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "That's a grouper.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "I know",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "What am I supposed to do with this information?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Reflect",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I'll find one that looks like you.",
+        "en"
+      ],
+      [
+        "16:31",
+        1,
+        "[Photo — ocean sunfish]",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "That's actually quite offensive",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2026.09.12",
+    "t": "18:47",
+    "type": "Searches",
+    "title": "Google",
+    "body": "brown butter madeleine",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.12",
+    "t": "18:47",
+    "type": "Searches",
+    "title": "Google",
+    "body": "why madeleines have a hump",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.12",
+    "t": "18:47",
+    "type": "Searches",
+    "title": "Google",
+    "body": "madeleine batter overnight refrigeration",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.12",
+    "t": "21:12",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Blue Planet II deep sea episode",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.12",
+    "t": "21:12",
+    "type": "Searches",
+    "title": "Google",
+    "body": "deep sea brine pools",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.12",
+    "t": "21:12",
+    "type": "Searches",
+    "title": "Google",
+    "body": "organisms living near brine pools",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.13",
+    "t": "09:41",
+    "type": "Messages",
+    "p": "joseph",
+    "chat": [
+      [
+        "09:41",
+        0,
+        "How's my favorite grandson doing?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I'm your only grandson.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "All the more reason!",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Your mother tells me you're already busy with research.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Nothing unusual.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Let me know if you need anything from the Foundation.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I will. Thanks.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Have you been watching baseball?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Not much lately.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "What kind of life are you living over there?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "A fairly normal one.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Debatable.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2026.09.13",
+    "t": "11:48",
+    "type": "Messages",
+    "p": "danielmercer",
+    "chat": [
+      [
+        "11:48",
+        0,
+        "Table for four. Maya's already here",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "On my way.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Nathan is late again",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "He's changed as a person apparently.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "What",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Never mind.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2026.09.13",
+    "t": "15:26",
+    "type": "Searches",
+    "title": "Google",
+    "body": "The Old Man and the Sea Japanese edition",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.13",
+    "t": "15:26",
+    "type": "Searches",
+    "title": "Google",
+    "body": "老人と海 新潮文庫",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2026.09.13",
+    "t": "15:26",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Ernest Hemingway short stories collection",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.13",
+    "t": "17:52",
+    "type": "Notes",
+    "title": "Next week",
+    "body": "Finish cleaning observation data.\nCheck supplementary tables.\nAsk about access to previous years' survey records.\nReturn library books.\nCall home.\nLaundry.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.13",
+    "t": "19:04",
+    "type": "Mail",
+    "title": "Research Lab",
+    "body": "Subject: Questions for Tuesday's Meeting\n\nGood evening,\n\nI've reviewed the supplementary material from the paper we discussed last week. I have some concerns about differences in sampling conditions between sites, particularly the time of observation.\n\nI'd like to discuss whether we should account for these differences before applying a similar approach to our own dataset.\n\nI've attached a short summary of my questions.\n\nBest,\nJotaro",
+    "lang": "en",
+    "role": "Sent"
+  },
+  {
+    "d": "2026.09.13",
+    "t": "21:13",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "21:13",
+        0,
+        "私の充電器そっちにある？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "ある。机の下。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "やっぱり",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "明日持ってきてくれる？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "嗯。",
+        "zh"
+      ],
+      [
+        "",
+        0,
+        "あとマドレーヌまだ残ってる？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "あと3つ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "全部食べていいよ",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "明日の朝食にする。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "美味しかった？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "うまかったよ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "嘿嘿",
+        "zh"
+      ],
+      [
+        "",
+        0,
+        "おやすみ！",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "晚安。",
+        "zh"
+      ]
+    ]
+  },
+  {
+    "d": "2026.09.13",
+    "t": "23:18",
+    "type": "Searches",
+    "title": "Google",
+    "body": "how do migratory birds sleep during flight",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.13",
+    "t": "23:18",
+    "type": "Searches",
+    "title": "Google",
+    "body": "frigatebirds sleep while flying study",
+    "lang": "en",
+    "role": ""
+  }
+]
