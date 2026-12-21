@@ -20,12 +20,20 @@ const dt=i=>new Date(base+i*86400000),fmt=i=>dt(i).toISOString().slice(0,10).rep
 const xFor=i=>14+i*step;
 function clamp(){offset=Math.max(0,Math.min(Math.max(0,xFor(end)-940),offset))}
 function render(){
-let s='<line x1="0" x2="1000" y1="'+A+'" y2="'+A+'" stroke="#6372a3" stroke-opacity=".7" stroke-width="'+c.lineWidth+'"/>';
+const deathIndex=index('2039.02.24'),deathX=xFor(deathIndex)-offset;
+let s='';
+for(let x=0;x<1000;x+=8){
+const sagAt=v=>A+20*Math.exp(-Math.pow(v-deathX,2)/(2*55*55));
+const fadeT=Math.max(0,Math.min(1,(x+4-deathX)/180));
+const axisOpacity=.72+(.18-.72)*fadeT;
+s+='<line x1="'+x+'" x2="'+(x+8)+'" y1="'+sagAt(x)+'" y2="'+sagAt(x+8)+'" stroke="#6372a3" stroke-opacity="'+axisOpacity+'" stroke-width="'+c.lineWidth+'"/>';
+}
 nodes=[];const labels=[];let firstVisible=null,first=Math.max(0,Math.floor((offset-14-50)/step));
 for(let i=first;i<=Math.min(end,first+Math.ceil(1100/step));i++){
 let x=xFor(i)-offset;if(x< -50||x>1000)continue;if(x>=0&&firstVisible===null)firstVisible=i;
 let y=A+heightFor(i),direction=y<A?-1:1,d=dt(i).getUTCDate(),m=dt(i).getUTCMonth();
-if(d===1||i===0)s+='<g style="pointer-events:none"><line x1="'+x+'" x2="'+x+'" y1="'+(A-6)+'" y2="'+(A+7)+'" stroke="#eeeae0" opacity=".65" stroke-width=".7"/><text x="'+(x+5)+'" y="'+(A-direction*16)+'" font-size="10" fill="#eeeae0" opacity=".85" font-style="italic">'+months[m]+(m===0&&d===1?' '+dt(i).getUTCFullYear():'')+'</text></g>';
+const fadeT=i<=deathIndex?0:Math.min(1,(i-deathIndex)/45),stemOpacity=.82+(.18-.82)*fadeT;
+if(d===1||i===0)s+='<g style="pointer-events:none"><line x1="'+x+'" x2="'+x+'" y1="'+(A-6)+'" y2="'+(A+7)+'" stroke="#eeeae0" opacity="'+(.65*stemOpacity/.82)+'" stroke-width=".7"/><text x="'+(x+5)+'" y="'+(A-direction*16)+'" font-size="10" fill="#eeeae0" opacity="'+(.85*stemOpacity/.82)+'" font-style="italic">'+months[m]+(m===0&&d===1?' '+dt(i).getUTCFullYear():'')+'</text></g>';
 if(!counts.get(fmt(i)))continue;
 const ly=y+(y<A?-7:12),fs=c.labelSize*.8;
 const box={left:x-fs,right:x+fs,top:ly-fs,bottom:ly+2};
@@ -33,8 +41,7 @@ const isDeathDay=fmt(i)==='2039.02.24';
 const showLabel=isDeathDay||(d===1||d%5===0)&&Math.abs(y-A)>20&&!labels.some(b=>box.left<b.right&&box.right>b.left&&box.top<b.bottom&&box.bottom>b.top);
 if(showLabel)labels.push(box);
 nodes.push({i,x,y,ly,showLabel});
-const breakMark=isDeathDay?'<rect x="'+(x-7)+'" y="'+(A-1.6)+'" width="14" height="3.2" fill="#202e70"/><line x1="'+(x-7)+'" x2="'+(x-7)+'" y1="'+(A-4)+'" y2="'+(A+4)+'" stroke="#eeeae0" opacity=".7" stroke-width=".6"/><line x1="'+(x+7)+'" x2="'+(x+7)+'" y1="'+(A-4)+'" y2="'+(A+4)+'" stroke="#eeeae0" opacity=".7" stroke-width=".6"/>':'';
-s+='<g class="node" data-i="'+i+'">'+breakMark+'<line x1="'+x+'" x2="'+x+'" y1="'+A+'" y2="'+y+'" stroke="#6372a3" opacity="'+(isDeathDay?1:.8)+'" stroke-width="'+(isDeathDay?1:c.lineWidth)+'"/><circle cx="'+x+'" cy="'+y+'" r="'+(isDeathDay?2.15:1.05)+'" fill="#eeeae0" opacity="'+(isDeathDay?.95:.8)+'"/><text x="'+x+'" y="'+ly+'" text-anchor="middle" font-size="'+fs+'" fill="#eeeae0" opacity="'+(showLabel?.9:0)+'" pointer-events="none">'+String(d).padStart(2,'0')+'</text><rect x="'+(x-step/2)+'" y="'+(y-8)+'" width="'+step+'" height="16" fill="transparent"/></g>';
+s+='<g class="node" data-i="'+i+'"><line x1="'+x+'" x2="'+x+'" y1="'+A+'" y2="'+y+'" stroke="#6372a3" opacity="'+stemOpacity+'" stroke-width="'+c.lineWidth+'"/><circle cx="'+x+'" cy="'+y+'" r="1.05" fill="#eeeae0" opacity="'+stemOpacity+'"/><text x="'+x+'" y="'+ly+'" text-anchor="middle" font-size="'+fs+'" fill="#eeeae0" opacity="'+(showLabel?.88*stemOpacity/.82:0)+'" pointer-events="none">'+String(d).padStart(2,'0')+'</text><rect x="'+(x-step/2)+'" y="'+(y-8)+'" width="'+step+'" height="16" fill="transparent"/></g>';
 }
 axis.innerHTML=s;if(firstVisible!==null)year.textContent=dt(firstVisible).getUTCFullYear();
 }
