@@ -29,10 +29,12 @@ if(d===1||i===0)s+='<g style="pointer-events:none"><line x1="'+x+'" x2="'+x+'" y
 if(!counts.get(fmt(i)))continue;
 const ly=y+(y<A?-7:12),fs=c.labelSize*.8;
 const box={left:x-fs,right:x+fs,top:ly-fs,bottom:ly+2};
-const showLabel=(d===1||d%5===0)&&Math.abs(y-A)>20&&!labels.some(b=>box.left<b.right&&box.right>b.left&&box.top<b.bottom&&box.bottom>b.top);
+const isDeathDay=fmt(i)==='2039.02.24';
+const showLabel=isDeathDay||(d===1||d%5===0)&&Math.abs(y-A)>20&&!labels.some(b=>box.left<b.right&&box.right>b.left&&box.top<b.bottom&&box.bottom>b.top);
 if(showLabel)labels.push(box);
 nodes.push({i,x,y,ly,showLabel});
-s+='<g class="node" data-i="'+i+'"><line x1="'+x+'" x2="'+x+'" y1="'+A+'" y2="'+y+'" stroke="#6372a3" opacity=".8" stroke-width="'+c.lineWidth+'"/><circle cx="'+x+'" cy="'+y+'" r="1.05" fill="#eeeae0" opacity=".8"/><text x="'+x+'" y="'+ly+'" text-anchor="middle" font-size="'+fs+'" fill="#eeeae0" opacity="'+(showLabel?.82:0)+'" pointer-events="none">'+String(d).padStart(2,'0')+'</text><rect x="'+(x-step/2)+'" y="'+(y-8)+'" width="'+step+'" height="16" fill="transparent"/></g>';
+const breakMark=isDeathDay?'<rect x="'+(x-7)+'" y="'+(A-1.6)+'" width="14" height="3.2" fill="#202e70"/><line x1="'+(x-7)+'" x2="'+(x-7)+'" y1="'+(A-4)+'" y2="'+(A+4)+'" stroke="#eeeae0" opacity=".7" stroke-width=".6"/><line x1="'+(x+7)+'" x2="'+(x+7)+'" y1="'+(A-4)+'" y2="'+(A+4)+'" stroke="#eeeae0" opacity=".7" stroke-width=".6"/>':'';
+s+='<g class="node" data-i="'+i+'">'+breakMark+'<line x1="'+x+'" x2="'+x+'" y1="'+A+'" y2="'+y+'" stroke="#6372a3" opacity="'+(isDeathDay?1:.8)+'" stroke-width="'+(isDeathDay?1:c.lineWidth)+'"/><circle cx="'+x+'" cy="'+y+'" r="'+(isDeathDay?2.15:1.05)+'" fill="#eeeae0" opacity="'+(isDeathDay?.95:.8)+'"/><text x="'+x+'" y="'+ly+'" text-anchor="middle" font-size="'+fs+'" fill="#eeeae0" opacity="'+(showLabel?.9:0)+'" pointer-events="none">'+String(d).padStart(2,'0')+'</text><rect x="'+(x-step/2)+'" y="'+(y-8)+'" width="'+step+'" height="16" fill="transparent"/></g>';
 }
 axis.innerHTML=s;if(firstVisible!==null)year.textContent=dt(firstVisible).getUTCFullYear();
 }
