@@ -416,6 +416,107 @@
     ]
   },
   {
+    "d": "2025.01.08",
+    "t": "20:36",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "20:36",
+        0,
+        "I really want to go to Japan again",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "We should go together sometime.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "You'll be my tour guide?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "If you can keep up.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "？？？",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "Where would you take me",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Depends on how long we're there.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "There are a few places I think you'd like.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "楽しみ！",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "I want to eat everything",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I figured.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2025.01.08",
+    "t": "22:14",
+    "type": "Searches",
+    "title": "Google",
+    "body": "京都 古本屋 おすすめ",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.01.08",
+    "t": "22:14",
+    "type": "Searches",
+    "title": "Google",
+    "body": "東京 喫茶店 昔ながら",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.01.08",
+    "t": "22:14",
+    "type": "Searches",
+    "title": "Google",
+    "body": "鎌倉 紫陽花 見頃",
+    "lang": "ja",
+    "role": ""
+  },
+  {
     "d": "2025.02.06",
     "t": "16:38",
     "type": "Messages",
@@ -1017,6 +1118,51 @@
     ]
   },
   {
+    "d": "2025.07.23",
+    "t": "15:42",
+    "type": "Notes",
+    "title": "ななと日本",
+    "body": "鎌倉\n江ノ島水族館\n神保町の古本屋\n母さんがよく行く喫茶店\n京都（前から行きたがってた）\n夏なら花火大会\nあの洋食屋、まだ営業してるか確認\n温泉",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.07.23",
+    "t": "16:08",
+    "type": "Searches",
+    "title": "Google",
+    "body": "神保町 洋書 古書店",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.07.23",
+    "t": "16:08",
+    "type": "Searches",
+    "title": "Google",
+    "body": "東京 英語 古本屋",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.07.23",
+    "t": "16:08",
+    "type": "Searches",
+    "title": "Google",
+    "body": "京都 小さな美術館",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2025.07.23",
+    "t": "16:08",
+    "type": "Searches",
+    "title": "Google",
+    "body": "鎌倉 日帰り",
+    "lang": "ja",
+    "role": ""
+  },
+  {
     "d": "2025.08.03",
     "t": "19:28",
     "type": "Messages",
@@ -1045,6 +1191,74 @@
         0,
         "嘿嘿",
         "zh"
+      ]
+    ]
+  },
+  {
+    "d": "2025.08.06",
+    "t": "14:28",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "14:28",
+        1,
+        "[写真]",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "綺麗！！",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "どこ？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "実家からそんなに遠くないところ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "Did you go there a lot growing up?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Sometimes after school.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "I want to see where you grew up",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I'll take you next time.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "約束ね",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "ああ。",
+        "ja"
       ]
     ]
   },
@@ -1392,6 +1606,71 @@
     "title": "Google",
     "body": "jobs for English majors outside education",
     "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2025.11.21",
+    "t": "19:36",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "19:36",
+        0,
+        "[Instagram · 喫茶店]",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "I want to go here so badly",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Look at the pudding",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "That's not far from where my mother usually goes shopping.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "REALLY",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I think so.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "覚えておいてね",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "分かった。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2025.11.21",
+    "t": "19:42",
+    "type": "Notes",
+    "title": "ななと日本",
+    "body": "追加：\nななが送ってきた喫茶店\nプリン",
+    "lang": "ja",
     "role": ""
   },
   {
@@ -2020,6 +2299,68 @@
   },
   {
     "d": "2026.02.16",
+    "t": "18:24",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "18:24",
+        0,
+        "Wait",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "If I actually go to Japan we'd literally be on opposite sides of the planet",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Pretty much.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "That's kind of insane",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "We've never been apart for that long",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "You haven't even picked a school yet.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "True lol",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "I'm getting ahead of myself",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "A little.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2026.02.16",
     "t": "20:14",
     "type": "Searches",
     "title": "Google",
@@ -2052,6 +2393,42 @@
     "title": "Google",
     "body": "専門学校 留学生 日本語能力",
     "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2026.02.16",
+    "t": "23:16",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Boston Tokyo time difference",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.02.16",
+    "t": "23:16",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Boston Tokyo daylight saving time difference",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.02.16",
+    "t": "23:16",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Boston Japan nonstop flights",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.02.16",
+    "t": "23:16",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Boston Tokyo flight duration",
+    "lang": "en",
     "role": ""
   },
   {
@@ -2219,6 +2596,74 @@
         "",
         1,
         "Sounds about right.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2026.02.23",
+    "t": "21:38",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "21:38",
+        0,
+        "Do you think you'd want to work in Japan eventually?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Possibly.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Depends on what research opportunities are available.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "You don't have a preference?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Not enough to decide where I'm going to spend my entire career.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Fair",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "I was just curious",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Why? Planning my future already?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "HAHAHAHA NO",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "I can't even plan my own",
         "en"
       ]
     ]
@@ -2681,6 +3126,190 @@
     ]
   },
   {
+    "d": "2026.03.21",
+    "t": "16:42",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "16:42",
+        0,
+        "It's funny that I'm actually considering moving to Japan",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "I never would've imagined this two years ago",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Neither would I.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Maybe my Japanese will finally get good",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "It'd better.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "失礼な人",
+        "ja"
+      ],
+      [
+        "16:46",
+        1,
+        "I always thought I'd be the one taking you to Japan.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "You still can!",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "At this rate you'll be showing me around.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "HAHAHAHAHA",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "任せてください😎",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "頼もしいな。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "I'll take you to all the best tourist attractions",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "In my own country?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Yes ❤️",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "やれやれ。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2026.03.25",
+    "t": "16:18",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "16:18",
+        0,
+        "Can I ask you something",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Sure.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Would you rather I stayed here?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "That's not really the question, is it?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "I'm not asking you to decide for me",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "I just want to know what you think",
+        "en"
+      ],
+      [
+        "16:22",
+        1,
+        "I'd rather have you here, obviously.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "But I don't think that's a good enough reason for you to stay.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "I wish I could do both",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Yeah. Me too.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "I don't want you to think I'm trying to get away from here or anything",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I know you're not.",
+        "en"
+      ]
+    ]
+  },
+  {
     "d": "2026.03.25",
     "t": "18:06",
     "type": "Messages",
@@ -2765,7 +3394,7 @@
     "t": "23:57",
     "type": "Notes",
     "title": "日本との時差",
-    "body": "夏：13時間\n冬：14時間\nこっちの朝は日本の夜。\n夜なら向こうは翌日の朝。",
+    "body": "夏：13時間\n冬：14時間\nこっちの朝は日本の夜。\n夜なら向こうは翌日の朝。\n授業が始まったら時間割を確認。",
     "lang": "ja",
     "role": ""
   },
@@ -2916,6 +3545,42 @@
   },
   {
     "d": "2026.04.03",
+    "t": "00:12",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Boston Tokyo nonstop flight schedule",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.04.03",
+    "t": "00:12",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Boston Tokyo flight frequency",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.04.03",
+    "t": "00:12",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Boston Tokyo round trip flexible dates",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.04.03",
+    "t": "00:12",
+    "type": "Searches",
+    "title": "Google",
+    "body": "university spring break 2027",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.04.03",
     "t": "19:42",
     "type": "Messages",
     "p": "nana",
@@ -2957,6 +3622,77 @@
         "ja"
       ]
     ]
+  },
+  {
+    "d": "2026.04.06",
+    "t": "17:28",
+    "type": "Messages",
+    "p": "saeki",
+    "chat": [
+      [
+        "17:28",
+        1,
+        "お久しぶりです。来年度の夏季研究について、少しお伺いしたいことがあるのですが、今の時点で日本の研究室に短期間滞在することは可能でしょうか。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "久しぶりですね。もちろん、研究内容や時期にもよりますが、可能性はあると思いますよ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "何か具体的な計画がありますか？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "まだ具体的には決まっていません。今後の選択肢として考えています。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "そうですか。時期が近くなったらまた相談してください。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "ありがとうございます。よろしくお願いいたします。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2026.04.06",
+    "t": "18:02",
+    "type": "Searches",
+    "title": "Google",
+    "body": "日本 海洋生物学 夏季研究",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.04.06",
+    "t": "18:02",
+    "type": "Searches",
+    "title": "Google",
+    "body": "visiting undergraduate marine biology research Japan",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.04.06",
+    "t": "18:02",
+    "type": "Searches",
+    "title": "Google",
+    "body": "marine research internship Japan international students",
+    "lang": "en",
+    "role": ""
   },
   {
     "d": "2026.04.07",
@@ -3181,6 +3917,60 @@
     ]
   },
   {
+    "d": "2026.04.18",
+    "t": "00:26",
+    "type": "Searches",
+    "title": "Google",
+    "body": "long distance relationship 13 hour time difference",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.04.18",
+    "t": "00:26",
+    "type": "Searches",
+    "title": "Google",
+    "body": "international long distance relationship visiting frequency",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.04.18",
+    "t": "00:26",
+    "type": "Searches",
+    "title": "Google",
+    "body": "long distance relationship different schedules",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.04.18",
+    "t": "00:26",
+    "type": "Searches",
+    "title": "Google",
+    "body": "maintaining relationships while studying abroad",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.04.18",
+    "t": "00:39",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Boston Tokyo time difference September",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.04.18",
+    "t": "00:39",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Boston Tokyo time difference January",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2026.04.20",
     "t": "08:52",
     "type": "Messages",
@@ -3289,6 +4079,62 @@
         0,
         "I need to make a proper document with all the information now",
         "en"
+      ]
+    ]
+  },
+  {
+    "d": "2026.04.26",
+    "t": "18:16",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "18:16",
+        0,
+        "Do people actually have to separate their garbage into like 10 different categories in Japan",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Depends on where you live.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "I saw someone explaining it and it looked so complicated",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "You'll get used to it.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "日本の生活先生になってください",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "授業料は？",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "無料でお願いします",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "都合がいいな。",
+        "ja"
       ]
     ]
   },
@@ -3429,6 +4275,202 @@
     ]
   },
   {
+    "d": "2026.05.08",
+    "t": "22:16",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "22:16",
+        0,
+        "Sometimes I feel like I'm the only one who's worried about us being apart",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "You're not.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "You never really talk about it though",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "What do you want me to say?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Nothing specific",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "I just want to know what you're thinking sometimes",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "I can't read your mind",
+        "en"
+      ],
+      [
+        "22:27",
+        1,
+        "I've been thinking about it since you first brought up Japan.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I just don't want you worrying about how I'm going to feel every time you make a decision about it.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "But I want to know how you feel",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "That's different",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "I'm going to worry about you anyway",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I know.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Sorry.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "I'm not trying to make you feel bad",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I know, なな。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "Can I call you?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Yeah",
+        "en"
+      ],
+      [
+        "22:34",
+        0,
+        "[语音通话 53:18]",
+        "zh"
+      ]
+    ]
+  },
+  {
+    "d": "2026.05.09",
+    "t": "09:46",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "09:46",
+        0,
+        "起きたか？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "今起きた",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "おはよう",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "おはよう。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "昼、一緒に食べるか？",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "食べたい！",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "12時頃迎えに行く。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "はーい",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2026.05.09",
+    "t": "10:08",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Italian restaurants lunch Cambridge",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.05.09",
+    "t": "10:08",
+    "type": "Searches",
+    "title": "Google",
+    "body": "fresh pasta lunch Boston",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2026.05.11",
     "t": "22:08",
     "type": "Messages",
@@ -3542,6 +4584,68 @@
     "body": "英文成績証明書\n在学証明書\n志望理由書\n日本語能力関係の書類\nパスポート\n提出方法・ファイル形式\n\n学校からのメールをもう一度確認。",
     "lang": "ja",
     "role": ""
+  },
+  {
+    "d": "2026.05.22",
+    "t": "19:32",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "19:32",
+        0,
+        "I think I'd regret it if I didn't at least try applying",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Then apply.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Even if it means we'll have to do long distance?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "We've talked about this.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I want you to go if that's what you want to do.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Okay",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "And I want you to do whatever you want to do too",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I intend to.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "HAHAHAHA good",
+        "en"
+      ]
+    ]
   },
   {
     "d": "2026.05.25",
@@ -3727,6 +4831,86 @@
     "role": ""
   },
   {
+    "d": "2026.06.19",
+    "t": "20:36",
+    "type": "Messages",
+    "p": "mom",
+    "chat": [
+      [
+        "20:36",
+        0,
+        "ななちゃん、学校の準備は順調なの？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "ああ。来週面接があるらしい。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "受かるといいわね。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "そうだな。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "でも、寂しくなるわね。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "まだ決まったわけじゃない。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "そうね。",
+        "ja"
+      ],
+      [
+        "20:42",
+        1,
+        "まあ、本人がやりたいことなら応援するよ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "ななちゃんもきっと、あなたにそう思ってるわよ。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "ああ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "今度の面接、うまくいくといいわね。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "うん。",
+        "ja"
+      ]
+    ]
+  },
+  {
     "d": "2026.06.21",
     "t": "19:16",
     "type": "Notes",
@@ -3840,6 +5024,68 @@
         "",
         1,
         "お疲れ様。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2026.06.28",
+    "t": "21:46",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "21:46",
+        0,
+        "If I end up living in Japan I'll probably speak Japanese more than English",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Probably.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "And you'll still be in America speaking English every day",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "We've switched countries",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "You're Chinese.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "YOU KNOW WHAT I MEAN",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "笑",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "なんか変だね",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "そうだな。",
         "ja"
       ]
     ]
@@ -4161,6 +5407,51 @@
     "role": ""
   },
   {
+    "d": "2026.07.17",
+    "t": "23:26",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Boston Tokyo flights 2027",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.07.17",
+    "t": "23:26",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Boston Tokyo flexible round trip tickets",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.07.17",
+    "t": "23:26",
+    "type": "Searches",
+    "title": "Google",
+    "body": "university academic calendar spring 2027",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.07.17",
+    "t": "23:26",
+    "type": "Searches",
+    "title": "Google",
+    "body": "summer undergraduate research program dates",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.07.17",
+    "t": "23:48",
+    "type": "Notes",
+    "title": "2027年",
+    "body": "春休みの日程\n夏の研究予定\n日本に帰れる時期\nななの学校の日程が分かったら確認\n航空券は早めに取る",
+    "lang": "ja",
+    "role": ""
+  },
+  {
     "d": "2026.07.18",
     "t": "09:24",
     "type": "Messages",
@@ -4317,6 +5608,240 @@
     ]
   },
   {
+    "d": "2026.07.24",
+    "t": "11:17",
+    "type": "Messages",
+    "p": "mom",
+    "chat": [
+      [
+        "11:17",
+        0,
+        "ななちゃんが日本に住むなんて、なんだか不思議ね。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "俺もそう思う。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "承太郎が連れて帰ってくるものだと思ってたわ。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "俺もそのつもりだったんだけどな。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "先を越されちゃったわね。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "まったくだ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "日本にいる間は、お母さんもななちゃんに会えるわね。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "ああ。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "何かあったら頼むよ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "もちろんよ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "あなたもちゃんと帰ってくるのよ。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "分かってるよ。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2026.07.26",
+    "t": "20:18",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "20:18",
+        0,
+        "How often do you think we'll actually be able to see each other next year",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Depends on your schedule and mine.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Spring break?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Possibly.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "And summer",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I'll try.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Flights are going to be so long",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I'm used to them.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "I don't want you spending all your breaks flying back and forth though",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I'd be going home anyway.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "That's convenient actually",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "For once.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2026.07.30",
+    "t": "16:28",
+    "type": "Messages",
+    "p": "joseph",
+    "chat": [
+      [
+        "16:28",
+        0,
+        "Your mother tells me Nana's going to Japan!",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Next year, yeah.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "And you're staying here?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I've still got university.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Well, that's a bit backwards, isn't it!",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Thanks for pointing that out.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "HA HA HA!",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Good for her, though. Takes guts to do something like that.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "It does.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Let me know if either of you needs anything.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Will do.",
+        "en"
+      ]
+    ]
+  },
+  {
     "d": "2026.08.05",
     "t": "14:38",
     "type": "Searches",
@@ -4465,6 +5990,68 @@
     ]
   },
   {
+    "d": "2026.08.14",
+    "t": "19:36",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "19:36",
+        0,
+        "What if I end up making more friends in Japan than you have",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Wouldn't surprise me.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "HAHAHAHAHA",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "さすが私",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "まだ行ってもないだろ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "Maybe I'll know all the good restaurants by the time you come back",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Save me the trouble of finding them.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "I'll have a whole itinerary prepared for you",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "How generous.",
+        "en"
+      ]
+    ]
+  },
+  {
     "d": "2026.08.18",
     "t": "21:26",
     "type": "Messages",
@@ -4513,6 +6100,119 @@
         "en"
       ]
     ]
+  },
+  {
+    "d": "2026.08.21",
+    "t": "22:08",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "22:08",
+        0,
+        "Do you think we'll still call every day when I'm in Japan?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Every day might be difficult with the time difference.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Yeah probably",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "We can work something out when we know our schedules.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "I don't want it to become another thing we have to do every day",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Like homework",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Neither do I.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "But I do want to hear your voice regularly",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "We'll make time.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "うん",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2026.08.24",
+    "t": "20:16",
+    "type": "Searches",
+    "title": "Google",
+    "body": "日本 アメリカ LINE 通話",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.08.24",
+    "t": "20:16",
+    "type": "Searches",
+    "title": "Google",
+    "body": "WeChat video call international",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.08.24",
+    "t": "20:16",
+    "type": "Searches",
+    "title": "Google",
+    "body": "iPhone dual time zone widget",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.08.24",
+    "t": "20:16",
+    "type": "Searches",
+    "title": "Google",
+    "body": "iPhone world clock home screen",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.08.24",
+    "t": "20:24",
+    "type": "Notes",
+    "title": "Clock",
+    "body": "世界時計 · 追加\n\nBoston\n今日\n20:24\n\nTokyo\n明日 · +13時間\n09:24",
+    "lang": "ja",
+    "role": ""
   },
   {
     "d": "2026.08.25",
@@ -4787,6 +6487,208 @@
     ]
   },
   {
+    "d": "2026.09.18",
+    "t": "22:43",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "22:43",
+        0,
+        "I was thinking about something today",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "What?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "I'm not really worried about us fighting or anything when I'm in Japan",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "I'm more worried that we'll get used to not being part of each other's everyday lives",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "We probably will get used to living apart.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "That's what scares me",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "That doesn't mean we'll stop wanting to see each other.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "I know",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "And I want to hear about what you're doing over there.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Even the boring stuff.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "You say that now",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Wait until I start sending you 20 pictures of bread every day",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I'll manage.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "And I want to hear about your fish",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "How considerate.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "でしょ",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2026.09.24",
+    "t": "19:26",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "19:26",
+        0,
+        "来年は毎日コンビニのおにぎり食べられる",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "いいな。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "羨ましい？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "少しな。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "日本人なのに笑",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "日本人だからだろ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "一緒に行けたらいいのにね",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "本当にな。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "何食べたい？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "まともな焼き魚。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "週末作ろうか？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "いいな。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2026.09.24",
+    "t": "21:08",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Japanese grocery store fresh mackerel Boston",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.24",
+    "t": "21:08",
+    "type": "Searches",
+    "title": "Google",
+    "body": "鯖 塩焼き フライパン",
+    "lang": "en",
+    "role": ""
+  },
+  {
     "d": "2026.09.28",
     "t": "21:36",
     "type": "Messages",
@@ -5047,6 +6949,335 @@
     ]
   },
   {
+    "d": "2026.10.13",
+    "t": "16:42",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "16:42",
+        0,
+        "今日何時に終わる？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "6時くらい",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "どうしたの？",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "夕飯でも一緒に食べるかと思って。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "いいよ！",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "今日バイト終わったら連絡する",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "分かった。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2026.10.13",
+    "t": "18:06",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "18:06",
+        0,
+        "終わったー",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "店の外にいる。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "え！",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "今出る",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2026.10.15",
+    "t": "21:28",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "21:28",
+        0,
+        "日本に帰ってきたら私の家に泊まる？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "実家があるんだけどな。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "知ってるよ笑",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "遊びに来てってこと",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "行くよ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "ご飯作ってあげる",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "楽しみにしてる。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "Professional chef by then 😎",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "You haven't even started school.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Let me dream",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2026.10.22",
+    "t": "10:16",
+    "type": "Mail",
+    "title": "Research Opportunities",
+    "body": "Subject: Summer 2027 Research Opportunity\n\nDear Jotaro,\n\nI wanted to bring an upcoming summer research opportunity to your attention. Given your current work on marine mammal association and acoustic behaviour, I think you would be a strong candidate.\n\nThe project will involve field sampling, data analysis, and collaboration with researchers from several institutions.\n\nThe proposed research period is approximately eight weeks during the summer of 2027. Exact dates will be confirmed later this semester.\n\nLet me know if you are interested, and we can discuss the details.\n\nBest,\nProfessor",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.10.22",
+    "t": "12:38",
+    "type": "Searches",
+    "title": "Google",
+    "body": "summer 2027 calendar",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.10.22",
+    "t": "12:38",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Boston Tokyo flights August 2027",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.10.22",
+    "t": "12:38",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Japan vocational school summer holidays",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.10.22",
+    "t": "12:38",
+    "type": "Searches",
+    "title": "Google",
+    "body": "summer research program fieldwork dates",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.10.22",
+    "t": "14:26",
+    "type": "Notes",
+    "title": "Summer 2027",
+    "body": "研究内容はかなり面白そう。\nフィールドワークの日程確認。\n8週間。\n前後に帰国できるか。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2026.10.23",
+    "t": "20:36",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "20:36",
+        0,
+        "Did you reply to your professor about the summer thing?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Not yet.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Why not?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I'm checking the dates.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Does it overlap with when you were planning to come to Japan?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Probably part of it.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Then we'll figure something else out",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "You actually want to do this right?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Yeah.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Then do it",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "I don't want you turning things down because of me either",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I haven't turned anything down.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Good",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "私も忙しいと思うし",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "We don't even know my summer schedule yet",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "That's true.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "じゃあ決まりね",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "分かったよ。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2026.10.23",
+    "t": "21:08",
+    "type": "Mail",
+    "title": "Research Opportunities",
+    "body": "Subject: Re: Summer 2027 Research Opportunity\n\nDear Professor,\n\nThank you for thinking of me. I am very interested in the project, particularly the opportunity to participate in fieldwork and contribute to the analysis.\n\nI would appreciate the chance to discuss the research objectives and expected schedule in more detail.\n\nPlease let me know when you would be available to meet.\n\nBest regards,\nJotaro Kujo",
+    "lang": "en",
+    "role": "Sent"
+  },
+  {
     "d": "2026.10.23",
     "t": "22:09",
     "p": "nana",
@@ -5159,6 +7390,127 @@
     ]
   },
   {
+    "d": "2026.10.29",
+    "t": "22:16",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "22:16",
+        0,
+        "来年私が起きる時そっちは何時なんだろう",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "今の時期なら前の日の夕方だな。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "じゃあおはようとおやすみが逆になるね",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "そうなるな。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "変なの笑",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "おはようって言ったらおやすみって返ってくるんだ",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "そのうち慣れるだろ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "今はまだ一緒に寝られるね",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "ああ。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "明日、こっちに来るか？",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "行く！",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2026.11.08",
+    "t": "10:18",
+    "type": "Messages",
+    "p": "dad",
+    "chat": [
+      [
+        "10:18",
+        0,
+        "今、電話できる？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "ああ。どうした？",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "ちょっと聞きたいことがあって。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "いいよ。",
+        "ja"
+      ],
+      [
+        "10:21",
+        0,
+        "[语音通话 24:38]",
+        "zh"
+      ]
+    ]
+  },
+  {
+    "d": "2026.11.08",
+    "t": "10:56",
+    "type": "Notes",
+    "title": "来年",
+    "body": "予定が変わったら早めに連絡。\n忙しい時期は先に伝えておく。\n次に会える時期をなるべく決めておく。\n帰国の日程は後回しにしない。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
     "d": "2026.11.08",
     "t": "14:17",
     "type": "Messages",
@@ -5213,6 +7565,71 @@
         "zh"
       ]
     ]
+  },
+  {
+    "d": "2026.11.10",
+    "t": "20:38",
+    "type": "Messages",
+    "p": "mom",
+    "chat": [
+      [
+        "20:38",
+        0,
+        "この間、お父さんと電話したんですって？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "ああ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "嬉しそうに話してたわよ。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "そうか。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "今度帰ってきたら、みんなでご飯でも食べましょうね。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "親父がいればな。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "ちゃんと予定を聞いておくわ。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "うん。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2026.11.12",
+    "t": "23:08",
+    "type": "Notes",
+    "title": "ななと日本",
+    "body": "鎌倉\n江ノ島水族館\n神保町の古本屋\n母さんがよく行く喫茶店\n京都\n花火大会\n洋食屋\n温泉\nプリンの店\nななが日本で見つけた店にも行く。",
+    "lang": "ja",
+    "role": ""
   },
   {
     "d": "2026.11.14",
@@ -5333,6 +7750,264 @@
     ]
   },
   {
+    "d": "2026.11.19",
+    "t": "20:48",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "20:48",
+        0,
+        "You better send me pictures when I'm in Japan",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Of what?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Anything",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Your lunch, your lab, whatever you're doing",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "My lunch isn't particularly interesting.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "I still want to see it",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "分かった。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "約束ね",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "ああ。",
+        "ja"
+      ],
+      [
+        "20:54",
+        1,
+        "[写真]",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "Is that your dinner",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Yeah.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "HAHAHAHAHA",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Very good start",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2026.11.29",
+    "t": "17:24",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Boston Tokyo flights spring break",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.11.29",
+    "t": "17:24",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Boston Tokyo round trip refundable",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.11.29",
+    "t": "17:24",
+    "type": "Searches",
+    "title": "Google",
+    "body": "international flight change fee",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.11.29",
+    "t": "17:24",
+    "type": "Searches",
+    "title": "Google",
+    "body": "university spring semester academic calendar",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.11.29",
+    "t": "18:42",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "18:42",
+        1,
+        "学校の休みの日程、もう分かってるか？",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "まだ全部は分からない",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "なんで？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "帰国の日程を考えてる。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "もう？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "早めに分かってた方がいいだろ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "うん！",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "分かったらすぐ教えるね",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "頼む。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2026.12.02",
+    "t": "17:18",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "17:18",
+        0,
+        "今日寒すぎる",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "ちゃんと着込んでるか？",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "うん",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "でも外出たくない",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "まだ図書館？",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "そう",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "迎えに行こうか？",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "いいの？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "今ちょうど帰るところだから。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "ありがとう！",
+        "ja"
+      ]
+    ]
+  },
+  {
     "d": "2026.12.03",
     "t": "12:08",
     "type": "Messages",
@@ -5373,6 +8048,383 @@
         1,
         "帰りに見ておく。",
         "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2026.12.04",
+    "t": "21:18",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "21:18",
+        0,
+        "来年はこうやって急に会いに行けなくなるね",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "そうだな。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "今からちょっと寂しい",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "今日来るか？",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "行く笑",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "明日の朝一緒にご飯食べよう",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "いいよ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "何か買っていく？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "何もいらない。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2026.12.06",
+    "t": "19:26",
+    "type": "Searches",
+    "title": "Google",
+    "body": "一人分 味噌汁 作り方",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2026.12.06",
+    "t": "19:26",
+    "type": "Searches",
+    "title": "Google",
+    "body": "一人暮らし 食材 保存",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2026.12.06",
+    "t": "19:26",
+    "type": "Searches",
+    "title": "Google",
+    "body": "ご飯 冷凍 保存期間",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2026.12.06",
+    "t": "19:26",
+    "type": "Searches",
+    "title": "Google",
+    "body": "小分け 冷凍容器",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2026.12.06",
+    "t": "19:48",
+    "type": "Notes",
+    "title": "買い物",
+    "body": "米\n味噌\n卵\n豆腐\n冷凍保存用の容器\nコーヒー豆",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2026.12.09",
+    "t": "22:18",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "22:18",
+        0,
+        "I think I'm gonna miss Boston more than I expected",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "What part of it?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Just everything being familiar",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "My friends and my classes and our weekends",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Even the stupid grocery store",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "The one you complain about every week?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "YES",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "I have mixed feelings okay",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I know what you mean.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Did you feel like that when you left Japan?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "A bit.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "There were things I didn't think I'd miss until I got here.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Like what",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "My mother's cooking, for one.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "かわいい笑",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "何がだ。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2026.12.12",
+    "t": "10:18",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "10:18",
+        1,
+        "来週、あのイタリアン行くか？",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "いつものところ？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "ああ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "行きたい！",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "じゃあ予約しておく。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "久しぶりだね",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "そうだな。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2026.12.12",
+    "t": "10:32",
+    "type": "Mail",
+    "title": "Reservation Confirmation",
+    "body": "Your reservation is confirmed\n\nGuests: 2\n\nDinner reservation",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.12.12",
+    "t": "10:34",
+    "type": "Calendar",
+    "title": "Dinner with Nana",
+    "body": "Next week\n\nItalian restaurant",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.12.14",
+    "t": "23:16",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "23:16",
+        0,
+        "Are you excited for me to go to Japan",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Yeah.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "本当に？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "Of course.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "I'm really excited too",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "But I'm also really sad sometimes",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "So am I.",
+        "en"
+      ],
+      [
+        "23:19",
+        0,
+        "一緒に行けたらよかったのにね",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "本当にな。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "でもお互い頑張ろうね",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "ああ。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "なななら大丈夫だよ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "承太郎もね",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "你也一定可以的",
+        "zh"
+      ],
+      [
+        "",
+        1,
+        "谢谢。",
+        "zh"
       ]
     ]
   },
