@@ -1,4 +1,4 @@
-import {initTimeline} from './timeline.js?v=private-editor-1';
+import {initTimeline} from './timeline.js?v=death-break-1';
 const $=s=>document.querySelector(s),page=$('#page'),nav=$('#nav');
 const archiveRevision=Date.now().toString(36);
 async function json(path){const url=new URL(path,location.href);url.searchParams.set('rev',archiveRevision);const r=await fetch(url,{cache:'no-store'});if(!r.ok)throw Error(path+': '+r.status);return r.json()}
