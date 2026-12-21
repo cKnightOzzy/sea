@@ -66,7 +66,7 @@
     "t": "10:34",
     "type": "Calendar",
     "title": "Fall 2026 — Weekly Schedule",
-    "body": "Monday / Wednesday — Marine Ecology\nTuesday / Thursday — Biostatistics\nTuesday — Lab meeting\nThursday — Marine Ecology / GIS\nWednesday / Friday — Research hours\nThursday — Lunch with なな, 12:30",
+    "body": "Monday / Wednesday — Marine Ecology\nMonday / Wednesday — History of Jazz, 11:00–12:15\nTuesday / Thursday — Biostatistics\nTuesday — Lab meeting\nThursday — Marine Ecology / GIS\nWednesday / Friday — Research hours\nThursday — Lunch with なな, 12:30",
     "lang": "en",
     "role": ""
   },
@@ -1462,6 +1462,1631 @@
     "type": "Searches",
     "title": "Google",
     "body": "frigatebirds sleep while flying study",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.14",
+    "t": "08:23",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "08:23",
+        1,
+        "充電器持ってきたぞ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "ありがとう！",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "今図書館にいる",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "何時まで？",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "10時くらい",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "授業の前に寄るよ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "好",
+        "zh"
+      ]
+    ]
+  },
+  {
+    "d": "2026.09.14",
+    "t": "09:06",
+    "type": "Mail",
+    "title": "History of Jazz",
+    "body": "Subject: Week 2 — Listening Assignment\n\nDear all,\n\nThis week we will continue our discussion of early jazz, focusing on the development of improvisation and the role of individual musicians within an ensemble.\n\nPlease listen to the following recordings before Wednesday's class:\n\nLouis Armstrong and His Hot Five — West End Blues\nLouis Armstrong — Potato Head Blues\nDuke Ellington — East St. Louis Toodle-Oo\n\nPay particular attention to the relationship between the soloist and the accompanying musicians.\n\nYou do not need to have a background in music theory to participate in the discussion.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.14",
+    "t": "11:00",
+    "type": "Calendar",
+    "title": "History of Jazz",
+    "body": "11:00–12:15\n\nEarly Jazz and Improvisation",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.14",
+    "t": "13:37",
+    "type": "Messages",
+    "p": "danielmercer",
+    "chat": [
+      [
+        "13:37",
+        0,
+        "What electives are you taking this semester?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "History of Jazz.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Wait seriously?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Why is that surprising?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "I thought you'd take another biology class for fun",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I do have other interests.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Learning something new about you every day",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "What did you take?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Intro to Philosophy",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Already regretting it",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "It's been a week.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Exactly",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2026.09.14",
+    "t": "16:48",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Sony WH-1000XM6 sound quality",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.14",
+    "t": "16:48",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Sony WH-1000XM6 vs Bose QuietComfort Ultra",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.14",
+    "t": "16:48",
+    "type": "Searches",
+    "title": "Google",
+    "body": "headphone comfort wearing glasses",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.14",
+    "t": "16:48",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Sony headphone replacement ear pads",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.14",
+    "t": "17:12",
+    "type": "Mail",
+    "title": "Sony",
+    "body": "Subject: Thank you for your order\n\nYour order has been confirmed.\n\nSony WH-1000XM6 Wireless Noise Canceling Headphones\n\nColor: Black\n\nEstimated delivery: September 17–18\n\nWe will notify you when your order ships.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.14",
+    "t": "21:46",
+    "type": "Notes",
+    "title": "今週中",
+    "body": "データ整理\nジャズの課題\n図書館\n洗濯\nシャンプー\n電気代",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2026.09.15",
+    "t": "13:00",
+    "type": "Calendar",
+    "title": "Lab Meeting",
+    "body": "13:00–14:30\n\nSampling conditions and preliminary analysis.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.15",
+    "t": "14:52",
+    "type": "Messages",
+    "p": "mayasrinivasan",
+    "chat": [
+      [
+        "14:52",
+        0,
+        "I thought your point about sampling time was good.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "I hadn't considered the tidal conditions, though.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Neither had I.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Do you think that changes your argument?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Possibly. We'd have to separate the effects first.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Want to go through the data tomorrow?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Sure. After two?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Sounds good.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2026.09.15",
+    "t": "15:24",
+    "type": "Notes",
+    "title": "Meeting — 9/15",
+    "body": "Tidal conditions may explain part of the variation previously attributed to sampling time.\n\nNeed to check:\n\nTide height at each observation.\nTime relative to high and low tide.\nWhether the two variables can be separated with the available data.\n\nDon't exclude a variable simply because it complicates the analysis.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.15",
+    "t": "16:03",
+    "type": "Searches",
+    "title": "Google",
+    "body": "tidal cycle effects on dolphin occurrence",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.15",
+    "t": "16:03",
+    "type": "Searches",
+    "title": "Google",
+    "body": "NOAA historical tide data",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.15",
+    "t": "16:03",
+    "type": "Searches",
+    "title": "Google",
+    "body": "correlation between explanatory variables",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.15",
+    "t": "16:03",
+    "type": "Searches",
+    "title": "Google",
+    "body": "multicollinearity ecological models R",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.15",
+    "t": "17:39",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "17:39",
+        0,
+        "今日はレジもやったよ",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "でもまだ全然慣れてない笑",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "難しいのか？",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "The system is so complicated",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "たまに注文されたものが画面のどこにあるか分からなくなる",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "今日も隣の人に何回も聞いた",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "まあ、まだ2週目だろ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "しかもサイズとかミルクとかシロップとか全部選ばなきゃいけない",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "やっぱり作る方が好き",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "そのうち覚えるよ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "希望如此",
+        "zh"
+      ],
+      [
+        "",
+        0,
+        "でも今日ラテアートちょっとできた！",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "[写真]",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "ハートか？",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "そうだよ",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "分からない？？？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "いや、分かるよ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "😑",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2026.09.15",
+    "t": "22:17",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Louis Armstrong West End Blues 1928 recording",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.15",
+    "t": "22:17",
+    "type": "Searches",
+    "title": "Google",
+    "body": "West End Blues opening trumpet cadenza",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.15",
+    "t": "22:17",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Louis Armstrong Hot Five original members",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.16",
+    "t": "06:48",
+    "type": "Messages",
+    "p": "nathanmiller",
+    "chat": [
+      [
+        "06:48",
+        0,
+        "Already at the pool",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Seriously?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "I expect an apology",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "For what?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Doubting me",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Congratulations on being on time once.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2026.09.16",
+    "t": "09:18",
+    "type": "Searches",
+    "title": "Google",
+    "body": "freestyle swimming bilateral breathing",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.16",
+    "t": "09:18",
+    "type": "Searches",
+    "title": "Google",
+    "body": "swimming stroke efficiency distance per stroke",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.16",
+    "t": "11:00",
+    "type": "Calendar",
+    "title": "History of Jazz",
+    "body": "11:00–12:15",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.16",
+    "t": "12:28",
+    "type": "Notes",
+    "title": "Jazz — Week 2",
+    "body": "Improvisation within an existing structure.\nArmstrong: phrasing, timing, individual expression.\nThe soloist doesn't necessarily follow the melody exactly.\nListen to the rhythm section separately.\n\n聴き慣れていた曲でも、意識して聴くと随分違う。",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.16",
+    "t": "14:00",
+    "type": "Calendar",
+    "title": "Data review with Maya",
+    "body": "Research lab.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.16",
+    "t": "17:26",
+    "type": "Searches",
+    "title": "Google",
+    "body": "used jazz records Boston Cambridge",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.16",
+    "t": "17:26",
+    "type": "Searches",
+    "title": "Google",
+    "body": "record stores Harvard Square",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.16",
+    "t": "17:26",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Miles Davis Kind of Blue vinyl pressing",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.16",
+    "t": "17:26",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Bill Evans Waltz for Debby original recording",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.16",
+    "t": "20:43",
+    "type": "Notes",
+    "title": "聴くもの",
+    "body": "Bill Evans — Everybody Digs Bill Evans\nMiles Davis — Milestones\nArt Blakey — Moanin’\nCharles Mingus — Mingus Ah Um\n\n映画\n\nPerfect Days\nThe Conversation",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2026.09.16",
+    "t": "23:08",
+    "type": "Searches",
+    "title": "Google",
+    "body": "why do old buildings have bricked up windows",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.16",
+    "t": "23:08",
+    "type": "Searches",
+    "title": "Google",
+    "body": "window tax history England",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.17",
+    "t": "10:56",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "10:56",
+        0,
+        "今日何食べたい？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "まだ決めてない。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "昨日からパスタ食べたい",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "じゃあパスタにするか。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "12時半ね",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "その前にreading終わらせたいけど無理そう",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "あとどれくらいあるんだ？",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "60ページ",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "諦めて昼飯食べよう。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "笑笑笑",
+        "zh"
+      ]
+    ]
+  },
+  {
+    "d": "2026.09.17",
+    "t": "11:32",
+    "type": "Mail",
+    "title": "University Library",
+    "body": "Subject: Research Database Access\n\nDear Jotaro,\n\nYour request for access to the archived marine survey records has been approved.\n\nYou may now access the available datasets using your university credentials.\n\nPlease contact us if you encounter any difficulties downloading the associated documentation.",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.17",
+    "t": "15:48",
+    "type": "Messages",
+    "p": "saeki",
+    "chat": [
+      [
+        "15:48",
+        0,
+        "先日話していた資料を見つけました。参考になるかもしれません。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "[PDF]",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "ありがとうございます。ちょうど関連するデータを探していたところです。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "解析は順調ですか？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "思っていたよりも考慮すべき変数が多くて、少し時間がかかりそうです。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "焦らず進めてください。まだ学期が始まったばかりですから。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "はい。そうします。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2026.09.17",
+    "t": "17:16",
+    "type": "Mail",
+    "title": "Delivery Notification",
+    "body": "Subject: Your package has been delivered\n\nYour Sony order was delivered today.\n\nDelivered at: 16:52",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.17",
+    "t": "20:48",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "20:48",
+        0,
+        "今日flat whiteの作り方覚えた！",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "今度作ってあげる",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "楽しみにしてるよ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "新しいヘッドホン届いた？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "届いた。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "どう？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "いいよ。前のより軽い。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "週末使わせて",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "いいよ。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2026.09.17",
+    "t": "21:34",
+    "type": "Searches",
+    "title": "Google",
+    "body": "flat white vs cappuccino milk ratio",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.17",
+    "t": "21:34",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Sony WH-1000XM6 equalizer settings",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.17",
+    "t": "21:34",
+    "type": "Searches",
+    "title": "Google",
+    "body": "jazz headphone sound settings",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.18",
+    "t": "11:28",
+    "type": "Messages",
+    "p": "danielmercer",
+    "chat": [
+      [
+        "11:28",
+        0,
+        "Dinner tonight?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Sure.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Nathan wants Korean again",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "We had Korean on Sunday.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Try telling him that",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I'll eat whatever. Just decide before seven.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2026.09.18",
+    "t": "12:46",
+    "type": "Messages",
+    "p": "nathanmiller",
+    "chat": [
+      [
+        "12:46",
+        0,
+        "Apparently you have a problem with Korean food",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Apparently Daniel has a problem with accurately relaying information.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "So Korean?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Fine.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2026.09.18",
+    "t": "15:37",
+    "type": "Searches",
+    "title": "Google",
+    "body": "live jazz Cambridge Massachusetts",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.18",
+    "t": "15:37",
+    "type": "Searches",
+    "title": "Google",
+    "body": "jazz clubs Boston September",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.18",
+    "t": "15:37",
+    "type": "Searches",
+    "title": "Google",
+    "body": "jazz performances student tickets",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.18",
+    "t": "17:43",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "17:43",
+        0,
+        "仕事終わった！",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "これから友達とご飯行く",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "俺もこれから出るところ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "何食べるの？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "また韓国料理。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "また？笑",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "Nathanの希望。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "楽しんでね！",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "你也是。",
+        "zh"
+      ]
+    ]
+  },
+  {
+    "d": "2026.09.18",
+    "t": "22:46",
+    "type": "Messages",
+    "p": "danielmercer",
+    "chat": [
+      [
+        "22:46",
+        0,
+        "I looked it up",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Lobsters do actually have teeth in their stomachs",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I told you.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "I thought you were making shit up",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Why would I make that up?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "To win an argument?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Didn't need to.",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2026.09.18",
+    "t": "23:12",
+    "type": "Searches",
+    "title": "Google",
+    "body": "crustacean gastric mill anatomy",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.18",
+    "t": "23:12",
+    "type": "Searches",
+    "title": "Google",
+    "body": "lobster gastric mill microscopic structure",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.19",
+    "t": "10:17",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "10:17",
+        0,
+        "起きた？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "とっくに。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "11時半でいい？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "いいよ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "本屋も行きたい",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "近くにあるから寄ろう。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "好 一会见",
+        "zh"
+      ]
+    ]
+  },
+  {
+    "d": "2026.09.19",
+    "t": "10:32",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Harvard Book Store used books basement",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.19",
+    "t": "10:32",
+    "type": "Searches",
+    "title": "Google",
+    "body": "record stores near Harvard Square",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.19",
+    "t": "10:32",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Harvard Square coffee shops",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.19",
+    "t": "13:48",
+    "type": "Notes",
+    "title": "本",
+    "body": "The Sea Around Us — Rachel Carson\nThe Making of the Atomic Bomb — Richard Rhodes\nThe Book of Tea — Okakura Kakuzō\n\n図書館にあるか確認。",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2026.09.19",
+    "t": "14:26",
+    "type": "Mail",
+    "title": "Electronic Receipt",
+    "body": "Subject: Your receipt\n\nBill Evans — Waltz for Debby, LP — $34.99\nMiles Davis — Milestones, used LP — $24.00\nSubtotal — $58.99\nSales tax — $3.69\nTotal — $62.68\n\nPayment: Card",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.19",
+    "t": "15:43",
+    "type": "Searches",
+    "title": "Google",
+    "body": "canelé Bordeaux pastry",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.19",
+    "t": "15:43",
+    "type": "Searches",
+    "title": "Google",
+    "body": "canelé copper molds vs silicone",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.19",
+    "t": "15:43",
+    "type": "Searches",
+    "title": "Google",
+    "body": "why canelé has a dark crust",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.19",
+    "t": "19:18",
+    "type": "Searches",
+    "title": "Google",
+    "body": "how to clean used vinyl records",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.19",
+    "t": "19:18",
+    "type": "Searches",
+    "title": "Google",
+    "body": "anti static record brush",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.19",
+    "t": "19:18",
+    "type": "Searches",
+    "title": "Google",
+    "body": "record inner sleeves",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.19",
+    "t": "22:36",
+    "type": "Notes",
+    "title": "買うもの",
+    "body": "レコード用ブラシ\n内袋\n電池\n歯磨き粉",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2026.09.20",
+    "t": "08:36",
+    "type": "Messages",
+    "p": "dad",
+    "chat": [
+      [
+        "08:36",
+        0,
+        "久しぶりだな。元気にしてるか？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "元気だよ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "もう大学も3年目か。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "母さんから聞いたよ。俺の公演のことを聞いてたって。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "今どこにいるのか聞いただけだ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "今はアムステルダムだよ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "明後日にはフランスに移動する。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "相変わらず忙しいな。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "まあな。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "今学期はどんな授業を取ってるんだ？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "専門の授業と統計。それからジャズ史。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "ジャズ史？",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "お前がそんな授業を取るとは思わなかったな。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "面白そうだったからな。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "今は何を聴いてるんだ？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "授業ではアームストロングとエリントン。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "昨日はビル・エヴァンスのレコードを買った。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "何を買った？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "Waltz for Debby。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "懐かしいな。お前が小さい頃、家でよくかけてたよ。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "覚えてる。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "Sunday at the Village Vanguardも聴いてみるといい。同じ日の録音だ。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "聴いてみるよ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "また何か面白いものがあったら教えてくれ。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "ああ。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2026.09.20",
+    "t": "09:04",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Bill Evans Sunday at the Village Vanguard",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.20",
+    "t": "09:04",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Bill Evans Scott LaFaro Paul Motian 1961",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.20",
+    "t": "09:04",
+    "type": "Searches",
+    "title": "Google",
+    "body": "Village Vanguard complete 1961 recordings",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.20",
+    "t": "11:27",
+    "type": "Messages",
+    "p": "mom",
+    "chat": [
+      [
+        "11:27",
+        0,
+        "お父さんから連絡来た？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "今朝来たよ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "そう！よかった。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "母さん、わざわざ言ったのか？",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "ちょっと話しただけよ。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "別に連絡してほしいって意味じゃなかったんだけどな。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "分かってるわよ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "ところで、そっちはもう寒くなってきた？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "朝晩は少しな。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "風邪ひかないようにね。",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "母さんもな。",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2026.09.20",
+    "t": "14:08",
+    "type": "Searches",
+    "title": "Google",
+    "body": "how to remove coffee stain from cotton shirt",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.20",
+    "t": "14:08",
+    "type": "Searches",
+    "title": "Google",
+    "body": "washing dark clothes cold water",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.20",
+    "t": "14:08",
+    "type": "Searches",
+    "title": "Google",
+    "body": "cotton shirt shrinkage dryer",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.20",
+    "t": "16:42",
+    "type": "Mail",
+    "title": "Maya Srinivasan",
+    "body": "Subject: Preliminary Data Review\n\nHi Maya,\n\nI've added the available tide records to the spreadsheet. There are still a few observations for which I couldn't find sufficiently precise information.\n\nI've marked those separately rather than estimating the missing values.\n\nWe can go through them on Tuesday.\n\nBest,\nJotaro",
+    "lang": "en",
+    "role": "Sent"
+  },
+  {
+    "d": "2026.09.20",
+    "t": "19:26",
+    "type": "Notes",
+    "title": "来週",
+    "body": "火曜：データ確認\n水曜：セミナー 16:00\nジャズの課題\n本を返す\nレコード用ブラシ\n米が少ない\n洗濯物を取り込む",
+    "lang": "ja",
+    "role": ""
+  },
+  {
+    "d": "2026.09.20",
+    "t": "21:38",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "21:38",
+        0,
+        "明日早い？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "9時から。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "私も",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "週末短すぎる",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "毎週言ってるな。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "毎週そう思ってるから",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "早く寝ろよ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "まだreading終わってない",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "あと何ページ？",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "聞かないで",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "頑張れ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "😭",
+        "ja"
+      ]
+    ]
+  },
+  {
+    "d": "2026.09.20",
+    "t": "23:14",
+    "type": "Searches",
+    "title": "Google",
+    "body": "why do cats knead blankets",
+    "lang": "en",
+    "role": ""
+  },
+  {
+    "d": "2026.09.20",
+    "t": "23:14",
+    "type": "Searches",
+    "title": "Google",
+    "body": "do adult cats knead when comfortable",
     "lang": "en",
     "role": ""
   }
