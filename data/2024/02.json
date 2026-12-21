@@ -570,6 +570,136 @@
     "role": ""
   },
   {
+    "d": "2024.02.10",
+    "t": "16:24",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "16:24",
+        0,
+        "Can you stop smoking btw",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "It's really bad for you and I don't particularly like it either",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Since when do you care about that?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Since I started dating you??",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "You don't even like the taste of cigarettes. You just think you look cool.",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Who told you that.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Am I wrong though",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "やれやれ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "承太郎くん？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "Fine. I'll stop.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Good :)",
+        "en"
+      ]
+    ]
+  },
+  {
+    "d": "2024.02.10",
+    "t": "21:08",
+    "type": "Messages",
+    "p": "joseph",
+    "chat": [
+      [
+        "21:08",
+        0,
+        "承太郎！大学合格おめでとう！さすがわしの孫じゃ！",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "ああ、ありがとう。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "そういえば、佐伯先生の研究室の件はどうなった？もう少しは慣れたか？",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "何度か連絡を取ってる。今のところ問題ない。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "そうかそうか。何か必要な資料や設備があれば、遠慮せず財団に言うんじゃぞ。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "使えるものは使わんともったいないからな！",
+        "ja"
+      ],
+      [
+        "",
+        1,
+        "分かってる。",
+        "ja"
+      ],
+      [
+        "",
+        0,
+        "期待しておるぞ、承太郎！",
+        "ja"
+      ]
+    ]
+  },
+  {
     "d": "2024.02.11",
     "t": "00:12",
     "type": "Searches",
@@ -771,6 +901,68 @@
     "body": "花束 持ち歩き 何時間",
     "lang": "ja",
     "role": ""
+  },
+  {
+    "d": "2024.02.13",
+    "t": "20:36",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "20:36",
+        0,
+        "What time are we meeting tomorrow?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "When do you get out of school?",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Around 3:30",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "I might need to go home and change first though",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I'll come get you at 5.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Our reservation is at 5:30 right?",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "Yeah.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Okayyy see you tomorrow",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "また明日。",
+        "ja"
+      ]
+    ]
   },
   {
     "d": "2024.02.13",
@@ -1959,5 +2151,67 @@
     "body": "夕食 予約済",
     "lang": "ja",
     "role": "个人"
+  },
+  {
+    "d": "2024.02.29",
+    "t": "08:12",
+    "type": "Messages",
+    "p": "nana",
+    "chat": [
+      [
+        "08:12",
+        0,
+        "WAIT",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "There's a February 29th this year???",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "It's a leap year.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "I thought it was March already",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Imagine if I was born a day later",
+        "en"
+      ],
+      [
+        "",
+        1,
+        "I'd only have to get you a birthday present every four years.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "Wow.",
+        "en"
+      ],
+      [
+        "",
+        0,
+        "空条承太郎。",
+        "zh"
+      ],
+      [
+        "",
+        1,
+        "冗談だ。",
+        "ja"
+      ]
+    ]
   }
 ]
